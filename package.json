@@ -1,0 +1,41 @@
+{
+  "name": "jonathan-shulgach-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1",
+    "build": "node scripts/check-provenance.mjs && node scripts/check-project-presentation.mjs && astro build",
+    "preview": "astro preview --host 127.0.0.1",
+    "check": "astro check",
+    "stats": "node scripts/update-github-stats.mjs",
+    "stats:pypi": "node scripts/update-pypi-stats.mjs",
+    "test": "node --test scripts/*.test.mjs",
+    "check:links": "node scripts/check-built-links.mjs",
+    "media:prepare": "node scripts/prepare-demos.mjs",
+    "check:provenance": "node scripts/check-provenance.mjs",
+    "updates:refresh": "node scripts/update-coverage.mjs",
+    "art:prepare": "node scripts/create-project-art.mjs",
+    "audit:projects": "node scripts/audit-project-presentation.mjs",
+    "check:presentation": "node scripts/check-project-presentation.mjs"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/react": "^7.1.9",
+    "astro": "^7.4.12",
+    "fast-xml-parser": "^5.12.1",
+    "gray-matter": "^4.0.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "sharp": "^0.35.5",
+    "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}

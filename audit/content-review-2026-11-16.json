@@ -1,0 +1,568 @@
+{
+  "reviewedAt": "2026-11-16",
+  "scope": {
+    "projectPages": 12,
+    "linkedRepositories": 13,
+    "demoSourcesAudited": 4,
+    "demoSourcesRetained": 3
+  },
+  "method": [
+    "GitHub repository metadata and current README",
+    "Source tree, citation files, and Jshulgach-authored commit diffs",
+    "Contributor lists via GitHub CLI",
+    "Exact Git blob SHA-1 comparison of demo source bytes"
+  ],
+  "changes": [
+    {
+      "item": "Opening robotic-hand demo",
+      "finding": "No matching blob found in the 13 reviewed project repositories or the Hand_Exoskeleton placeholder repository. A filename in the website is insufficient attribution.",
+      "action": "Removed from homepage, NML and Python Intan pages, published demo assets, and preparation allowlist. Original source retained pending owner clarification."
+    },
+    {
+      "item": "Grounded Stream",
+      "finding": "Current README explicitly excludes SAM segmentation and tracking. Historical GIF is not current UI.",
+      "action": "Rewrote current scope, credited Grounding DINO and upstream models; labeled the byte-matched GIF as historical."
+    },
+    {
+      "item": "Open Ephys",
+      "finding": "Current namespace is pyoephys. Old OpenEphysClient example and integrated-training claims were unsupported.",
+      "action": "Removed invented API sample and updated supported acquisition/analysis scope."
+    },
+    {
+      "item": "MAVIS",
+      "finding": "Repository evolved beyond Hand Landmark Tracker and has multiple contributors.",
+      "action": "Updated project name, supported workflows, contribution/third-party credits, and measurement limits."
+    },
+    {
+      "item": "Collaborative projects",
+      "finding": "NML Hand Exoskeleton, Python Intan, Open Ephys, TinyNML, and MAVIS have additional contributors. NML citation names Kriti Kacker; Python Intan citation names Adrian Foy.",
+      "action": "Added visible contribution and credits panels with pinned README/commit links."
+    },
+    {
+      "item": "Robot hardware",
+      "finding": "Desktop Arm uses BCN3D Moveo; YuMi configuration uses ABB hardware and KTH descriptions. Mini-Arm credits earlier robot/IK work.",
+      "action": "Separated control/configuration contributions from upstream hardware and algorithms."
+    },
+    {
+      "item": "SoundFX Painting",
+      "finding": "Repository explicitly credits Gabriella Kostadinova as painter.",
+      "action": "Credited the artwork separately on homepage and project page; retained electronics role."
+    },
+    {
+      "item": "MicroLLM",
+      "finding": "Examples show cloud API/audio experiments, not evidence of autonomous microphone input or local model inference.",
+      "action": "Removed unsupported assistant/listening/price/superlative claims and replaced an unverified thumbnail with a typographic project card."
+    },
+    {
+      "item": "Performance and examples",
+      "finding": "Old pages included unsupported guarantees, benchmark numbers, commands, and a generic youtube.com demo link.",
+      "action": "Removed speculative performance figures, fabricated examples, and placeholder links; linked current repositories."
+    },
+    {
+      "item": "Project images",
+      "finding": "Several thumbnails could not be matched to the correct repository, including the Desktop Arm image.",
+      "action": "Replaced eight images with pinned repository assets, verifying their blob hashes before conversion."
+    },
+    {
+      "item": "GitHub totals",
+      "finding": "Counts include shared lab repositories, not exclusively personal work.",
+      "action": "Relabeled the headline star count as personal + lab repositories; retained detailed scope."
+    },
+    {
+      "item": "SoundFX serial-control sketch",
+      "finding": "The sound_player sketch matches Adafruit Soundboard menucommands apart from a trailing newline.",
+      "action": "Credited Adafruit for the sketch; described Jonathan’s role as electronics, wiring, and frame integration."
+    }
+  ],
+  "remainingLimits": [
+    "Git history and contributor counts document changes; they do not independently prove sole authorship, physical hardware design, camera operator identity, or experimental results.",
+    "Film/prop gallery captions and career/publication/outreach claims are inherited self-reported portfolio content; they are not independently verified by the software repositories in this audit.",
+    "The unverified hand clip remains excluded pending confirmation of its source and Jonathan’s role.",
+    "This review checks supported statements against source evidence. It does not run the hardware, train models, or independently reproduce repository benchmarks."
+  ],
+  "repositories": [
+    {
+      "repository": "Jshulgach/Mini-Arm",
+      "head": "65550263842254c52f646b3df508dc6fb1d60781",
+      "readmeBlob": "e6dd126482facbc45f0ebc2dcfa775edb6f04046",
+      "contributionCommit": "8d14b89d2b8c42d89eef4cd4f10e43bfef201b24",
+      "selectedChangedFiles": [
+        ".github/workflows/tests.yml",
+        ".gitignore",
+        "docs/checkpoint-2026-10-23.md",
+        "docs/smart-home/.env.example",
+        "docs/smart-home/.gitignore",
+        "docs/smart-home/README.md",
+        "docs/smart-home/architecture.md",
+        "docs/smart-home/audit_model.py",
+        "docs/smart-home/compose.gpu.yaml",
+        "docs/smart-home/compose.yaml"
+      ]
+    },
+    {
+      "repository": "Jshulgach/Desktop-Arm",
+      "head": "5840549642192f43dbf97d670bc84fd783f7c8e4",
+      "readmeBlob": "d0844d5a07a67b484be3514f26eb57768404a932",
+      "contributionCommit": "5840549642192f43dbf97d670bc84fd783f7c8e4",
+      "selectedChangedFiles": [
+        "desktop_arm/desktop_arm/controller-client.py"
+      ]
+    },
+    {
+      "repository": "Jshulgach/ArUco_Pose_Estimation",
+      "head": "d917cacdf76dfc1bf3251cfe2fba94a94a532222",
+      "readmeBlob": "3cb1317340fac2e9bddc3d9f94041951dcd8427f",
+      "contributionCommit": "900184df7de7675814244d754d1312db22ff2b45",
+      "selectedChangedFiles": [
+        "aruco_group.json",
+        "aruco_main_tracker.py",
+        "aruco_pose_pipeline.py",
+        "assets/WIN_20250404_11_11_34_Pro.mp4",
+        "assets/desktop.ini",
+        "calibrate.py",
+        "config.yaml",
+        "dodecahedron_face_map.json",
+        "dodecahedron_model.py",
+        "dodecahedron_pose.py"
+      ]
+    },
+    {
+      "repository": "Jshulgach/Grounded-SAM-2-Stream",
+      "head": "f6ae4f3280c945b01c8f107a584fd2466d0552c2",
+      "readmeBlob": "5e6b319a61f0f30c6d0b973999c8f3c509ea93a1",
+      "contributionCommit": "fce7cf4240d4be9427796eadab1da382a8c0c875",
+      "selectedChangedFiles": [
+        ".github/workflows/tests.yml",
+        ".gitignore",
+        "CODE_OF_CONDUCT.md",
+        "CONTRIBUTING.md",
+        "MANIFEST.in",
+        "README.md",
+        "dino_stream.py",
+        "docs/API.md",
+        "docs/ARCHITECTURE.md",
+        "docs/LIVE_CAMERA_PILOT.md"
+      ]
+    },
+    {
+      "repository": "Jshulgach/Hand-Landmark-Tracker",
+      "head": "3f6e394612a396607959f8933bf851d257527dfe",
+      "readmeBlob": "e2183357421b070a4c4e26d40c2114d5d1020a5b",
+      "contributionCommit": "3f6e394612a396607959f8933bf851d257527dfe",
+      "selectedChangedFiles": [
+        "CHANGELOG.md",
+        "README.md",
+        "docs/backends.md",
+        "docs/installation.md",
+        "docs/optitrack-recording.md",
+        "docs/vicon-sync.md",
+        "external/README.md",
+        "external/setup_optitrack.py",
+        "external/upgrade_optitrack.py",
+        "src/handtrack/applications/_doctor.py"
+      ]
+    },
+    {
+      "repository": "Jshulgach/MicroLLM",
+      "head": "bb96332d4b8020a1bdd583859f9301f6ee0d734d",
+      "readmeBlob": "1e8f6817d94a88de2ca2fdfd7bba5fd652bcabf1",
+      "contributionCommit": "f7c007c0f5d5c92284928e59d265b18b968f2813",
+      "selectedChangedFiles": [
+        ".gitignore",
+        "StreetChicken.wav",
+        "examples/i2s_find_pins.py",
+        "examples/llama3-groq-test.py",
+        "examples/wav_test.py",
+        "lib/adafruit_connection_manager.py",
+        "lib/adafruit_requests.py",
+        "lib/adafruit_ticks.py"
+      ]
+    },
+    {
+      "repository": "Jshulgach/yumi_ros2",
+      "head": "811f87932a154828730ce102bfc2caba43f5b8af",
+      "readmeBlob": "27f09f0ee5d044288890f78d4210ae9d0f113f2a",
+      "contributionCommit": "7b7b75353c6d07a59d3089bcb1a400bc62b94ca4",
+      "selectedChangedFiles": [
+        ".gitignore",
+        "LICENSE",
+        "README.md",
+        "yumi_description/CMakeLists.txt",
+        "yumi_description/README.md",
+        "yumi_description/config/yumi.rviz",
+        "yumi_description/config/yumi_moveit2.rviz",
+        "yumi_description/config/yumi_zivid.rviz",
+        "yumi_description/launch/test_yumi.launch.py",
+        "yumi_description/meshes/body.stl"
+      ]
+    },
+    {
+      "repository": "Jshulgach/SoundFX-Painting",
+      "head": "fa14d3d592fd38d4920fa4da0aaf113bf4c4a827",
+      "readmeBlob": "1715ef312c0c05a943f605df7e55f21971e2012f",
+      "contributionCommit": "c043a91c9cb4c8609f96ec9ff97be7f303717cb7",
+      "selectedChangedFiles": [
+        "resources/20221225_134822.jpg"
+      ]
+    },
+    {
+      "repository": "Jshulgach/ArduinoGPT",
+      "head": "493e36afaffbc0d8dc00c309797429fe2d41a061",
+      "readmeBlob": "3a6951b2649fe0c1e2b293770024ca4f6f4c08b4",
+      "contributionCommit": "d904fc5b72924f1bb4ec6becf8c72b54a36f5600",
+      "selectedChangedFiles": [
+        ".gitignore",
+        ".idea/.gitignore",
+        ".idea/ArduinoGPT.iml",
+        ".idea/inspectionProfiles/profiles_settings.xml",
+        ".idea/misc.xml",
+        ".idea/modules.xml",
+        ".idea/vcs.xml",
+        "Arduino Sketches/uno-pan-tilt-camera-test/uno-pan-tilt-camera-test.ino",
+        "requirements.txt",
+        "tests/face-tracking/models/detector.tflite"
+      ]
+    },
+    {
+      "repository": "Neuro-Mechatronics-Interfaces/NML_Hand_Exo",
+      "head": "3a19658109ca95eed6d43a76919f93ecd80ff9c9",
+      "readmeBlob": "1bd8ded24271cbca6b499511c0536f81f7a3ffe0",
+      "contributionCommit": "6e9c6b7ec13658188ab4e1b81d2ce877f3bc3907",
+      "selectedChangedFiles": [
+        ".gitignore",
+        "examples/08_udp/CONTINUOUS_UDP_SCHEMA.md",
+        "examples/08_udp/continuous_to_udp_bridge.py",
+        "examples/08_udp/continuous_udp_receiver.py",
+        "src/cpp/nml_hand_exo/gesture_controller.cpp",
+        "src/cpp/nml_hand_exo/gesture_controller.h",
+        "src/cpp/nml_hand_exo/nml_hand_exo.h",
+        "src/cpp/nml_hand_exo/utils.cpp",
+        "src/nml_hand_exo/interface/_gesture_protocol.py",
+        "src/nml_hand_exo/interface/_hand_exo.py"
+      ]
+    },
+    {
+      "repository": "Neuro-Mechatronics-Interfaces/python-intan",
+      "head": "5f39b82b8b9e93541cb811ebe3f626b4010146ac",
+      "readmeBlob": "57cea7842824879717e898f1060422cca4018a47",
+      "contributionCommit": "5f39b82b8b9e93541cb811ebe3f626b4010146ac",
+      "selectedChangedFiles": [
+        "intan/ml/__init__.py",
+        "tests/test_optional_ml_errors.py"
+      ]
+    },
+    {
+      "repository": "Neuro-Mechatronics-Interfaces/python-open-ephys",
+      "head": "550df54c4386f64f1075d20dbefcf22babae3689",
+      "readmeBlob": "368e3ec97b60194790c410ac8c5627c0a68bd11a",
+      "contributionCommit": "550df54c4386f64f1075d20dbefcf22babae3689",
+      "selectedChangedFiles": [
+        "examples/joint_angle_regression/session_gui.py"
+      ]
+    },
+    {
+      "repository": "Neuro-Mechatronics-Interfaces/TinyNML",
+      "head": "defdb0a4aeb2644ebc08677df974d46d3996bc98",
+      "readmeBlob": "9e5be8889ecccf99eaad31d57229a4e732bec74d",
+      "contributionCommit": "defdb0a4aeb2644ebc08677df974d46d3996bc98",
+      "selectedChangedFiles": [
+        ".gitignore",
+        "mg24_imu/README.md",
+        "mg24_imu/arduino/ble_mg24_sense/ble_mg24_sense.ino",
+        "mg24_imu/client/ble_imu_client.py",
+        "mg24_imu/client/ble_imu_gui.py"
+      ]
+    }
+  ],
+  "demos": [
+    {
+      "id": "aruco-tracking",
+      "repo": "Jshulgach/ArUco_Pose_Estimation",
+      "path": "assets/aruco-track.gif",
+      "source": "assets/img/portfolio/aruco-track.gif",
+      "label": "ArUco marker pose-estimation demo",
+      "context": "Repository demo; OpenCV-based tracking and custom marker geometry.",
+      "sha": "14acb7db86990f019dc19227d4666f356e27dd54",
+      "evidenceUrl": "https://github.com/Jshulgach/ArUco_Pose_Estimation/blob/d917cacdf76dfc1bf3251cfe2fba94a94a532222/assets/aruco-track.gif",
+      "maximumDurationSeconds": 20
+    },
+    {
+      "id": "vision-language",
+      "repo": "Jshulgach/Grounded-SAM-2-Stream",
+      "path": "assets/dino-stream.gif",
+      "source": "assets/img/portfolio/dino-stream.gif",
+      "label": "Historical Grounded Stream object-detection demo",
+      "context": "Historical experiment. The current package provides Grounding DINO object detection; this clip does not establish segmentation or tracking.",
+      "sha": "eaa4629b4830182f7e88d12e5a38d1624b71aef2",
+      "evidenceUrl": "https://github.com/Jshulgach/Grounded-SAM-2-Stream/blob/f6ae4f3280c945b01c8f107a584fd2466d0552c2/assets/dino-stream.gif",
+      "maximumDurationSeconds": 20
+    },
+    {
+      "id": "embedded-voice",
+      "repo": "Jshulgach/ArduinoGPT",
+      "path": "media/uno-chatgpt-voice-demo.gif",
+      "source": "assets/img/portfolio/uno-chatgpt-voice-demo.gif",
+      "label": "ArduinoGPT voice-command LED demo",
+      "context": "Python/OpenAI speech and serial-control experiment; inference is not running on the Arduino.",
+      "sha": "c7649388bb9fdf96f8546f36cffea85c0ce7950a",
+      "evidenceUrl": "https://github.com/Jshulgach/ArduinoGPT/blob/493e36afaffbc0d8dc00c309797429fe2d41a061/media/uno-chatgpt-voice-demo.gif",
+      "maximumDurationSeconds": 20
+    }
+  ],
+  "images": [
+    {
+      "slug": "nml-hand-exo",
+      "repo": "Neuro-Mechatronics-Interfaces/NML_Hand_Exo",
+      "path": "docs/assets/nml-hand-exo.png",
+      "head": "3a19658109ca95eed6d43a76919f93ecd80ff9c9",
+      "sha": "aa9bd80e2f3e849dadd38478eccede590de6a156"
+    },
+    {
+      "slug": "desktop-arm",
+      "repo": "Jshulgach/Desktop-Arm",
+      "path": "media/solidworks-full-arm.PNG",
+      "head": "5840549642192f43dbf97d670bc84fd783f7c8e4",
+      "sha": "e68cbf5159bef5880af8865308bc13ce44e8285c"
+    },
+    {
+      "slug": "hand-landmark-tracker",
+      "repo": "Jshulgach/Hand-Landmark-Tracker",
+      "path": "docs/source/_static/hand-landmarks.png",
+      "head": "3f6e394612a396607959f8933bf851d257527dfe",
+      "sha": "79353315615a360bd4e03ffa3ff9e709614ee20c"
+    },
+    {
+      "slug": "tinynml",
+      "repo": "Neuro-Mechatronics-Interfaces/TinyNML",
+      "path": "assets/tinyml-emg.png",
+      "head": "defdb0a4aeb2644ebc08677df974d46d3996bc98",
+      "sha": "7a38189cdb756d75e501060568c1964e672ccb86"
+    },
+    {
+      "slug": "yumi-ros2",
+      "repo": "Jshulgach/yumi_ros2",
+      "path": "yumi_description/meshes/yumi_render.png",
+      "head": "811f87932a154828730ce102bfc2caba43f5b8af",
+      "sha": "6a8a26ce10aeb45111b4d01f2fba4a909dc63216"
+    },
+    {
+      "slug": "soundfx-painting",
+      "repo": "Jshulgach/SoundFX-Painting",
+      "path": "resources/20221225_134808.jpg",
+      "head": "fa14d3d592fd38d4920fa4da0aaf113bf4c4a827",
+      "sha": "dc0767ccfa948162a44dd348e74b4c161da66bee"
+    },
+    {
+      "slug": "mini-arm",
+      "repo": "Jshulgach/Mini-Arm",
+      "path": "assets/assembly2.jpg",
+      "head": "65550263842254c52f646b3df508dc6fb1d60781",
+      "sha": "adebea38d69afd7e076e3fb83057690401db22c5"
+    },
+    {
+      "slug": "python-open-ephys",
+      "repo": "Neuro-Mechatronics-Interfaces/python-open-ephys",
+      "path": "docs/figs/logo.jpg",
+      "head": "550df54c4386f64f1075d20dbefcf22babae3689",
+      "sha": "e709a42367760bcad963b3ab98c830e9e9114353"
+    }
+  ],
+  "contributors": [
+    {
+      "repo": "Jshulgach/ArUco_Pose_Estimation",
+      "contributors": [
+        {
+          "login": "Jshulgach",
+          "contributions": 14
+        }
+      ]
+    },
+    {
+      "repo": "Jshulgach/Mini-Arm",
+      "contributors": [
+        {
+          "login": "Jshulgach",
+          "contributions": 52
+        }
+      ]
+    },
+    {
+      "repo": "Jshulgach/Grounded-SAM-2-Stream",
+      "contributors": [
+        {
+          "login": "Jshulgach",
+          "contributions": 13
+        }
+      ]
+    },
+    {
+      "repo": "Jshulgach/Desktop-Arm",
+      "contributors": [
+        {
+          "login": "Jshulgach",
+          "contributions": 88
+        }
+      ]
+    },
+    {
+      "repo": "Jshulgach/yumi_ros2",
+      "contributors": [
+        {
+          "login": "Jshulgach",
+          "contributions": 2
+        }
+      ]
+    },
+    {
+      "repo": "Jshulgach/SoundFX-Painting",
+      "contributors": [
+        {
+          "login": "Jshulgach",
+          "contributions": 8
+        }
+      ]
+    },
+    {
+      "repo": "Jshulgach/Hand-Landmark-Tracker",
+      "contributors": [
+        {
+          "login": "Jshulgach",
+          "contributions": 62
+        },
+        {
+          "login": "lokichubs",
+          "contributions": 29
+        }
+      ]
+    },
+    {
+      "repo": "Jshulgach/MicroLLM",
+      "contributors": [
+        {
+          "login": "Jshulgach",
+          "contributions": 4
+        }
+      ]
+    },
+    {
+      "repo": "Jshulgach/ArduinoGPT",
+      "contributors": [
+        {
+          "login": "Jshulgach",
+          "contributions": 10
+        }
+      ]
+    },
+    {
+      "repo": "Neuro-Mechatronics-Interfaces/python-open-ephys",
+      "contributors": [
+        {
+          "login": "Jshulgach",
+          "contributions": 55
+        },
+        {
+          "login": "lokichubs",
+          "contributions": 5
+        },
+        {
+          "login": "jonat",
+          "contributions": 1
+        }
+      ]
+    },
+    {
+      "repo": "Neuro-Mechatronics-Interfaces/python-intan",
+      "contributors": [
+        {
+          "login": "Jshulgach",
+          "contributions": 70
+        },
+        {
+          "login": "lokichubs",
+          "contributions": 2
+        }
+      ]
+    },
+    {
+      "repo": "Neuro-Mechatronics-Interfaces/NML_Hand_Exo",
+      "contributors": [
+        {
+          "login": "Jshulgach",
+          "contributions": 84
+        },
+        {
+          "login": "m053m716",
+          "contributions": 33
+        },
+        {
+          "login": "zkushnir",
+          "contributions": 22
+        },
+        {
+          "login": "cwalsh27",
+          "contributions": 10
+        },
+        {
+          "login": "dependabot[bot]",
+          "contributions": 7
+        },
+        {
+          "login": "connorchang100",
+          "contributions": 2
+        },
+        {
+          "login": "kritikackercmu",
+          "contributions": 1
+        }
+      ]
+    },
+    {
+      "repo": "Neuro-Mechatronics-Interfaces/TinyNML",
+      "contributors": [
+        {
+          "login": "Jshulgach",
+          "contributions": 10
+        },
+        {
+          "login": "lokichubs",
+          "contributions": 1
+        }
+      ]
+    }
+  ],
+  "demoFileHistory": [
+    {
+      "id": "aruco-tracking",
+      "history": [
+        {
+          "sha": "0fe66608ee5bebe0b1eeaf36797460acad39b117",
+          "author": "Jshulgach",
+          "url": "https://github.com/Jshulgach/ArUco_Pose_Estimation/commit/0fe66608ee5bebe0b1eeaf36797460acad39b117",
+          "message": "initial commit"
+        }
+      ]
+    },
+    {
+      "id": "vision-language",
+      "history": [
+        {
+          "sha": "dab099475b543b998ebf0072f6ef14bc103f070e",
+          "author": "Jshulgach",
+          "url": "https://github.com/Jshulgach/Grounded-SAM-2-Stream/commit/dab099475b543b998ebf0072f6ef14bc103f070e",
+          "message": "first major commit"
+        }
+      ]
+    },
+    {
+      "id": "embedded-voice",
+      "history": [
+        {
+          "sha": "8e54257486ee7b1dd50dd14e2c5519c7912b5606",
+          "author": "Jshulgach",
+          "url": "https://github.com/Jshulgach/ArduinoGPT/commit/8e54257486ee7b1dd50dd14e2c5519c7912b5606",
+          "message": ".gif"
+        }
+      ]
+    }
+  ]
+}

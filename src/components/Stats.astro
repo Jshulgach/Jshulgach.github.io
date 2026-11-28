@@ -1,0 +1,22 @@
+---
+import stats from '../data/github-stats.json';
+import pypi from '../data/pypi-stats.json';
+const format = (value: number | null) => value === null ? '—' : new Intl.NumberFormat('en-US').format(value);
+const date = (value: string | null) => value ? new Date(value).toLocaleDateString('en-US', { timeZone: 'America/New_York', month: 'short', day: 'numeric', year: 'numeric' }) : 'Snapshot pending';
+---
+<section class="impact" aria-labelledby="impact-title">
+  <div class="section-heading"><div><h2 id="impact-title">Open source.</h2></div><a class="text-link" href="https://github.com/Jshulgach">GitHub ↗</a></div>
+  <div class="stats-grid">
+    <div><strong>{format(pypi.totalDownloads)}</strong><span>PyPI downloads · lifetime</span></div>
+    <div><strong>{format(stats.stars)}</strong><span>Stars · personal + lab repos</span></div>
+    <div><strong>{pypi.updatedAt ? format(pypi.packages.length) : '—'}</strong><span>Published Python packages</span></div>
+  </div>
+  {pypi.updatedAt && <p class="impact-caption">{format(pypi.lastMonthDownloads)} PyPI downloads in the last 30 days · Snapshot {date(pypi.updatedAt)}</p>}
+  <details class="stats-details"><summary>Download breakdown & sources</summary>
+    <p>Lifetime PyPI downloads are reported by <a href="https://pepy.tech/pepy-api">Pepy</a>; the last 30 days are reported by <a href="https://pypistats.org/api/">PyPIStats</a>, excluding known mirrors. These sources use different filtering. Downloads may include repeat installations, automated builds, and mirror traffic; they are not a count of unique users.</p>
+    {pypi.updatedAt ? <div class="download-table-wrap"><table class="download-table"><caption>PyPI packages · Snapshot {date(pypi.updatedAt)}</caption><thead><tr><th scope="col">Package</th><th scope="col">Lifetime</th><th scope="col">Last 30 days</th></tr></thead><tbody>{pypi.packages.map(item => <tr><th scope="row"><a href={item.pypi}>{item.name} ↗</a></th><td><a href={`https://pepy.tech/projects/${item.name}`}>{format(item.totalDownloads)}</a></td><td><a href={`https://pypistats.org/packages/${item.name}`}>{format(item.lastMonthDownloads)}</a></td></tr>)}</tbody></table></div> : <p>Package counts are awaiting a complete successful refresh.</p>}
+    <p>GitHub snapshot {date(stats.updatedAt)}: {format(stats.releaseDownloads)} release-asset downloads across {stats.updatedAt ? format(stats.repositories.length) : '—'} public source repositories. GitHub releases are counted separately from PyPI. Source ZIPs and clones are not included.</p>
+    <p>{stats.scope} Each repository and normalized PyPI package is counted once.</p>
+    <div class="stat-accounts"><a href="https://pypi.org/user/Jshulgach/">PyPI profile ↗</a><a href="https://github.com/Jshulgach">Jshulgach ↗</a><a href="https://github.com/Neuro-Mechatronics-Interfaces">Neuro-Mechatronics-Interfaces ↗</a></div>
+  </details>
+</section>

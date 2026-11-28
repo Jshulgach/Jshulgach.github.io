@@ -1,0 +1,62 @@
+---
+import '../styles/global.css';
+import '../styles/studio.css';
+import '../styles/cyan.css';
+import '../styles/editorial.css';
+import '../styles/fieldbook.css';
+import '../styles/demo-first.css';
+import '../styles/media-pages.css';
+import { profile } from '../data/profile';
+interface Props { title?: string; description?: string; bodyClass?: string; image?: string; }
+const { title = 'Jonathan Shulgach — Researcher & Maker', description = 'Wearable sensing, assistive robotics, and creative engineering. Jonathan Shulgach is a Mechanical Engineering PhD candidate at Carnegie Mellon University.', bodyClass = 'studio', image = '/media/b1156deef2b2.webp' } = Astro.props;
+const navigation = [['Research', '/research/'], ['Projects', '/projects/'], ['Publications', '/publications/'], ['About', '/about/'], ['Creative', '/creative/'], ['News', '/news/']];
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#05090d" />
+    <title>{title}</title>
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={new URL(image, Astro.site)} />
+    <meta name="twitter:card" content="summary" />
+    <link rel="sitemap" href="/sitemap.xml" />
+  </head>
+  <body class={bodyClass}>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header shell">
+      <a class="wordmark" href="/" aria-label="Jonathan Shulgach home">JS<span class="wordmark-dot">.</span><span class="wordmark-name">Jonathan Shulgach</span></a>
+      <nav aria-label="Main navigation">
+        {navigation.map(([label, href]) => <a href={href} aria-current={Astro.url.pathname.startsWith(href) ? 'page' : undefined}>{label}</a>)}
+        <a class="nav-cv" href={profile.cv}>CV ↗</a>
+      </nav>
+    </header>
+    <main id="main"><slot /></main>
+    <footer class="site-footer shell">
+      <div><a class="wordmark" href="/">JS<span class="wordmark-dot">.</span></a><p>Curious about humans.<br />Always building something.</p></div>
+      <div class="footer-links"><a href={profile.github}>GitHub ↗</a><a href={profile.scholar}>Google Scholar ↗</a><a href={profile.linkedin}>LinkedIn ↗</a><a href="/outreach/">Outreach</a><a href="/news/">News & appearances</a><a href="/blog/">Notes & updates</a><a href="/contact/">Get in touch ↗</a></div>
+      <small>© {new Date().getFullYear()} Jonathan Shulgach · Pittsburgh, PA</small>
+    </footer>
+  </body>
+</html>
+<script>
+  import '../scripts/live-updates';
+  const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+  document.querySelectorAll<HTMLElement>('[data-reactive]').forEach(surface => {
+    surface.addEventListener('pointermove', event => {
+      if (motionPreference.matches || event.pointerType !== 'mouse') return;
+      const rect = surface.getBoundingClientRect();
+      surface.style.setProperty('--pointer-x', `${(event.clientX - rect.left) / rect.width * 100}%`);
+      surface.style.setProperty('--pointer-y', `${(event.clientY - rect.top) / rect.height * 100}%`);
+    });
+    surface.addEventListener('pointerleave', () => { surface.style.removeProperty('--pointer-x'); surface.style.removeProperty('--pointer-y'); });
+  });
+</script>

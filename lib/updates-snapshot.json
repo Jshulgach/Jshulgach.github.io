@@ -1,0 +1,237 @@
+{
+  "checkedAt": "2026-11-18T01:38:40.546Z",
+  "coverage": [
+    {
+      "date": "2026-07-15",
+      "outlet": "PyData Pittsburgh",
+      "title": "June Event Recap",
+      "headline": "June Event Recap",
+      "summary": "",
+      "url": "https://news.pypgh.org/p/june-event-recap",
+      "kind": "News"
+    },
+    {
+      "date": "2026-06-25",
+      "outlet": "PyData Pittsburgh",
+      "title": "Tonight! Robot-assisted Exoskeletons for Individuals with Spinal Cord Injury",
+      "headline": "Tonight! Robot-assisted Exoskeletons for Individuals with Spinal Cord Injury",
+      "summary": "",
+      "url": "https://news.pypgh.org/p/tonight-robot-assisted-exoskeletons",
+      "kind": "News"
+    },
+    {
+      "date": "2026-06-19",
+      "outlet": "CMU Swartz Center",
+      "title": "CMU announces its 2026–27 Innovation Commercialization Fellows",
+      "headline": "CMU announces its 2026–27 Innovation Commercialization Fellows",
+      "summary": "",
+      "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/faculty-and-deep-tech-resources/phd-innovation-commercialization-fellows/2026-27-cohort-announcement.html",
+      "kind": "News"
+    },
+    {
+      "date": "2026-06-03",
+      "outlet": "PyData Pittsburgh",
+      "title": "Robot-assisted Exoskeletons for Individuals with Spinal Cord Injury",
+      "headline": "Robot-assisted Exoskeletons for Individuals with Spinal Cord Injury",
+      "summary": "",
+      "url": "https://news.pypgh.org/p/robot-assisted-exoskeletons-for-individuals",
+      "kind": "News"
+    },
+    {
+      "date": "2026-05-29",
+      "outlet": "PyData Pittsburgh",
+      "title": "May Event Recap",
+      "headline": "May Event Recap",
+      "summary": "",
+      "url": "https://news.pypgh.org/p/may-event-recap",
+      "kind": "News"
+    },
+    {
+      "date": "2026-04-27",
+      "outlet": "CMU Mechanical Engineering",
+      "title": "MechE takes the stage during NFL Draft week",
+      "headline": "MyoVerse on the Draft Week stage.",
+      "summary": "CMU covered MyoVerse’s selection as one of six finalists in the Forge to Field AI Pitch Competition.",
+      "url": "https://www.meche.engineering.cmu.edu/news/2026/04/27-NFLdraft.html",
+      "kind": "University news"
+    },
+    {
+      "date": "2026-04-22",
+      "outlet": "Carnegie Mellon University",
+      "title": "Sports Tech Featured in High‑Stakes Draft Week AI Showdown",
+      "headline": "Sports Tech Featured in High‑Stakes Draft Week AI Showdown",
+      "summary": "",
+      "url": "https://www.cmu.edu/news/stories/archives/2026/april/sports-tech-featured-in-high-stakes-draft-week-ai-showdown",
+      "kind": "News"
+    },
+    {
+      "date": "2025-11-25",
+      "outlet": "Pittsburgh Startup News",
+      "title": "Hack-A-Startup 2025 at Carnegie Mellon University",
+      "headline": "Hack-A-Startup 2025 at Carnegie Mellon University",
+      "summary": "",
+      "url": "https://pittsburghstartupnews.substack.com/p/hack-a-startup-2025-at-carnegie-mellon",
+      "kind": "News"
+    },
+    {
+      "date": "2025-03-03",
+      "outlet": "CMU Mellon College of Science",
+      "title": "Through 3MT, Doctoral Students Share Accessible Research",
+      "headline": "Through 3MT, Doctoral Students Share Accessible Research",
+      "summary": "",
+      "url": "https://www.cmu.edu/mcs/news-events/2025/0303-three-minute-thesis",
+      "kind": "News"
+    },
+    {
+      "date": "2023-10-06",
+      "outlet": "CMU College of Engineering",
+      "title": "A new course for prosthetics care",
+      "headline": "Engineering with people at the center.",
+      "summary": "A profile of my prosthetics education work, nonprofit involvement, and interest in human–technology interaction.",
+      "url": "https://engineering.cmu.edu/news-events/news/2023/10/06-new-course-prosthetics.html",
+      "kind": "Feature story"
+    }
+  ],
+  "publications": [
+    {
+      "id": "41903116",
+      "date": "2026-03-28",
+      "year": 2026,
+      "title": "Magnetoelectric Nanoparticle-Based Wireless Brain-Computer Interface: Underlying Physics and Projected Technology Pathway.",
+      "doi": "10.1002/advs.202524329",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41903116/",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "authors": [
+        "Elric Zhang",
+        "Max Shotbolt",
+        "Mostafa Abdel-Mottaleb",
+        "Shawnus Chen",
+        "Victoria Andre",
+        "Jieyuan Tian",
+        "Jonathan Shulgach",
+        "Max Murphy",
+        "Brian Noga",
+        "Ping Liang",
+        "Darcy Griffin",
+        "Douglas Weber",
+        "Marta Pardo",
+        "Salvador Pane",
+        "Sakhrat Khizroev"
+      ],
+      "type": "Publication"
+    },
+    {
+      "id": "41520778",
+      "date": "2026-01-10",
+      "year": 2026,
+      "title": "Reducing scalp pain for pTES of motor cortex using background hums.",
+      "doi": "10.1016/j.brs.2026.103024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41520778/",
+      "journal": "Brain stimulation",
+      "authors": [
+        "Mats Forssell",
+        "Rabira Tusi",
+        "Jeehyun Kim",
+        "Maxwell D Murphy",
+        "Jonathan A Shulgach",
+        "Prakarsh Yadav",
+        "Alonso Buitano Tang",
+        "Maya Maurer",
+        "Vishal Jain",
+        "Douglas J Weber",
+        "Benedict J Alter",
+        "Pulkit Grover"
+      ],
+      "type": "Letter"
+    },
+    {
+      "id": "41335637",
+      "date": "2025-07-01",
+      "year": 2025,
+      "title": "Preliminary study of steerable pulsed transcranial electrical stimulation (TES) of motor cortex in humans.",
+      "doi": "10.1109/embc58623.2025.11253222",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41335637/",
+      "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+      "authors": [
+        "Mats Forssell",
+        "Maxwell D Murphy",
+        "Vishal Jain",
+        "Jonathan A Shulgach",
+        "Derya Z Tansel",
+        "Jiaming Cao",
+        "Shanila Reza",
+        "Maysamreza Chamanzar",
+        "Darcy Griffin",
+        "Gary K Fedder",
+        "Douglas J Weber",
+        "Pulkit Grover"
+      ],
+      "type": "Publication"
+    },
+    {
+      "id": "36744037",
+      "date": "2023-01-19",
+      "year": 2023,
+      "title": "Physiological changes associated with copper sulfate-induced nausea and retching in felines.",
+      "doi": "10.3389/fphys.2023.1077207",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36744037/",
+      "journal": "Frontiers in physiology",
+      "authors": [
+        "Charles P Murphey",
+        "Jonathan A Shulgach",
+        "Pooja R Amin",
+        "Nerone K Douglas",
+        "John P Bielanin",
+        "Jacob T Sampson",
+        "Charles C Horn",
+        "Bill J Yates"
+      ],
+      "type": "Publication"
+    },
+    {
+      "id": "34155231",
+      "date": "2021-06-21",
+      "year": 2021,
+      "title": "Selective stimulation of the ferret abdominal vagus nerve with multi-contact nerve cuff electrodes.",
+      "doi": "10.1038/s41598-021-91900-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34155231/",
+      "journal": "Scientific reports",
+      "authors": [
+        "Jonathan A Shulgach",
+        "Dylan W Beam",
+        "Ameya C Nanivadekar",
+        "Derek M Miller",
+        "Stephanie Fulton",
+        "Michael Sciullo",
+        "John Ogren",
+        "Liane Wong",
+        "Bryan L McLaughlin",
+        "Bill J Yates",
+        "Charles C Horn",
+        "Lee E Fisher"
+      ],
+      "type": "Publication"
+    },
+    {
+      "id": "33391176",
+      "date": "2020-12-18",
+      "year": 2020,
+      "title": "Responses of Neurons in the Medullary Lateral Tegmental Field and Nucleus Tractus Solitarius to Vestibular Stimuli in Conscious Felines.",
+      "doi": "10.3389/fneur.2020.620817",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33391176/",
+      "journal": "Frontiers in neurology",
+      "authors": [
+        "John P Bielanin",
+        "Nerone O Douglas",
+        "Jonathan A Shulgach",
+        "Andrew A McCall",
+        "Derek M Miller",
+        "Pooja R Amin",
+        "Charles P Murphey",
+        "Susan M Barman",
+        "Bill J Yates"
+      ],
+      "type": "Publication"
+    }
+  ]
+}

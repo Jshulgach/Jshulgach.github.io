@@ -1,0 +1,10 @@
+{
+  "repository": "Neuro-Mechatronics-Interfaces/python-open-ephys",
+  "path": "docs/figs/pipeline.png",
+  "sourceCommit": "c0e9a93c20003eb2bc9a22f5601025fc4398dfff",
+  "gitBlob": "385434b1d3c33dbed57faaa506a5e72b901676ab",
+  "localSource": "assets/demo-sources/open-ephys-pipeline.png",
+  "output": "public/research-media/open-ephys-pipeline.webp",
+  "context": "Existing public repository figure, not a current app recording or a new hardware/measurement validation. Shared project; attribution retained on project page.",
+  "outputSha256": "c6e46db11d6d5bbf62f7d8cbcc1a8465bdd9d9e7656e9466f2091165541b4c42"
+}

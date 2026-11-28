@@ -1,0 +1,37 @@
+---
+import DemoVideo from './DemoVideo.astro';
+import {coverage,formatNewsDate} from '../data/news';
+import pypi from '../data/pypi-stats.json';
+const latest=coverage[0];
+const format=(value:number)=>new Intl.NumberFormat('en-US').format(value);
+const downloads=pypi.packages.reduce((sum,item)=>sum+(item.totalDownloads||0),0);
+const snapshotDate=new Date(pypi.updatedAt).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'America/New_York'});
+---
+ <section class="apple-opening">
+  <p class="apple-name">Jonathan Shulgach</p>
+  <h1>Human intent.<br/><span>In motion.</span></h1>
+  <p class="apple-intro">Wearable sensing and assistive robotics.<br/>PhD research at Carnegie Mellon.</p>
+  <a class="study-link" href="/research/">Explore the research <span>↗</span></a>
+  <figure class="apple-hero-film"><DemoVideo id="myohand-exo-replay" label="Offline MyoHand and fitted exoskeleton CAD replay" ambient/><figcaption>MyoHand + exoskeleton · Offline CAD replay</figcaption></figure>
+ </section>
+ <aside class="apple-announcement" aria-label="Latest news"><div data-live-news><p><time data-news-date datetime={latest.date}>{formatNewsDate(latest.date)}</time></p><a data-news-title href={latest.url}>{latest.headline} ↗</a></div><a href="/news/">News & appearances ↗</a></aside>
+ <section class="apple-chapter apple-signals">
+  <h2>MAVIS.<br/><span>Motion, tracked.</span></h2>
+  <figure><DemoVideo id="mavis-tracking" label="MAVIS hand-pose tracking on prerecorded video"/><figcaption>MAVIS · Hand-pose tracking</figcaption></figure>
+  <a class="study-link" href="/projects/hand-landmark-tracker/">Explore MAVIS ↗</a>
+ </section>
+ <section class="apple-chapter apple-tracking">
+  <h2>Dodecahedron.<br/><span>Tracked in 3D.</span></h2>
+  <figure><DemoVideo id="aruco-dodecahedron" label="Dodecahedron pose tracking, synthetic replay" ambient/><figcaption>Dodecahedron tracking · Synthetic replay</figcaption></figure>
+  <a class="study-link" href="/projects/aruco-pose-estimation/">Explore 3D tracking ↗</a>
+ </section>
+ <section class="apple-chapter apple-arm">
+  <div><h2>Mini-Arm.<br/><span>Six axes.</span></h2><a class="study-link" href="/projects/mini-arm/">Explore the build ↗</a></div>
+  <figure><DemoVideo id="miniarm-motion" label="Mini-Arm six-axis URDF CAD animation" ambient/><figcaption>URDF CAD animation</figcaption></figure>
+ </section>
+ <section class="apple-chapter apple-creative">
+  <figure><img src="/media/63cd875833f3.webp" alt="Finished Revan mask made for a Star Wars fan film" width="900" height="1000" loading="lazy"/></figure>
+  <div><h2>Beyond<br/><span>the lab.</span></h2><a class="study-link" href="/creative/">Creative work ↗</a></div>
+ </section>
+ <section class="apple-downloads" aria-label="Total Python package downloads"><strong>{format(downloads)}</strong><p>PyPI downloads</p><details><summary>Packages & sources</summary><div><p>Lifetime totals · {snapshotDate}</p><ul>{pypi.packages.map(item=><li><a href={`https://pepy.tech/projects/${item.name}`}>{item.name} ↗</a><span>{format(item.totalDownloads||0)}</span></li>)}</ul><a href="https://pepy.tech/pepy-api">Source: Pepy ↗</a></div></details></section>
+ <div class="apple-end"><a class="study-link" href="/projects/">All projects ↗</a></div>

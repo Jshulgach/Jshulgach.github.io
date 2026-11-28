@@ -1,0 +1,57 @@
+{
+  "sourceCommit": "c95ab86f8a7969cfdd0986fc4d6d1371aa66465f",
+  "units": "meters",
+  "purpose": "Original joint-frame registered ROS meshes; raw printing STLs remain unchanged in the parent directory.",
+  "files": [
+    {
+      "file": "base_link.STL",
+      "sourcePath": "miniarm_ros/miniarm_description/meshes/base_link.STL",
+      "sha256": "16638a8085feb49f12f940bf8915b720d226e80de61e73b5034be13a7f75466c"
+    },
+    {
+      "file": "electronics_link.STL",
+      "sourcePath": "miniarm_ros/miniarm_description/meshes/electronics_link.STL",
+      "sha256": "4443eac159d0eea4be5e29104b5e41f668437aae1df99abe0d43be3df92fcd44"
+    },
+    {
+      "file": "link_1.STL",
+      "sourcePath": "miniarm_ros/miniarm_description/meshes/link_1.STL",
+      "sha256": "30d4fe4c0e80965923f840dee24a58e03ccd867b4075b8d0ddd2dbba692e60cf"
+    },
+    {
+      "file": "link_2.STL",
+      "sourcePath": "miniarm_ros/miniarm_description/meshes/link_2.STL",
+      "sha256": "e6ca0bc0f382065e7bf5c9abddcd7b39b83b6f48a803c24d4b764c6dd96edfce"
+    },
+    {
+      "file": "link_3.STL",
+      "sourcePath": "miniarm_ros/miniarm_description/meshes/link_3.STL",
+      "sha256": "bfb7ed55f50687d3bd993b3eab77894837830abd3465b54d7fcb71c5d8b4ea5a"
+    },
+    {
+      "file": "link_4.STL",
+      "sourcePath": "miniarm_ros/miniarm_description/meshes/link_4.STL",
+      "sha256": "71028fbfadc1089e274c92c7f29369057a4cc243147c082115f83472f52529af"
+    },
+    {
+      "file": "link_5.STL",
+      "sourcePath": "miniarm_ros/miniarm_description/meshes/link_5.STL",
+      "sha256": "7e63ee1f6318284dc14ba1ae4c87bfa4b11aa5c3307f50e90aae9117c3f3ec4b"
+    },
+    {
+      "file": "gripper_link.STL",
+      "sourcePath": "miniarm_ros/miniarm_description/meshes/gripper_link.STL",
+      "sha256": "cc61a2ff12edf7f61cbbe8a760da708cafc4540ac091d12e6be5ccbb2990f7d5"
+    },
+    {
+      "file": "knuckle_link.STL",
+      "sourcePath": "miniarm_ros/miniarm_description/meshes/knuckle_link.STL",
+      "sha256": "8129478789ffddd078b2b0db9d16a22dcda6afd89414ebd084e10aadc42c9a61"
+    },
+    {
+      "file": "finger_link.STL",
+      "sourcePath": "miniarm_ros/miniarm_description/meshes/finger_link.STL",
+      "sha256": "1c3f2578d8f5aa1727408a36751513e7cb1d0d1db090804188bc5e6ef58653e9"
+    }
+  ]
+}

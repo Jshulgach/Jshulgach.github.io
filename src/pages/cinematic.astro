@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import DemoVideo from '../components/DemoVideo.astro';
+import Timeline from '../components/Timeline.astro';
+import Stats from '../components/Stats.astro';
+import { profile, research } from '../data/profile';
+const experiments = [
+  { id: 'aruco-dodecahedron', number: '02', label: 'ArUco pose tracking demonstration', title: 'Giving machines a sense of space.', text: 'Custom marker geometry and OpenCV pose estimation. The demo file matches the project repository.', href: '/projects/aruco-pose-estimation/', category: 'Computer vision / pose estimation' },
+  { id: 'vision-language', number: '03', label: 'Historical Grounded Stream object-detection demo', title: 'A different way to talk to vision.', text: 'A historical object-detection experiment. The current application provides local object search with Grounding DINO.', href: '/projects/grounded-sam-stream/', category: 'Historical object-detection experiment' },
+];
+---
+<Base title="Jonathan Shulgach — Mechatronics, Research & Making" bodyClass="cinematic">
+  <section class="cinema-hero" aria-labelledby="hero-title">
+    <div class="hero-film"><DemoVideo id="aruco-dodecahedron" label="Dodecahedron tracking, synthetic replay" ambient /></div>
+    <div class="hero-content shell">
+      <p class="eyebrow"><span class="status-dot"></span> Jonathan Shulgach / Researcher. Engineer. Maker.</p>
+      <h1 id="hero-title">IDEAS INTO<br /><em>MOTION.</em></h1>
+      <div class="hero-bottom"><div><p class="hero-intro">I build things that sense, move, and connect.<br />Wearable electronics. Assistive robots. The occasional movie prop.</p><div class="hero-actions"><a class="button" href="#in-motion">See it in action <span>↘</span></a><a class="text-link" href="/research/">Explore the research ↗</a></div></div><div class="hero-stamp"><span>PhD candidate · Carnegie Mellon</span><span>Mechanical Engineering</span><span>Neuromechatronics Lab</span></div></div>
+    </div>
+    <div class="hero-film-label"><span>01 / From the workbench</span><a href="/projects/aruco-pose-estimation/">ArUco tracking · repository demo ↗</a></div>
+  </section>
+  <div class="discipline-band"><div class="shell"><span>Human signals</span><span aria-hidden="true">+</span><span>Moving machines</span><span aria-hidden="true">+</span><span>Open-source thinking</span><span aria-hidden="true">+</span><span>Hands-on making</span></div></div>
+
+  <section class="section shell research-overview" id="research"><div class="section-heading"><div><p class="eyebrow">01 / The question behind the hardware</p><h2>How do we make<br /><em>machines more human?</em></h2></div><p class="section-intro">My research connects muscle activity, wearable sensing, and assistive robotics. I work across the stack—from the electronics to the code that makes a prototype respond.</p></div><div class="research-grid">{research.map(area => <article><span class="research-number">/{area.number}</span><h3>{area.title}</h3><p>{area.text}</p><span class="micro-label">{area.tags}</span></article>)}</div><a class="text-link section-link" href="/research/">Inside the research ↗</a></section>
+
+  <section class="section motion-section" id="in-motion"><div class="shell"><div class="section-heading"><div><p class="eyebrow">02 / Proof of motion</p><h2>Less imagining.<br /><em>More making it work.</em></h2></div><a class="text-link" href="/projects/">Explore all projects ↗</a></div>
+    <article class="spotlight-project"><div class="spotlight-media"><img src="/media/verified-nml-hand-exo.webp" alt="NML Hand Exoskeleton and controller render from the lab repository" width="1000" height="850" loading="lazy" /></div><div class="spotlight-copy"><p class="eyebrow">01 / Collaborative lab software</p><h3>Every movement<br />starts somewhere.</h3><p>A shared lab project. My documented contributions include Python controls, EMG intent-decoding workflows, and integration of continuous finger-angle commands.</p><div class="tags"><span>Mechatronics</span><span>Python</span><span>Human–machine interfaces</span></div><a class="text-link" href="/projects/nml-hand-exo/">Explore the hand exoskeleton ↗</a></div></article>
+    <div class="demo-grid">{experiments.map(item => <article><DemoVideo id={item.id} label={item.label} /><div class="demo-caption"><span>{item.number} / {item.category}</span><h3><a href={item.href}>{item.title} ↗</a></h3><p>{item.text}</p></div></article>)}</div>
+    <div class="build-strip"><a href="/projects/mini-arm/"><img src="/renders/mini-arm-cinematic.webp" alt="Cinematic Mini-Arm render from registered URDF geometry" width="1800" height="1260" loading="lazy" /><div><span class="eyebrow">04 / Small robot. Big rabbit hole.</span><h3>Mini-Arm ↗</h3><p>Six axes. Printed parts. Kinematics on a microcontroller.</p></div></a><a href="/projects/python-intan/"><img src="/media/fdb0795f0aa7.webp" alt="Python Intan research software" width="600" height="600" loading="lazy" /><div><span class="eyebrow">05 / Tools for the next experiment</span><h3>Python Intan ↗</h3><p>Acquisition, streaming, and signal processing for electrophysiology.</p></div></a></div>
+  </div></section>
+
+
+  <section class="impact-section"><div class="shell section"><Stats /></div></section>
+
+  <section class="section workshop-section" id="workshop"><div class="shell"><div class="section-heading"><div><p class="eyebrow">03 / The other workbench</p><h2>Engineer brain.<br /><em>Maker hands.</em></h2></div><p class="section-intro">Cardboard becomes armor. Silicone becomes a character. Electronics bring a painting to life. Same curiosity, different tools.</p></div><div class="workshop-mosaic"><a class="workshop-main" href="/creative/"><img src="/media/63cd875833f3.webp" alt="Finished Revan mask made for a Star Wars fan film" width="900" height="1000" loading="lazy" /><div class="image-caption"><span>Props / costumes / practical effects</span><h3>A little engineering.<br />A lot of imagination. ↗</h3></div></a><a href="/creative/#-lightyears-2015"><img src="/media/e8e5c12de054.webp" alt="Jonathan with the alien costumes created for Lightyears" width="700" height="700" loading="lazy" /><div class="image-caption"><span>Film / Lightyears, 2015</span><h3>Building other worlds. ↗</h3></div></a><a href="/projects/soundfx-painting/"><img src="/media/verified-soundfx-painting.webp" alt="Painting by Gabriella Kostadinova with sound-trigger electronics by Jonathan" width="700" height="700" loading="lazy" /><div class="image-caption"><span>My electronics / painting by Gabriella Kostadinova</span><h3>A painting with a voice. ↗</h3></div></a></div><a class="text-link section-link" href="/creative/">The creative portfolio ↗</a></div></section>
+
+  <section class="section shell maker-about"><img src="/media/b1156deef2b2.webp" alt="Jonathan Shulgach" width="360" height="400" loading="lazy" /><div><p class="eyebrow">The person behind the prototypes</p><h2>Curious enough to ask.<br /><em>Stubborn enough to build.</em></h2><p>I’m Jonathan—a first-generation American, a mechatronics researcher, and a lifelong nerd for how things work. I’m happiest connecting ideas across disciplines and turning them into something real.</p><a class="text-link" href="/about/">More about me ↗</a></div></section>
+  <section class="section shell"><div class="section-heading"><div><p class="eyebrow">04 / The path so far</p><h2>Built one<br /><em>experiment at a time.</em></h2></div><a class="text-link" href={profile.cv}>Download CV ↓</a></div><Timeline /></section>
+  <section class="section shell collaboration"><p class="eyebrow">Have a good problem?</p><h2>LET’S BUILD<br /><em>SOMETHING.</em></h2><div class="hero-actions"><a class="button" href={`mailto:${profile.email}`}>Make it happen ↗</a><a class="text-link" href="/contact/">Get in touch →</a></div></section>
+</Base>

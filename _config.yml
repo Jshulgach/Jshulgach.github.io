@@ -126,3 +126,20 @@ exclude:
   - .git
   - README.md
   - LICENSE
+
+  # Astro/Vercel source is excluded from the retained Jekyll build.
+  - src
+  - public
+  - api
+  - lib
+  - audit
+  - scripts
+  - tmp
+  - dist
+  - assets/demo-sources
+  - astro.config.mjs
+  - package.json
+  - pnpm-lock.yaml
+  - tsconfig.json
+  - vercel.json
+  - PROJECT_POLISH.md

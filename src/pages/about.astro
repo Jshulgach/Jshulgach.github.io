@@ -1,0 +1,13 @@
+---
+import HomeStudy from '../layouts/HomeStudy.astro';
+import Timeline from '../components/Timeline.astro';
+import DemoVideo from '../components/DemoVideo.astro';
+import {profile,timeline} from '../data/profile';
+---
+<HomeStudy variant="apple" preview={false} bodyClass="portfolio-page" title="About & Career Timeline — Jonathan Shulgach" image="/media/b1156deef2b2.webp">
+ <section class="portfolio-heading portfolio-split about-portrait"><div><h1>Engineer brain.<br/><span>Maker heart.</span></h1><p>Mechatronics researcher, first-generation American, and lifelong maker.</p><div class="portfolio-links"><a href={profile.cv}>Download CV ↓</a><a href={'mailto:'+profile.email}>Let’s connect ↗</a></div></div><figure class="portfolio-frame"><img src="/media/b1156deef2b2.webp" alt="Jonathan Shulgach" width="600" height="650" fetchpriority="high"/></figure></section>
+ <section class="portfolio-chapter portfolio-split"><figure class="portfolio-frame personal-photo"><img src="/media/efc1fe2a18db.webp" alt="Jonathan with a sloth" width="600" height="650" loading="lazy"/></figure><div><h2>Always curious.</h2><p>Robotics and biosignals in the lab. Props, costumes, and film projects after hours.</p><div class="portfolio-links"><a href="/creative/">Creative work ↗</a><a href="/outreach/">Teaching & outreach ↗</a></div></div></section>
+ <section class="portfolio-chapter portfolio-split"><div><h2>ArduinoGPT.</h2><p>Voice commands to light. Python/OpenAI processing, serial control, and an Arduino.</p><a class="study-link" href="https://github.com/Jshulgach/ArduinoGPT">Explore the experiment ↗</a></div><figure class="portfolio-frame"><DemoVideo id="embedded-voice" label="ArduinoGPT voice-command LED repository demo"/></figure></section>
+ <section class="portfolio-chapter portfolio-journey"><h2>Career & education.</h2><Timeline items={timeline.slice(0,3)}/><details class="journey-archive"><summary>Earlier education & outreach</summary><Timeline items={timeline.slice(3)}/></details></section>
+ <section class="portfolio-chapter portfolio-honors" id="honors"><h2>Selected honors.</h2><ul><li><time>2025</time><span>Graduate Conference Travel Fellowship · Carnegie Mellon</span></li><li><time>2022</time><span>Northeastern Maryland Technology Council keynote speaker</span></li><li><time>2021</time><span>DARPA Research Contributor Recognition</span></li><li><time>2019</time><span>Most Innovative Project · CMU Design Competition · Flexi-Luminaire</span></li></ul></section>
+</HomeStudy>

@@ -1,0 +1,46 @@
+{
+  "reviewedAt": "2026-11-17",
+  "method": "Read current local trees, all objects reachable from local non-shallow histories, and historical root READMEs. Confirmed current public README scope through GitHub connector. Extracted contact sheets for visual inspection; no hardware operated.",
+  "limits": "No fetch/reset; unavailable remote refs, external uploads and other storage not searched. Repository presence alone does not establish contribution or control causality.",
+  "projects": {
+    "mini-arm": {
+      "localHead": "666bbb4b03d323782290faaeea48405d480d64b5",
+      "readmeVersions": 17,
+      "committedVideoOrGifPaths": [],
+      "readmeVideoReferences": [],
+      "action": "Retain verified hardware photos; physical teleoperation/gripper capture requested as next media task. Dirty checkout preserved."
+    },
+    "aruco-pose-estimation": {
+      "localHead": "69303580e4e370be573d40a007edcc5885bbd2dd",
+      "asset": "site/assets/dodecahedron-demo.mp4",
+      "gitBlob": "6129ebab0cbb91e2a48b8ffe4f09e36d62eda801",
+      "introducedBy": "ecdc5bef33c8e87d7752eea22dbc2eccfd41a171",
+      "date": "2026-11-16",
+      "action": "Add synthetic 12-face pose demo to fieldbook and case page; retain earlier physical marker footage separately."
+    },
+    "python-intan": {
+      "localHead": "c3f05de0f1ea5cc57052f15b21157a7dda38b022",
+      "readmeVersions": 21,
+      "asset": "docs/source/examples/live_plotting_demo.gif",
+      "gitBlob": "f8908cc6a38a1a465f64d6a821810241f7c15e28",
+      "introducedBy": "136f11709061433cd409919ff2bb146a7b5a7c39",
+      "date": "2025-05-21",
+      "action": "Publish archived six-channel plot with scope caption and contributor credit."
+    },
+    "python-open-ephys": {
+      "localHead": "550df54c4386f64f1075d20dbefcf22babae3689",
+      "readmeVersions": 15,
+      "committedVideoOrGifPaths": [],
+      "readmeVideoReferences": [],
+      "action": "Keep diagrams; next capture should show offline file loading, raw/filtered trace, and output using approved example data."
+    }
+  },
+  "recoveredButExcluded": {
+    "asset": "docs/figs/arm_moving.gif",
+    "repository": "Neuro-Mechatronics-Interfaces/python-intan",
+    "introducedBy": "23c40267442ad2769a3f86871130fa2b690d2dae",
+    "gitBlob": "ebff71d15f40c19659b8f0fb6fd88572da157955",
+    "matchesWebsite": "assets/img/portfolio/python-intan-demo.gif",
+    "reason": "Repository origin recovered; hardware/control method and contribution need context. Earlier user request to skip remains in force."
+  }
+}

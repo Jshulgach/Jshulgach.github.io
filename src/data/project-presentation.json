@@ -1,0 +1,263 @@
+[
+  {
+    "id": "nml-hand-exo",
+    "name": "NML Hand Exo",
+    "tagline": "Human intent. Assisted motion.",
+    "accent": "#63edff",
+    "secondary": "#a689ff",
+    "kind": "Research hardware",
+    "mark": "exo",
+    "demo": "myohand-exo-replay",
+    "mediaLabel": "Offline MyoHand / CAD replay",
+    "guide": "https://github.com/Neuro-Mechatronics-Interfaces/NML_Hand_Exo#installation",
+    "setup": [
+      "Install the Python SDK in a virtual environment.",
+      "Follow the repository’s operator and calibration workflow.",
+      "Use the simulation preview to explore the integration."
+    ],
+    "install": "python -m pip install nml-hand-exo",
+    "note": "Shared lab hardware and software. Simulation footage is an offline local prototype; hardware operation requires supervised setup.",
+    "repository": "https://github.com/Neuro-Mechatronics-Interfaces/NML_Hand_Exo",
+    "role": "Co-author · SDK, controls & integration",
+    "source": "https://github.com/Neuro-Mechatronics-Interfaces/NML_Hand_Exo/blob/main/README.md",
+    "readmeSha": "1bd8ded24271cbca6b499511c0536f81f7a3ffe0"
+  },
+  {
+    "id": "python-intan",
+    "name": "Python Intan",
+    "tagline": "From electrophysiology to Python.",
+    "accent": "#65f5cf",
+    "secondary": "#63caff",
+    "kind": "Research software",
+    "mark": "signal",
+    "guide": "https://neuro-mechatronics-interfaces.github.io/python-intan/",
+    "setup": [
+      "Install the base package.",
+      "Choose a file-loading example or an RHX stream workflow.",
+      "Add GUI, ML, or video extras only when needed."
+    ],
+    "install": "python -m pip install python-intan",
+    "note": "Shared software for Intan systems. Hardware streaming requires Intan hardware and RHX; file workflows can be explored separately.",
+    "repository": "https://github.com/Neuro-Mechatronics-Interfaces/python-intan",
+    "role": "Co-author · Python research software",
+    "source": "https://github.com/Neuro-Mechatronics-Interfaces/python-intan/blob/main/README.md",
+    "readmeSha": "57cea7842824879717e898f1060422cca4018a47",
+    "demo": "intan-plotting-archive",
+    "mediaLabel": "Archived EMG plotting example · May 2025"
+  },
+  {
+    "id": "mini-arm",
+    "name": "Mini-Arm",
+    "tagline": "Six axes. One small workbench.",
+    "accent": "#ffca72",
+    "secondary": "#63edff",
+    "kind": "Robotics",
+    "mark": "arm",
+    "guide": "https://jshulgach.github.io/Mini-Arm/getting_started/quickstart.html",
+    "setup": [
+      "Start with the hardware and assembly guide.",
+      "Set up the CircuitPython controller and Python client.",
+      "Follow the documented calibration workflow before motion."
+    ],
+    "note": "Control and integration work, with upstream robot-arm and kinematics inspirations credited in the repository.",
+    "repository": "https://github.com/Jshulgach/Mini-Arm",
+    "role": "Firmware, control software & integration",
+    "source": "https://github.com/Jshulgach/Mini-Arm/blob/main/README.md",
+    "readmeSha": "e6dd126482facbc45f0ebc2dcfa775edb6f04046",
+    "imageLabel": "Mini-Arm · Cinematic CAD render",
+    "demo": "miniarm-motion",
+    "mediaLabel": "Mini-Arm · URDF CAD animation"
+  },
+  {
+    "id": "tinynml",
+    "name": "TinyNML",
+    "tagline": "Small boards. Useful intelligence.",
+    "accent": "#b3a0ff",
+    "secondary": "#63edff",
+    "kind": "Embedded research",
+    "mark": "neural",
+    "guide": "https://github.com/Neuro-Mechatronics-Interfaces/TinyNML#readme",
+    "setup": [
+      "Choose one of the individual experiments.",
+      "Use its Pico SDK or CircuitPython setup.",
+      "Follow that experiment’s wiring and input requirements."
+    ],
+    "note": "A collaborative collection of experiments, rather than one interchangeable firmware package.",
+    "repository": "https://github.com/Neuro-Mechatronics-Interfaces/TinyNML",
+    "role": "Developer · shared embedded research projects",
+    "source": "https://github.com/Neuro-Mechatronics-Interfaces/TinyNML/blob/main/README.md",
+    "readmeSha": "9e5be8889ecccf99eaad31d57229a4e732bec74d",
+    "imageLabel": "Shared embedded research · repository image"
+  },
+  {
+    "id": "hand-landmark-tracker",
+    "name": "MAVIS",
+    "tagline": "Capture movement. Keep the context.",
+    "accent": "#68baff",
+    "secondary": "#80f7da",
+    "kind": "Computer vision",
+    "mark": "hand",
+    "guide": "https://github.com/Jshulgach/Hand-Landmark-Tracker#try-the-desktop-demo",
+    "setup": [
+      "Install the desktop GUI extra.",
+      "Run the documented backend diagnostic.",
+      "Explore capture, replay, and CSV export workflows."
+    ],
+    "install": "python -m pip install \"mavis-track[gui]\"",
+    "note": "Shared tracking workflows built on MediaPipe, with optional WiLoR support. Output is not a clinical measurement guarantee.",
+    "repository": "https://github.com/Jshulgach/Hand-Landmark-Tracker",
+    "role": "Contributor · tracking and capture workflows",
+    "source": "https://github.com/Jshulgach/mavis-track/blob/main/README.md",
+    "readmeSha": "961031451409e3645b7ad9dc66fe8dab768a694a",
+    "demo": "mavis-tracking",
+    "mediaLabel": "MAVIS · Hand-pose tracking"
+  },
+  {
+    "id": "aruco-pose-estimation",
+    "name": "ArUco Pose",
+    "tagline": "Calibrated 3D coordinates. From a printed target.",
+    "accent": "#63edff",
+    "secondary": "#ff9a70",
+    "kind": "Computer vision",
+    "mark": "marker",
+    "demo": "aruco-dodecahedron",
+    "mediaLabel": "Dodecahedron tracking · Synthetic replay",
+    "guide": "https://github.com/Jshulgach/ArUco_Pose_Estimation#try-it-without-a-camera",
+    "setup": [
+      "Clone the repository and follow its environment setup.",
+      "Run the included camera-free calibration and tracking clips.",
+      "Print targets and calibrate before using a real camera."
+    ],
+    "note": "OpenCV marker tracking and custom geometry. The lead demo uses rendered camera input; physical target accuracy has not been validated.",
+    "repository": "https://github.com/Jshulgach/ArUco_Pose_Estimation",
+    "role": "Pose-estimation tooling & custom geometry",
+    "source": "https://github.com/Jshulgach/aruco-pose/blob/main/README.md",
+    "readmeSha": "e67016e61d069f4ad9d04f74952d338a0d37de00"
+  },
+  {
+    "id": "microllm",
+    "name": "MicroLLM",
+    "tagline": "A tiny board with a cloud connection.",
+    "accent": "#ff92d0",
+    "secondary": "#63edff",
+    "kind": "Embedded experiment",
+    "mark": "voice",
+    "guide": "https://github.com/Jshulgach/MicroLLM",
+    "setup": [
+      "Review the Pico W, DAC, and wiring requirements.",
+      "Set up CircuitPython and the documented libraries.",
+      "Configure cloud-service credentials locally."
+    ],
+    "note": "The microcontroller runs client and audio experiments. Language-model inference and speech generation use external services.",
+    "repository": "https://github.com/Jshulgach/MicroLLM",
+    "role": "Embedded API & audio experiments",
+    "source": "https://github.com/Jshulgach/MicroLLM/blob/main/README.md",
+    "readmeSha": "1e8f6817d94a88de2ca2fdfd7bba5fd652bcabf1"
+  },
+  {
+    "id": "python-open-ephys",
+    "name": "Python Open Ephys",
+    "tagline": "Streams into experiments.",
+    "accent": "#7ce9ff",
+    "secondary": "#a8ff83",
+    "kind": "Research software",
+    "mark": "stream",
+    "guide": "https://github.com/Neuro-Mechatronics-Interfaces/python-open-ephys#getting-started",
+    "setup": [
+      "Install the base package.",
+      "Start with the recording loader and filtering example.",
+      "Add streaming and optional dependencies for your workflow."
+    ],
+    "install": "python -m pip install python-oephys",
+    "note": "Shared acquisition and analysis tooling, published as python-oephys. Live acquisition needs its own Open Ephys setup.",
+    "repository": "https://github.com/Neuro-Mechatronics-Interfaces/python-open-ephys",
+    "role": "Contributor · Python acquisition & analysis tools",
+    "source": "https://github.com/Neuro-Mechatronics-Interfaces/python-open-ephys/blob/main/README.md",
+    "readmeSha": "368e3ec97b60194790c410ac8c5627c0a68bd11a",
+    "imageLabel": "Python Open Ephys · repository logo"
+  },
+  {
+    "id": "yumi-ros2",
+    "name": "YuMi / ROS2",
+    "tagline": "Two arms. One planning workspace.",
+    "accent": "#b6a0ff",
+    "secondary": "#65ebff",
+    "kind": "Robotics integration",
+    "mark": "dual",
+    "guide": "https://github.com/Jshulgach/yumi_ros2#readme",
+    "setup": [
+      "Prepare the documented ROS2 Jazzy environment.",
+      "Build the workspace and dependencies.",
+      "Begin with the fake-controller and visualization workflow."
+    ],
+    "note": "ROS2 / MoveIt integration using ABB hardware and upstream robot descriptions. Simulation is not evidence of physical execution.",
+    "repository": "https://github.com/Jshulgach/yumi_ros2",
+    "role": "ROS2 / MoveIt configuration & integration",
+    "source": "https://github.com/Jshulgach/yumi_ros2/blob/main/README.md",
+    "readmeSha": "27f09f0ee5d044288890f78d4210ae9d0f113f2a"
+  },
+  {
+    "id": "grounded-sam-stream",
+    "name": "Grounded Stream",
+    "tagline": "Describe it. Find it in the scene.",
+    "accent": "#91ffba",
+    "secondary": "#63bfff",
+    "kind": "Vision application",
+    "mark": "search",
+    "demo": "vision-language",
+    "mediaLabel": "Historical object-detection experiment",
+    "guide": "https://github.com/Jshulgach/Grounded-SAM-2-Stream#quick-start",
+    "setup": [
+      "Clone the repository and create its virtual environment.",
+      "Install the documented vision and service extras.",
+      "Validate an example configuration before serving it."
+    ],
+    "note": "The current application provides Grounding DINO object detection. The archived demo does not establish current segmentation or tracking.",
+    "repository": "https://github.com/Jshulgach/Grounded-SAM-2-Stream",
+    "role": "Application, service & workflow development",
+    "source": "https://github.com/Jshulgach/Grounded-SAM-2-Stream/blob/main/README.md",
+    "readmeSha": "5e6b319a61f0f30c6d0b973999c8f3c509ea93a1"
+  },
+  {
+    "id": "desktop-arm",
+    "name": "Desktop Arm",
+    "tagline": "Bring the robot to the desk.",
+    "accent": "#ffac74",
+    "secondary": "#63edff",
+    "kind": "Robotics integration",
+    "mark": "desktop",
+    "guide": "https://github.com/Jshulgach/Desktop-Arm",
+    "setup": [
+      "Review the BCN3D Moveo-based hardware requirements.",
+      "Follow the Raspberry Pi and controller setup.",
+      "Choose the documented control or teleoperation example."
+    ],
+    "note": "Control software and integration on an upstream mechanical design; not a claim of original Moveo hardware design.",
+    "repository": "https://github.com/Jshulgach/Desktop-Arm",
+    "role": "Robot-control software & integration",
+    "source": "https://github.com/Jshulgach/Desktop-Arm/blob/ros-humble/README.md",
+    "readmeSha": "d0844d5a07a67b484be3514f26eb57768404a932",
+    "imageLabel": "BCN3D Moveo platform · repository image"
+  },
+  {
+    "id": "soundfx-painting",
+    "name": "SoundFX",
+    "tagline": "A painting with something to say.",
+    "accent": "#f6a8ff",
+    "secondary": "#ffc875",
+    "kind": "Creative electronics",
+    "mark": "painting",
+    "guide": "https://github.com/Jshulgach/SoundFX-Painting#readme",
+    "setup": [
+      "Review the board, speaker, and trigger wiring.",
+      "Prepare the sound files for the Adafruit FX board.",
+      "Use the documented trigger or serial-control approach."
+    ],
+    "note": "My electronics and sound integration; painting by Gabriella Kostadinova. The serial sketch builds on Adafruit’s example.",
+    "repository": "https://github.com/Jshulgach/SoundFX-Painting",
+    "role": "Electronics & sound-playback integration",
+    "source": "https://github.com/Jshulgach/SoundFX-Painting/blob/main/README.md",
+    "readmeSha": "1715ef312c0c05a943f605df7e55f21971e2012f",
+    "imageLabel": "Painting by Gabriella Kostadinova · sound electronics by Jonathan"
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "checked_date": "2026-11-17",
+  "scope": "Local Windows smoke checks using prerecorded repository inputs; not an accuracy or throughput benchmark.",
+  "capture_status": "Awaiting user-recorded application windows. No new UI videos published.",
+  "mavis": {
+    "repository": "https://github.com/Jshulgach/mavis-track",
+    "application_commit": "6dbce3f1bced910e02ac55a0fb83b3aecbc066fe",
+    "python": "3.11",
+    "mediapipe": "0.10.14",
+    "opencv": "4.13.0",
+    "input": "docs/source/_static/HandDynamic.mp4",
+    "input_sha256": "1ada4ab0268997836a9ab7bb3632f97f2d2b52a7438ee5d205b780de42203bf8",
+    "session": {
+      "schema_version": 1,
+      "created_at": "2026-11-17T18:37:07",
+      "source": "docs/source/_static/HandDynamic.mp4",
+      "max_hands": 1,
+      "coordinate_space": "image_normalized",
+      "timestamp_clock": "video_pts",
+      "apply_kalman": true,
+      "save_video": true,
+      "frame_count": 180,
+      "sampling_rate": 29.997537774356093,
+      "complete": true
+    },
+    "export": {
+      "variant": "landmarks",
+      "sampling_rate": 29.997537774356093,
+      "frame_count": 180,
+      "hand_slots": 1,
+      "coordinate_space": "image_normalized",
+      "timestamp_clock": "video_pts",
+      "files": [
+        "landmarks.csv",
+        "angles.csv",
+        "hands.csv"
+      ],
+      "first_image_size": [
+        1920,
+        1080
+      ],
+      "image_size_varies": false
+    },
+    "annotated_video_sha256": "0f1d5c030ffa42c52da8c53ad2d9de817ef02ca9a7445ee0df01f0ed77e9ace4",
+    "ui": "Studio preview visually checked: MediaPipe hands with landmark overlay and detection/FPS status."
+  },
+  "grounded_stream": {
+    "repository": "https://github.com/Jshulgach/Grounded-SAM-2-Stream",
+    "application_commit": "f6ae4f3280c945b01c8f107a584fd2466d0552c2",
+    "python": "3.11",
+    "torch": "2.10.0+cpu",
+    "transformers": "5.17.0",
+    "input": "assets/immature_stag.mp4",
+    "input_sha256": "52bc7d65a2a6fc5757c573d324b384e37f6243f5f51cca1fa74eb9176b576e8b",
+    "config": "examples/video.json",
+    "result": {
+      "schema_version": "1",
+      "id": "b2659a80d2b04343957373c60220f6cb",
+      "status": "completed",
+      "request": {
+        "targets": [
+          "deer"
+        ],
+        "source_ids": [
+          "deer-video"
+        ],
+        "duration_seconds": 10.0,
+        "timeout_seconds": 600.0
+      },
+      "created_at": "2026-11-17T18:32:35.562451-05:00",
+      "finished_at": "2026-11-17T18:33:57.917368-05:00",
+      "sources": {
+        "deer-video": {
+          "state": "stopped",
+          "processed_frames": 1,
+          "last_frame_at": "2026-11-17T18:33:37.799921-05:00"
+        }
+      },
+      "observations": [
+        {
+          "source_id": "deer-video",
+          "frame_id": "deer-video:1",
+          "captured_at": "2026-11-17T18:33:37.799921-05:00",
+          "media_time_ms": 0.0,
+          "original_width": 1920,
+          "original_height": 1080,
+          "capture_elapsed_ms": 406.0,
+          "detections": [
+            {
+              "label": "deer",
+              "score": 0.8944263458251953,
+              "box": [
+                0.3030359903971354,
+                0.08538344347918475,
+                0.7047027587890625,
+                0.9487249303747106
+              ]
+            }
+          ],
+          "width": 960,
+          "height": 540,
+          "inference_ms": 19975.97,
+          "model": "IDEA-Research/grounding-dino-tiny",
+          "model_revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+          "device": "cpu",
+          "peak_vram_mb": null,
+          "processed_at": "2026-11-17T18:33:57.916354-05:00",
+          "frame_age_ms": 20109.0,
+          "evidence_url": "/v1/searches/b2659a80d2b04343957373c60220f6cb/evidence/deer-video?frame_id=deer-video:1"
+        }
+      ],
+      "processed_frames": 1,
+      "error": null,
+      "metrics": {
+        "elapsed_ms": 82343.0,
+        "inference_p50_ms": 19975.97,
+        "inference_p95_ms": 19975.97,
+        "latency_sample_count": 1
+      }
+    },
+    "ui": "Browser workspace connected to local service and configured Deer sample; UI recording pending.",
+    "media_provenance": "Bundled input video; original filming credit not established by this check."
+  }
+}

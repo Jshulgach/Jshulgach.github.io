@@ -1,0 +1,62 @@
+/* Spacious inner pages sharing the homepage's type, navigation and cyan palette. */
+.portfolio-page{font-size:18px}
+.portfolio-page .study-nav a[aria-current=page]{color:#9bf1f8;text-decoration:underline;text-underline-offset:8px}
+.portfolio-heading,.portfolio-chapter,.portfolio-end{width:min(1160px,calc(100% - 64px));margin-inline:auto}
+.portfolio-heading{padding-block:75px 60px;text-align:center}
+.portfolio-heading.research-opening{padding-block:45px 30px}
+.portfolio-heading h1{font-size:clamp(3rem,6.5vw,5.3rem);line-height:1.05}
+.portfolio-heading h1 span{color:#8fd9e2}
+.portfolio-heading p,.portfolio-chapter p{font-size:1.125rem;line-height:1.7;color:#acc4d0;max-width:590px;margin:24px auto}
+.portfolio-links{display:flex;gap:12px 30px;justify-content:center;flex-wrap:wrap}
+.portfolio-links a,.portfolio-end a{display:inline-flex;align-items:center;min-height:48px;color:#7aeafa;font-size:1rem}
+.portfolio-chapter{padding-block:100px;border-top:1px solid #17303b}
+.portfolio-chapter h2{font-size:clamp(2.3rem,4.5vw,4rem);line-height:1.08;margin-bottom:30px}
+.portfolio-demo{text-align:center;border-top:0;padding-top:30px}
+.portfolio-frame{min-width:0;border:1px solid #225767;border-radius:18px;overflow:hidden;background:#030608;box-shadow:0 0 38px #00dfff12}
+.portfolio-frame img{width:100%;height:auto;object-fit:contain;max-height:680px}
+.portfolio-frame video{width:100%;height:auto;max-height:580px;aspect-ratio:16/9}
+.portfolio-page .portfolio-frame figcaption{font-size:.875rem;color:#9ab4c2;padding:16px 20px}
+.portfolio-page .demo-credit{font-size:.9375rem;line-height:1.7}
+.portfolio-page .demo-credit p{font-size:1rem;margin-block:16px}
+.portfolio-page .demo-credit summary{min-height:44px;display:list-item;align-content:center}
+.portfolio-demo>.portfolio-frame{max-width:1000px;margin-inline:auto}
+.portfolio-demo>.study-link{margin-top:20px}
+.portfolio-split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.portfolio-split p{margin-inline:0}
+.about-portrait{text-align:left;padding-block:65px 90px}
+.about-portrait .portfolio-links{justify-content:flex-start}
+.about-portrait .portfolio-frame img{object-fit:cover;max-height:560px}
+.personal-photo img{object-fit:cover;max-height:520px}
+.research-pipeline .portfolio-frame img{max-height:680px}
+.portfolio-journey>h2{margin-bottom:50px}
+.portfolio-page .timeline li{grid-template-columns:170px 1fr;gap:35px;padding-block:30px}
+.portfolio-page .timeline h3{font-size:1.4rem;line-height:1.35}
+.portfolio-page .timeline-date{font-size:1rem;line-height:1.6;letter-spacing:0}
+.portfolio-page .timeline p{font-size:1rem;line-height:1.7;margin:12px 0}
+.portfolio-page .timeline .timeline-place{font-family:var(--body);font-size:1rem;color:#9ab4c2}
+.portfolio-page .timeline .text-link{display:inline-flex;align-items:center;min-height:44px;font-size:.9375rem}
+.journey-archive>summary{font-size:1.0625rem;color:#7aeafa;cursor:pointer;padding-block:24px;min-height:48px}
+.journey-archive .timeline{padding-top:15px}
+.portfolio-honors ul{list-style:none;padding:0;margin:0}
+.portfolio-honors li{display:grid;grid-template-columns:170px 1fr;gap:35px;padding-block:22px;border-top:1px solid #17303b;color:#acc4d0;font-size:1rem}
+.portfolio-honors time{color:#8fd9e2}
+.portfolio-end{display:flex;justify-content:space-between;gap:24px;padding-bottom:65px;flex-wrap:wrap}
+@media(max-width:760px){
+ .portfolio-heading,.portfolio-chapter,.portfolio-end{width:calc(100% - 44px)}
+ .portfolio-heading{padding-block:45px}
+ .portfolio-heading h1{font-size:clamp(2.65rem,11vw,4rem)}
+ .portfolio-heading p,.portfolio-chapter p{font-size:1.0625rem}
+ .portfolio-chapter{padding-block:68px}
+ .portfolio-demo{padding-top:20px}
+ .portfolio-split{grid-template-columns:1fr;gap:32px}
+ .portfolio-heading.portfolio-split{text-align:center}
+ .about-portrait .portfolio-links{justify-content:center}
+ .portfolio-heading.portfolio-split p{margin-inline:auto}
+ .portfolio-page .portfolio-frame img{max-height:520px}
+ .portfolio-page .portfolio-frame video{height:auto}
+ .portfolio-page .timeline li{grid-template-columns:1fr;gap:12px}
+ .portfolio-honors li{grid-template-columns:1fr;gap:8px}
+ .portfolio-page .timeline h3{font-size:1.25rem}
+ .portfolio-page .timeline-date{font-size:.9375rem}
+ .portfolio-end{padding-bottom:45px}
+}

@@ -1,0 +1,16 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import presentation from '../data/project-presentation.json';
+import {projectPoster,projectMediaLabel} from '../lib/project-media';
+interface Props { project: CollectionEntry<'projects'>; }
+const { project } = Astro.props;
+const media = {...presentation.find(item=>item.id===project.id)!,image:project.data.image};
+---
+<article data-reactive class="project-card" data-category={project.data.category}>
+  <a class="project-image" href={`/projects/${project.id}/`} tabindex="-1" aria-hidden="true"><img src={projectPoster(media)} alt="" width="1200" height="630" loading="lazy" /></a>
+  <div class="project-meta"><span>{project.data.category}</span><span>↗</span></div>
+  <h3><a href={`/projects/${project.id}/`}>{project.data.title}</a></h3>
+  <p class="project-role">{projectMediaLabel(media)}</p>
+
+
+</article>

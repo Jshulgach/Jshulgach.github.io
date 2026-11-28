@@ -1,0 +1,15 @@
+---
+import Base from '../../layouts/Base.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+import ProjectBook from '../../components/ProjectBook';
+import presentation from '../../data/project-presentation.json';
+import {getCollection} from 'astro:content';
+import {projectImage} from '../../lib/project-media';
+const entries=(await getCollection('projects')).sort((a,b)=>a.id==='mini-arm'?-1:b.id==='mini-arm'?1:a.data.order-b.data.order);
+const projects=entries.map(entry=>({...presentation.find(p=>p.id===entry.id)!,title:entry.data.title,category:entry.data.category,image:projectImage(entry.id,entry.data.image)}));
+---
+<Base title="Projects — Jonathan Shulgach" description="Robots, research tools, and creative engineering. Browse Jonathan Shulgach’s project fieldbook, demos, source code, and setup guides.">
+ <section class="shell project-catalog-heading"><div><h1>Made to move.</h1></div><span class="catalog-edition">THE PROJECT FIELDBOOK</span></section>
+ <section class="shell catalog-section"><ProjectBook projects={projects} client:load /><noscript><p>Explore all projects below. Enable JavaScript for the interactive flipbook.</p><div class="project-grid">{entries.map(project=><ProjectCard project={project}/>)}</div></noscript></section>
+</Base>
+

@@ -1,0 +1,6 @@
+{
+  "source": "https://github.com/Jshulgach/aruco-pose/blob/afd0a53b16aae75ab781998dd7aa1da43f8b3c6e/assets/dodecahedron/replay_validation.json",
+  "localFile": "src/data/aruco-replay-validation.json",
+  "gitBlob": "56de952464df1b36da3a5d5dabaecac519bd47fb",
+  "context": "Decoded synthetic replay verification only. No real-world positional accuracy or repeatability has been established. Translation is in calibrated camera coordinates in meters; model geometry sets physical scale."
+}

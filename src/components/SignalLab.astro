@@ -1,0 +1,27 @@
+    <div class="signal-lab" data-signal-lab>
+      <div class="signal-copy"><h3>Try a signal.</h3><p>Move the slider. Watch the response.</p><label for="signal-level">Illustrated signal intensity <output for="signal-level" data-signal-output>35%</output></label><input id="signal-level" type="range" min="0" max="100" value="35" /><p class="simulation-note">Simulated signal and mechanism. Not recorded EMG or a live device.</p></div>
+      <div class="signal-stage"><div class="signal-topline"><span>INPUT / SYNTHETIC SIGNAL</span><span data-signal-state>35%</span></div><svg class="signal-wave" viewBox="0 0 600 150" role="img" aria-label="Illustrative signal waveform"><path data-wave d="" /></svg><div class="signal-bridge" aria-hidden="true"><span></span><b>CONTROL</b><span></span></div><svg class="mechanism" viewBox="0 0 600 240" role="img" aria-label="Illustrated linkage responding to the slider"><defs><linearGradient id="arm-metal"><stop stop-color="#626a78"/><stop offset=".5" stop-color="#edf0f5"/><stop offset="1" stop-color="#667084"/></linearGradient></defs><ellipse cx="300" cy="214" rx="160" ry="15" fill="#080b12"/><path d="M240 210h120l-15-30h-90z" fill="#737c8d"/><g data-linkage transform="rotate(-24 300 180)"><rect x="283" y="65" width="34" height="115" rx="17" fill="url(#arm-metal)"/><circle cx="300" cy="72" r="24" fill="#252d3c" stroke="#a0c8ff" stroke-width="3"/><path d="M300 72l65-35" stroke="url(#arm-metal)" stroke-width="24" stroke-linecap="round"/><path d="M363 37l18-13m-18 13 20 10" fill="none" stroke="#a0c8ff" stroke-width="7" stroke-linecap="round"/></g><circle cx="300" cy="180" r="28" fill="#202735" stroke="#778298" stroke-width="3"/><circle cx="300" cy="180" r="9" fill="#a0c8ff"/></svg><span class="mechanism-caption">OUTPUT / ILLUSTRATED LINKAGE</span></div>
+    </div>
+
+<script>
+
+  document.querySelectorAll<HTMLElement>('[data-signal-lab]').forEach(lab => {
+    const slider = lab.querySelector<HTMLInputElement>('input')!;
+    const wave = lab.querySelector<SVGPathElement>('[data-wave]')!;
+    const linkage = lab.querySelector<SVGGElement>('[data-linkage]')!;
+    const update = () => {
+      const value = Number(slider.value);
+      lab.querySelector('output')!.textContent = `${value}%`;
+      lab.querySelector('[data-signal-state]')!.textContent = `${value}%`;
+      const points = Array.from({length: 301}, (_, i) => {
+        const envelope = .3 + .7 * Math.pow(Math.sin(i / 27), 2);
+        const y = 75 + (Math.sin(i * 1.7) * .55 + Math.sin(i * .63) * .3 + Math.sin(i * 2.9) * .15) * (3 + value * .59) * envelope;
+        return `${i ? 'L' : 'M'}${i * 2},${y.toFixed(2)}`;
+      });
+      wave.setAttribute('d', points.join(' '));
+      linkage.setAttribute('transform', `rotate(${-55 + value * .9} 300 180)`);
+    };
+    slider.addEventListener('input', update);
+    update();
+  });
+</script>

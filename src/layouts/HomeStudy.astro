@@ -1,0 +1,20 @@
+---
+import '../styles/global.css';
+import '../styles/home-studies.css';
+import '../styles/portfolio-pages.css';
+import {profile} from '../data/profile';
+interface Props { variant: 'apple'|'gallery'; title: string; preview?: boolean; description?: string; image?: string; bodyClass?: string; }
+const {variant,title,preview=true,description='Wearable sensing, assistive robotics, and creative engineering. Jonathan Shulgach is a Mechanical Engineering PhD candidate at Carnegie Mellon University.',image='/demos/myohand-exo-replay.jpg',bodyClass=''}=Astro.props;
+const pageTitle=preview?`${title} — Jonathan Shulgach`:title;
+const canonical=new URL(Astro.url.pathname,Astro.site);
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>{preview&&<meta name="robots" content="noindex, nofollow"/>}<meta name="theme-color" content="#030608"/><title>{pageTitle}</title><meta name="description" content={description}/><link rel="canonical" href={canonical}/><meta property="og:type" content="website"/><meta property="og:title" content={pageTitle}/><meta property="og:description" content={description}/><meta property="og:url" content={canonical}/><meta property="og:image" content={new URL(image,Astro.site)}/><meta name="twitter:card" content="summary_large_image"/><link rel="sitemap" href="/sitemap.xml"/><link rel="icon" href="/assets/img/favicon.svg"/></head>
+<body class={`home-study study-${variant} ${preview?'':'home-live'} ${bodyClass}`}>
+ <a class="skip-link" href="#study-main">Skip to content</a>
+ {preview&&<div class="study-switch"><nav aria-label="Compare homepage styles"><a href="/preview/apple/" aria-current={variant==='apple'?'page':undefined}>Apple-style</a><a href="/preview/gallery/" aria-current={variant==='gallery'?'page':undefined}>Cinematic</a><a href="/">Homepage ↗</a></nav></div>}
+ <header class="study-nav"><a class="study-brand" href="/" aria-label="Jonathan Shulgach home">JS<span>.</span><span>Jonathan Shulgach</span></a><nav aria-label="Main navigation"><a href="/research/" aria-current={Astro.url.pathname==='/research/'?'page':undefined}>Research</a><a href="/projects/">Work</a><a href="/about/" aria-current={Astro.url.pathname==='/about/'?'page':undefined}>About</a></nav></header>
+ <main id="study-main"><slot/></main>
+ <footer class="study-footer"><a href={`mailto:${profile.email}`}>Let’s make something happen ↗</a><div><a href={profile.github}>GitHub ↗</a><a href="/publications/">Publications ↗</a><a href="/news/">News ↗</a><a href={profile.cv}>CV ↗</a></div><small>Jonathan Shulgach · Research & making</small></footer>
+</body></html>
+<script>import '../scripts/live-updates';</script>

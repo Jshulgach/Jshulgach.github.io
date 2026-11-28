@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import {coverage,formatNewsDate} from '../data/news';
+---
+<Base title="News & Appearances — Jonathan Shulgach">
+  <section class="page-heading shell"><h1>Out in the world.</h1></section>
+  <section class="shell news-list" data-news-list aria-label="News coverage">{coverage.map(item=><article class="news-story"><div><p>{item.outlet}</p><time datetime={item.date}>{formatNewsDate(item.date)}</time></div><div><h2><a href={item.url}>{item.headline} ↗</a></h2></div></article>)}</section>
+  <details class="shell source-note"><summary>Update sources</summary><p>Updates check CMU, PyData Pittsburgh, Pittsburgh Startup News, and verified archived articles. Articles must name Jonathan Shulgach and have an original publication date. This covers configured sources, not the entire web. Reviewed dates resolve undated announcements and CMS migrations. <span data-updates-status>Showing saved coverage.</span></p></details>
+</Base>
+

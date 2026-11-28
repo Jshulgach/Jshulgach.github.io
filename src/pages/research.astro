@@ -1,0 +1,12 @@
+---
+import HomeStudy from '../layouts/HomeStudy.astro';
+import DemoVideo from '../components/DemoVideo.astro';
+import {profile} from '../data/profile';
+---
+<HomeStudy variant="apple" preview={false} bodyClass="portfolio-page" title="Research — Jonathan Shulgach" description="Wearable muscle sensing and assistive robotics at Carnegie Mellon. Research demos, acquisition tools, and publications." image="/demos/mavis-tracking.jpg">
+ <header class="portfolio-heading research-opening"><h1>Signals <span>into motion.</span></h1><p>PhD research · Carnegie Mellon · Douglas Weber’s lab</p><div class="portfolio-links"><a href="/publications/">Publications ↗</a><a href={profile.scholar}>Google Scholar ↗</a></div></header>
+ <section class="portfolio-chapter portfolio-demo" aria-label="MAVIS hand-pose tracking"><h2>MAVIS.</h2><figure class="portfolio-frame"><DemoVideo id="mavis-tracking" label="MAVIS hand-pose tracking on prerecorded video"/><figcaption>Hand-pose tracking · Prerecorded input</figcaption></figure><a class="study-link" href="/projects/hand-landmark-tracker/">Explore MAVIS ↗</a></section>
+ <section class="portfolio-chapter portfolio-split"><figure class="portfolio-frame"><img src="/media/verified-nml-hand-exo.webp" alt="Shared NML hand exoskeleton and controller CAD render" width="1280" height="1024" loading="lazy"/><figcaption>Shared NML hardware · CAD render</figcaption></figure><div><h2>NML Hand Exo.</h2><p>Wearable sensing meets assistive robotics.</p><a class="study-link" href="/projects/nml-hand-exo/">Explore the research ↗</a></div></section>
+ <section class="portfolio-chapter portfolio-split research-pipeline"><div><h2>Python<br/>Open Ephys.</h2><p>EMG filtering, channel checks, and feature extraction.</p><a class="study-link" href="/projects/python-open-ephys/">Explore the pipeline ↗</a></div><figure class="portfolio-frame"><a href="/research-media/open-ephys-pipeline.webp" aria-label="Enlarge the EMG analysis figure"><img src="/research-media/open-ephys-pipeline.webp" alt="Repository figure showing raw and filtered EMG, channel quality checks, and RMS features" width="1300" height="1900" loading="lazy"/></a><figcaption><a href="https://github.com/Neuro-Mechatronics-Interfaces/python-open-ephys/blob/c0e9a93c20003eb2bc9a22f5601025fc4398dfff/docs/figs/pipeline.png">Repository analysis figure ↗</a></figcaption></figure></section>
+ <div class="portfolio-end"><a class="study-link" href="/projects/">More research tools ↗</a><a class="study-link" href="/about/">Career & background ↗</a></div>
+</HomeStudy>

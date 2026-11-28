@@ -1,0 +1,67 @@
+{
+  "feeds": [
+    {
+      "url": "https://news.pypgh.org/feed",
+      "outlet": "PyData Pittsburgh"
+    },
+    {
+      "url": "https://engineering.cmu.edu/feed/rss.xml",
+      "outlet": "CMU College of Engineering"
+    },
+    {
+      "url": "https://www.cmu.edu/news/feeds/news.rss",
+      "outlet": "Carnegie Mellon University"
+    },
+    {
+      "url": "https://pittsburghstartupnews.substack.com/feed",
+      "outlet": "Pittsburgh Startup News"
+    }
+  ],
+  "indexes": [
+    {
+      "url": "https://www.meche.engineering.cmu.edu/news/index.html",
+      "outlet": "CMU Mechanical Engineering"
+    }
+  ],
+  "allowedHosts": [
+    "news.pypgh.org",
+    "engineering.cmu.edu",
+    "www.cmu.edu",
+    "www.meche.engineering.cmu.edu",
+    "meche.engineering.cmu.edu",
+    "pittsburghstartupnews.substack.com",
+    "mcs.pantheon.cmu.edu"
+  ],
+  "excludedUrls": [],
+  "pubmedTerm": "Shulgach[Author]",
+  "articles": [
+    {
+      "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/faculty-and-deep-tech-resources/phd-innovation-commercialization-fellows/2026-27-cohort-announcement.html",
+      "outlet": "CMU Swartz Center",
+      "verifiedDate": "2026-06-19",
+      "dateSourceUrl": "https://www.cmu.edu/swartz-center-for-entrepreneurship/community-and-news/news/news-archive-2026.html",
+      "title": "CMU announces its 2026–27 Innovation Commercialization Fellows"
+    },
+    {
+      "url": "https://news.pypgh.org/p/robot-assisted-exoskeletons-for-individuals",
+      "outlet": "PyData Pittsburgh",
+      "verifiedDate": "2026-06-03"
+    },
+    {
+      "url": "https://www.cmu.edu/news/stories/archives/2026/april/sports-tech-featured-in-high-stakes-draft-week-ai-showdown",
+      "outlet": "Carnegie Mellon University",
+      "verifiedDate": "2026-04-22"
+    },
+    {
+      "url": "https://pittsburghstartupnews.substack.com/p/hack-a-startup-2025-at-carnegie-mellon",
+      "outlet": "Pittsburgh Startup News",
+      "verifiedDate": "2025-11-25"
+    },
+    {
+      "url": "https://www.cmu.edu/mcs/news-events/2025/0303-three-minute-thesis",
+      "outlet": "CMU Mellon College of Science",
+      "verifiedDate": "2025-03-03",
+      "dateNote": "Visible publisher date is March 3, 2025; migrated structured metadata says June 27."
+    }
+  ]
+}

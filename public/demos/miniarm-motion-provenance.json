@@ -1,0 +1,1136 @@
+{
+  "type": "offline-urdf-animation",
+  "renderer": "Blender 4.2.23 LTS",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "inputSha256": "badd80e2089b2919a2a09adbd8fbdb4829fd875f8d725bd76dca2bdf64a58af3",
+  "rendererSha256": "d08fdb790bdd99d3169deb04b468565438a9698a7148826963ee075c69ec5bd2",
+  "trajectorySha256": "ab30657ec58443a7447e4e69d55cc94cd2e63dae837757cd7d1199c3821f525d",
+  "urdfSha256": "10963b4c78d13922abd8d0de38f1b35bcd3bce9cc95cc281b477e83ab0502a29",
+  "transformHelperSha256": "17ac720794329d5d42a1293b9569c3d7f6af78b519ae7fff2328ac712ef2118e",
+  "sourceRepository": "Jshulgach/Mini-Arm",
+  "frames": 120,
+  "fps": 24,
+  "durationSeconds": 5,
+  "dimensions": [
+    960,
+    672
+  ],
+  "samples": 32,
+  "jointPositions": [
+    {
+      "miniarm_joint1": 0,
+      "miniarm_joint2": 0,
+      "miniarm_joint3": 0,
+      "miniarm_joint4": 0,
+      "miniarm_joint5": 0,
+      "miniarm_joint6": 0,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.020934382497177533,
+      "miniarm_joint2": 0.005233595624294383,
+      "miniarm_joint3": 0.000123341872088355,
+      "miniarm_joint4": 0.006280314749153259,
+      "miniarm_joint5": 0.016724554122824555,
+      "miniarm_joint6": 0.009420472123729888,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.04181138530706138,
+      "miniarm_joint2": 0.010452846326765346,
+      "miniarm_joint3": 0.0004930294168554039,
+      "miniarm_joint4": 0.012543415592118414,
+      "miniarm_joint5": 0.03326587053084149,
+      "miniarm_joint6": 0.01881512338817762,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.06257378601609236,
+      "miniarm_joint2": 0.01564344650402309,
+      "miniarm_joint3": 0.0011080493464376007,
+      "miniarm_joint4": 0.018772135804827703,
+      "miniarm_joint5": 0.04944271909999159,
+      "miniarm_joint6": 0.028158203707241557,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.08316467632710373,
+      "miniarm_joint2": 0.02079116908177593,
+      "miniarm_joint3": 0.001966715933957488,
+      "miniarm_joint4": 0.024949402898131117,
+      "miniarm_joint5": 0.06507786289212802,
+      "miniarm_joint6": 0.037424104347196674,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.1035276180410083,
+      "miniarm_joint2": 0.025881904510252074,
+      "miniarm_joint3": 0.0030666756339838516,
+      "miniarm_joint4": 0.03105828541230249,
+      "miniarm_joint5": 0.07999999999999999,
+      "miniarm_joint6": 0.04658742811845373,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.12360679774997896,
+      "miniarm_joint2": 0.03090169943749474,
+      "miniarm_joint3": 0.004404913533436182,
+      "miniarm_joint4": 0.03708203932499369,
+      "miniarm_joint5": 0.0940456403667957,
+      "miniarm_joint6": 0.05562305898749053,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.14334717981812012,
+      "miniarm_joint2": 0.03583679495453003,
+      "miniarm_joint3": 0.005977761615251843,
+      "miniarm_joint4": 0.04300415394543603,
+      "miniarm_joint5": 0.10706089701741732,
+      "miniarm_joint6": 0.06450623091815405,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.16269465723032006,
+      "miniarm_joint2": 0.040673664307580015,
+      "miniarm_joint3": 0.007780908812165922,
+      "miniarm_joint4": 0.04880839716909602,
+      "miniarm_joint5": 0.11890317207638307,
+      "miniarm_joint6": 0.07321259575364403,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.1815961998958187,
+      "miniarm_joint2": 0.04539904997395468,
+      "miniarm_joint3": 0.00980941282304689,
+      "miniarm_joint4": 0.05447885996874561,
+      "miniarm_joint5": 0.12944271909999158,
+      "miniarm_joint6": 0.08171828995311842,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.19999999999999998,
+      "miniarm_joint2": 0.049999999999999996,
+      "miniarm_joint3": 0.012057713659400516,
+      "miniarm_joint4": 0.05999999999999999,
+      "miniarm_joint5": 0.13856406460551018,
+      "miniarm_joint6": 0.08999999999999998,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.2178556140060108,
+      "miniarm_joint2": 0.0544639035015027,
+      "miniarm_joint3": 0.014519648884911834,
+      "miniarm_joint4": 0.06535668420180324,
+      "miniarm_joint5": 0.14616727322281614,
+      "miniarm_joint6": 0.09803502630270484,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.23511410091698925,
+      "miniarm_joint2": 0.058778525229247314,
+      "miniarm_joint3": 0.01718847050625473,
+      "miniarm_joint4": 0.07053423027509677,
+      "miniarm_joint5": 0.15216904260722458,
+      "miniarm_joint6": 0.10580134541264516,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.251728156419935,
+      "miniarm_joint2": 0.06293203910498375,
+      "miniarm_joint3": 0.02005686346887263,
+      "miniarm_joint4": 0.0755184469259805,
+      "miniarm_joint5": 0.1565036161174089,
+      "miniarm_joint6": 0.11327767038897074,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.2676522425435433,
+      "miniarm_joint2": 0.06691306063588583,
+      "miniarm_joint3": 0.023116965707034517,
+      "miniarm_joint4": 0.08029567276306299,
+      "miniarm_joint5": 0.15912350325892374,
+      "miniarm_joint6": 0.12044350914459448,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.28284271247461906,
+      "miniarm_joint2": 0.07071067811865477,
+      "miniarm_joint3": 0.026360389693210716,
+      "miniarm_joint4": 0.08485281374238571,
+      "miniarm_joint5": 0.16,
+      "miniarm_joint6": 0.12727922061357855,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.29725793019095764,
+      "miniarm_joint2": 0.07431448254773941,
+      "miniarm_joint3": 0.029778245427702757,
+      "miniarm_joint4": 0.08917737905728729,
+      "miniarm_joint5": 0.15912350325892374,
+      "miniarm_joint6": 0.13376606858593093,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.31085838458278836,
+      "miniarm_joint2": 0.07771459614569709,
+      "miniarm_joint3": 0.033361164805514626,
+      "miniarm_joint4": 0.0932575153748365,
+      "miniarm_joint5": 0.1565036161174089,
+      "miniarm_joint6": 0.13988627306225473,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.323606797749979,
+      "miniarm_joint2": 0.08090169943749476,
+      "miniarm_joint3": 0.03709932729367742,
+      "miniarm_joint4": 0.0970820393249937,
+      "miniarm_joint5": 0.15216904260722458,
+      "miniarm_joint6": 0.14562305898749053,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.3354682271781696,
+      "miniarm_joint2": 0.0838670567945424,
+      "miniarm_joint3": 0.040982486848647554,
+      "miniarm_joint4": 0.10064046815345087,
+      "miniarm_joint5": 0.14616727322281617,
+      "miniarm_joint6": 0.1509607022301763,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.34641016151377546,
+      "miniarm_joint2": 0.08660254037844387,
+      "miniarm_joint3": 0.04499999999999999,
+      "miniarm_joint4": 0.10392304845413262,
+      "miniarm_joint5": 0.13856406460551018,
+      "miniarm_joint6": 0.15588457268119893,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.35640260967534715,
+      "miniarm_joint2": 0.08910065241883679,
+      "miniarm_joint3": 0.04914085502344079,
+      "miniarm_joint4": 0.10692078290260414,
+      "miniarm_joint5": 0.12944271909999158,
+      "miniarm_joint6": 0.1603811743539062,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.3654181830570404,
+      "miniarm_joint2": 0.0913545457642601,
+      "miniarm_joint3": 0.05339370212317796,
+      "miniarm_joint4": 0.1096254549171121,
+      "miniarm_joint5": 0.11890317207638312,
+      "miniarm_joint6": 0.16443818237566815,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.37343217059888073,
+      "miniarm_joint2": 0.09335804264972018,
+      "miniarm_joint3": 0.057746884540922985,
+      "miniarm_joint4": 0.11202965117966421,
+      "miniarm_joint5": 0.10706089701741728,
+      "miniarm_joint6": 0.1680444767694963,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.3804226065180614,
+      "miniarm_joint2": 0.09510565162951536,
+      "miniarm_joint3": 0.06218847050625473,
+      "miniarm_joint4": 0.11412678195541842,
+      "miniarm_joint5": 0.09404564036679572,
+      "miniarm_joint6": 0.17119017293312763,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.38637033051562736,
+      "miniarm_joint2": 0.09659258262890684,
+      "miniarm_joint3": 0.06670628594077313,
+      "miniarm_joint4": 0.1159110991546882,
+      "miniarm_joint5": 0.07999999999999999,
+      "miniarm_joint6": 0.17386664873203228,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.3912590402935223,
+      "miniarm_joint2": 0.09781476007338058,
+      "miniarm_joint3": 0.07128794782640167,
+      "miniarm_joint4": 0.11737771208805668,
+      "miniarm_joint5": 0.06507786289212801,
+      "miniarm_joint6": 0.17606656813208502,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.39507533623805513,
+      "miniarm_joint2": 0.09876883405951378,
+      "miniarm_joint3": 0.07592089814637921,
+      "miniarm_joint4": 0.11852260087141653,
+      "miniarm_joint5": 0.0494427190999916,
+      "miniarm_joint6": 0.1777839013071248,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.3978087581473093,
+      "miniarm_joint2": 0.09945218953682733,
+      "miniarm_joint3": 0.08059243830591119,
+      "miniarm_joint4": 0.11934262744419279,
+      "miniarm_joint5": 0.03326587053084149,
+      "miniarm_joint6": 0.1790139411662892,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.39945181390182954,
+      "miniarm_joint2": 0.09986295347545739,
+      "miniarm_joint3": 0.08528976393813505,
+      "miniarm_joint4": 0.11983554417054885,
+      "miniarm_joint5": 0.016724554122824597,
+      "miniarm_joint6": 0.17975331625582328,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.4,
+      "miniarm_joint2": 0.1,
+      "miniarm_joint3": 0.08999999999999998,
+      "miniarm_joint4": 0.12,
+      "miniarm_joint5": 1.959434878635765e-17,
+      "miniarm_joint6": 0.18,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.39945181390182954,
+      "miniarm_joint2": 0.09986295347545739,
+      "miniarm_joint3": 0.09471023606186493,
+      "miniarm_joint4": 0.11983554417054885,
+      "miniarm_joint5": -0.01672455412282456,
+      "miniarm_joint6": 0.17975331625582328,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.39780875814730937,
+      "miniarm_joint2": 0.09945218953682734,
+      "miniarm_joint3": 0.09940756169408879,
+      "miniarm_joint4": 0.1193426274441928,
+      "miniarm_joint5": -0.03326587053084145,
+      "miniarm_joint6": 0.17901394116628921,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.3950753362380551,
+      "miniarm_joint2": 0.09876883405951377,
+      "miniarm_joint3": 0.10407910185362078,
+      "miniarm_joint4": 0.11852260087141651,
+      "miniarm_joint5": -0.049442719099991636,
+      "miniarm_joint6": 0.17778390130712476,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.3912590402935223,
+      "miniarm_joint2": 0.09781476007338058,
+      "miniarm_joint3": 0.10871205217359832,
+      "miniarm_joint4": 0.11737771208805668,
+      "miniarm_joint5": -0.06507786289212797,
+      "miniarm_joint6": 0.17606656813208502,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.38637033051562736,
+      "miniarm_joint2": 0.09659258262890684,
+      "miniarm_joint3": 0.11329371405922686,
+      "miniarm_joint4": 0.1159110991546882,
+      "miniarm_joint5": -0.08000000000000002,
+      "miniarm_joint6": 0.17386664873203228,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.3804226065180615,
+      "miniarm_joint2": 0.09510565162951537,
+      "miniarm_joint3": 0.11781152949374527,
+      "miniarm_joint4": 0.11412678195541844,
+      "miniarm_joint5": -0.09404564036679569,
+      "miniarm_joint6": 0.17119017293312766,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.37343217059888073,
+      "miniarm_joint2": 0.09335804264972018,
+      "miniarm_joint3": 0.12225311545907702,
+      "miniarm_joint4": 0.11202965117966421,
+      "miniarm_joint5": -0.10706089701741732,
+      "miniarm_joint6": 0.1680444767694963,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.36541818305704044,
+      "miniarm_joint2": 0.09135454576426011,
+      "miniarm_joint3": 0.126606297876822,
+      "miniarm_joint4": 0.10962545491711212,
+      "miniarm_joint5": -0.11890317207638304,
+      "miniarm_joint6": 0.16443818237566818,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.3564026096753472,
+      "miniarm_joint2": 0.0891006524188368,
+      "miniarm_joint3": 0.1308591449765592,
+      "miniarm_joint4": 0.10692078290260415,
+      "miniarm_joint5": -0.12944271909999158,
+      "miniarm_joint6": 0.16038117435390623,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.3464101615137755,
+      "miniarm_joint2": 0.08660254037844388,
+      "miniarm_joint3": 0.13499999999999998,
+      "miniarm_joint4": 0.10392304845413264,
+      "miniarm_joint5": -0.13856406460551016,
+      "miniarm_joint6": 0.15588457268119896,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.33546822717816965,
+      "miniarm_joint2": 0.08386705679454241,
+      "miniarm_joint3": 0.1390175131513524,
+      "miniarm_joint4": 0.10064046815345089,
+      "miniarm_joint5": -0.14616727322281617,
+      "miniarm_joint6": 0.15096070223017632,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.323606797749979,
+      "miniarm_joint2": 0.08090169943749476,
+      "miniarm_joint3": 0.14290067270632256,
+      "miniarm_joint4": 0.0970820393249937,
+      "miniarm_joint5": -0.15216904260722458,
+      "miniarm_joint6": 0.14562305898749053,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.3108583845827884,
+      "miniarm_joint2": 0.0777145961456971,
+      "miniarm_joint3": 0.14663883519448534,
+      "miniarm_joint4": 0.09325751537483652,
+      "miniarm_joint5": -0.1565036161174089,
+      "miniarm_joint6": 0.1398862730622548,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.2972579301909578,
+      "miniarm_joint2": 0.07431448254773945,
+      "miniarm_joint3": 0.1502217545722972,
+      "miniarm_joint4": 0.08917737905728733,
+      "miniarm_joint5": -0.15912350325892374,
+      "miniarm_joint6": 0.133766068585931,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.28284271247461906,
+      "miniarm_joint2": 0.07071067811865477,
+      "miniarm_joint3": 0.15363961030678927,
+      "miniarm_joint4": 0.08485281374238571,
+      "miniarm_joint5": -0.16,
+      "miniarm_joint6": 0.12727922061357855,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.2676522425435432,
+      "miniarm_joint2": 0.0669130606358858,
+      "miniarm_joint3": 0.1568830342929655,
+      "miniarm_joint4": 0.08029567276306296,
+      "miniarm_joint5": -0.15912350325892374,
+      "miniarm_joint6": 0.12044350914459444,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.25172815641993496,
+      "miniarm_joint2": 0.06293203910498374,
+      "miniarm_joint3": 0.15994313653112738,
+      "miniarm_joint4": 0.07551844692598049,
+      "miniarm_joint5": -0.1565036161174089,
+      "miniarm_joint6": 0.11327767038897073,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.2351141009169893,
+      "miniarm_joint2": 0.05877852522924733,
+      "miniarm_joint3": 0.16281152949374528,
+      "miniarm_joint4": 0.07053423027509678,
+      "miniarm_joint5": -0.15216904260722458,
+      "miniarm_joint6": 0.10580134541264519,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.21785561400601094,
+      "miniarm_joint2": 0.054463903501502736,
+      "miniarm_joint3": 0.16548035111508816,
+      "miniarm_joint4": 0.06535668420180328,
+      "miniarm_joint5": -0.14616727322281617,
+      "miniarm_joint6": 0.09803502630270491,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.19999999999999998,
+      "miniarm_joint2": 0.049999999999999996,
+      "miniarm_joint3": 0.1679422863405995,
+      "miniarm_joint4": 0.05999999999999999,
+      "miniarm_joint5": -0.13856406460551018,
+      "miniarm_joint6": 0.08999999999999998,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.18159619989581877,
+      "miniarm_joint2": 0.04539904997395469,
+      "miniarm_joint3": 0.1701905871769531,
+      "miniarm_joint4": 0.05447885996874562,
+      "miniarm_joint5": -0.1294427190999916,
+      "miniarm_joint6": 0.08171828995311843,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.16269465723032003,
+      "miniarm_joint2": 0.04067366430758001,
+      "miniarm_joint3": 0.17221909118783407,
+      "miniarm_joint4": 0.048808397169096004,
+      "miniarm_joint5": -0.11890317207638304,
+      "miniarm_joint6": 0.073212595753644,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.14334717981812026,
+      "miniarm_joint2": 0.035836794954530064,
+      "miniarm_joint3": 0.17402223838474815,
+      "miniarm_joint4": 0.04300415394543608,
+      "miniarm_joint5": -0.1070608970174174,
+      "miniarm_joint6": 0.06450623091815412,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.12360679774997901,
+      "miniarm_joint2": 0.030901699437494753,
+      "miniarm_joint3": 0.17559508646656383,
+      "miniarm_joint4": 0.0370820393249937,
+      "miniarm_joint5": -0.09404564036679575,
+      "miniarm_joint6": 0.05562305898749055,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.1035276180410084,
+      "miniarm_joint2": 0.0258819045102521,
+      "miniarm_joint3": 0.17693332436601614,
+      "miniarm_joint4": 0.03105828541230252,
+      "miniarm_joint5": -0.08000000000000007,
+      "miniarm_joint6": 0.04658742811845378,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.08316467632710373,
+      "miniarm_joint2": 0.02079116908177593,
+      "miniarm_joint3": 0.17803328406604252,
+      "miniarm_joint4": 0.024949402898131117,
+      "miniarm_joint5": -0.06507786289212802,
+      "miniarm_joint6": 0.037424104347196674,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.0625737860160924,
+      "miniarm_joint2": 0.0156434465040231,
+      "miniarm_joint3": 0.1788919506535624,
+      "miniarm_joint4": 0.018772135804827717,
+      "miniarm_joint5": -0.04944271909999163,
+      "miniarm_joint6": 0.028158203707241574,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.041811385307061494,
+      "miniarm_joint2": 0.010452846326765373,
+      "miniarm_joint3": 0.17950697058314458,
+      "miniarm_joint4": 0.012543415592118448,
+      "miniarm_joint5": -0.03326587053084158,
+      "miniarm_joint6": 0.01881512338817767,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 0.020934382497177703,
+      "miniarm_joint2": 0.005233595624294426,
+      "miniarm_joint3": 0.17987665812791162,
+      "miniarm_joint4": 0.00628031474915331,
+      "miniarm_joint5": -0.01672455412282469,
+      "miniarm_joint6": 0.009420472123729965,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": 4.898587196589413e-17,
+      "miniarm_joint2": 1.2246467991473533e-17,
+      "miniarm_joint3": 0.18,
+      "miniarm_joint4": 1.4695761589768237e-17,
+      "miniarm_joint5": -3.91886975727153e-17,
+      "miniarm_joint6": 2.2043642384652358e-17,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.020934382497177426,
+      "miniarm_joint2": -0.005233595624294356,
+      "miniarm_joint3": 0.17987665812791162,
+      "miniarm_joint4": -0.006280314749153228,
+      "miniarm_joint5": 0.01672455412282447,
+      "miniarm_joint6": -0.009420472123729842,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.041811385307061404,
+      "miniarm_joint2": -0.010452846326765351,
+      "miniarm_joint3": 0.17950697058314458,
+      "miniarm_joint4": -0.012543415592118419,
+      "miniarm_joint5": 0.0332658705308415,
+      "miniarm_joint6": -0.01881512338817763,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.0625737860160923,
+      "miniarm_joint2": -0.015643446504023075,
+      "miniarm_joint3": 0.1788919506535624,
+      "miniarm_joint4": -0.018772135804827686,
+      "miniarm_joint5": 0.049442719099991546,
+      "miniarm_joint6": -0.02815820370724153,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.08316467632710363,
+      "miniarm_joint2": -0.020791169081775907,
+      "miniarm_joint3": 0.17803328406604252,
+      "miniarm_joint4": -0.024949402898131086,
+      "miniarm_joint5": 0.06507786289212796,
+      "miniarm_joint6": -0.03742410434719663,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.10352761804100814,
+      "miniarm_joint2": -0.025881904510252036,
+      "miniarm_joint3": 0.17693332436601616,
+      "miniarm_joint4": -0.03105828541230244,
+      "miniarm_joint5": 0.07999999999999989,
+      "miniarm_joint6": -0.046587428118453664,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.1236067977499791,
+      "miniarm_joint2": -0.030901699437494774,
+      "miniarm_joint3": 0.17559508646656383,
+      "miniarm_joint4": -0.037082039324993724,
+      "miniarm_joint5": 0.09404564036679577,
+      "miniarm_joint6": -0.05562305898749059,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.14334717981812017,
+      "miniarm_joint2": -0.035836794954530043,
+      "miniarm_joint3": 0.17402223838474815,
+      "miniarm_joint4": -0.04300415394543605,
+      "miniarm_joint5": 0.10706089701741736,
+      "miniarm_joint6": -0.06450623091815408,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.16269465723031995,
+      "miniarm_joint2": -0.04067366430757999,
+      "miniarm_joint3": 0.1722190911878341,
+      "miniarm_joint4": -0.04880839716909598,
+      "miniarm_joint5": 0.118903172076383,
+      "miniarm_joint6": -0.07321259575364396,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.18159619989581852,
+      "miniarm_joint2": -0.04539904997395463,
+      "miniarm_joint3": 0.17019058717695312,
+      "miniarm_joint4": -0.05447885996874555,
+      "miniarm_joint5": 0.1294427190999915,
+      "miniarm_joint6": -0.08171828995311832,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.20000000000000007,
+      "miniarm_joint2": -0.05000000000000002,
+      "miniarm_joint3": 0.16794228634059946,
+      "miniarm_joint4": -0.06000000000000001,
+      "miniarm_joint5": 0.1385640646055102,
+      "miniarm_joint6": -0.09000000000000001,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.21785561400601083,
+      "miniarm_joint2": -0.05446390350150271,
+      "miniarm_joint3": 0.16548035111508816,
+      "miniarm_joint4": -0.06535668420180325,
+      "miniarm_joint5": 0.14616727322281614,
+      "miniarm_joint6": -0.09803502630270487,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.23511410091698923,
+      "miniarm_joint2": -0.05877852522924731,
+      "miniarm_joint3": 0.16281152949374528,
+      "miniarm_joint4": -0.07053423027509675,
+      "miniarm_joint5": 0.15216904260722458,
+      "miniarm_joint6": -0.10580134541264515,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.2517281564199349,
+      "miniarm_joint2": -0.06293203910498373,
+      "miniarm_joint3": 0.1599431365311274,
+      "miniarm_joint4": -0.07551844692598048,
+      "miniarm_joint5": 0.15650361611740887,
+      "miniarm_joint6": -0.1132776703889707,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.2676522425435433,
+      "miniarm_joint2": -0.06691306063588583,
+      "miniarm_joint3": 0.1568830342929655,
+      "miniarm_joint4": -0.08029567276306299,
+      "miniarm_joint5": 0.15912350325892374,
+      "miniarm_joint6": -0.12044350914459448,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.282842712474619,
+      "miniarm_joint2": -0.07071067811865475,
+      "miniarm_joint3": 0.1536396103067893,
+      "miniarm_joint4": -0.0848528137423857,
+      "miniarm_joint5": 0.16,
+      "miniarm_joint6": -0.12727922061357855,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.29725793019095764,
+      "miniarm_joint2": -0.07431448254773941,
+      "miniarm_joint3": 0.15022175457229725,
+      "miniarm_joint4": -0.08917737905728727,
+      "miniarm_joint5": 0.15912350325892374,
+      "miniarm_joint6": -0.13376606858593093,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.31085838458278847,
+      "miniarm_joint2": -0.07771459614569712,
+      "miniarm_joint3": 0.14663883519448534,
+      "miniarm_joint4": -0.09325751537483654,
+      "miniarm_joint5": 0.15650361611740887,
+      "miniarm_joint6": -0.1398862730622548,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.32360679774997897,
+      "miniarm_joint2": -0.08090169943749474,
+      "miniarm_joint3": 0.1429006727063226,
+      "miniarm_joint4": -0.09708203932499368,
+      "miniarm_joint5": 0.15216904260722458,
+      "miniarm_joint6": -0.1456230589874905,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.3354682271781697,
+      "miniarm_joint2": -0.08386705679454243,
+      "miniarm_joint3": 0.1390175131513524,
+      "miniarm_joint4": -0.1006404681534509,
+      "miniarm_joint5": 0.1461672732228161,
+      "miniarm_joint6": -0.15096070223017635,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.3464101615137754,
+      "miniarm_joint2": -0.08660254037844385,
+      "miniarm_joint3": 0.13500000000000004,
+      "miniarm_joint4": -0.10392304845413261,
+      "miniarm_joint5": 0.13856406460551027,
+      "miniarm_joint6": -0.15588457268119893,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.35640260967534715,
+      "miniarm_joint2": -0.08910065241883679,
+      "miniarm_joint3": 0.13085914497655923,
+      "miniarm_joint4": -0.10692078290260414,
+      "miniarm_joint5": 0.1294427190999916,
+      "miniarm_joint6": -0.1603811743539062,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.36541818305704044,
+      "miniarm_joint2": -0.09135454576426011,
+      "miniarm_joint3": 0.126606297876822,
+      "miniarm_joint4": -0.10962545491711212,
+      "miniarm_joint5": 0.11890317207638307,
+      "miniarm_joint6": -0.16443818237566818,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.3734321705988807,
+      "miniarm_joint2": -0.09335804264972017,
+      "miniarm_joint3": 0.12225311545907706,
+      "miniarm_joint4": -0.1120296511796642,
+      "miniarm_joint5": 0.10706089701741743,
+      "miniarm_joint6": -0.1680444767694963,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.3804226065180614,
+      "miniarm_joint2": -0.09510565162951536,
+      "miniarm_joint3": 0.11781152949374527,
+      "miniarm_joint4": -0.11412678195541842,
+      "miniarm_joint5": 0.09404564036679575,
+      "miniarm_joint6": -0.17119017293312763,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.38637033051562736,
+      "miniarm_joint2": -0.09659258262890684,
+      "miniarm_joint3": 0.11329371405922686,
+      "miniarm_joint4": -0.1159110991546882,
+      "miniarm_joint5": 0.07999999999999996,
+      "miniarm_joint6": -0.17386664873203228,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.39125904029352226,
+      "miniarm_joint2": -0.09781476007338057,
+      "miniarm_joint3": 0.10871205217359838,
+      "miniarm_joint4": -0.11737771208805667,
+      "miniarm_joint5": 0.06507786289212816,
+      "miniarm_joint6": -0.176066568132085,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.3950753362380551,
+      "miniarm_joint2": -0.09876883405951377,
+      "miniarm_joint3": 0.10407910185362078,
+      "miniarm_joint4": -0.11852260087141651,
+      "miniarm_joint5": 0.04944271909999165,
+      "miniarm_joint6": -0.17778390130712476,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.3978087581473093,
+      "miniarm_joint2": -0.09945218953682733,
+      "miniarm_joint3": 0.09940756169408888,
+      "miniarm_joint4": -0.11934262744419279,
+      "miniarm_joint5": 0.033265870530841735,
+      "miniarm_joint6": -0.1790139411662892,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.3994518139018296,
+      "miniarm_joint2": -0.0998629534754574,
+      "miniarm_joint3": 0.09471023606186492,
+      "miniarm_joint4": -0.11983554417054887,
+      "miniarm_joint5": 0.016724554122824423,
+      "miniarm_joint6": -0.1797533162558233,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.4,
+      "miniarm_joint2": -0.1,
+      "miniarm_joint3": 0.09000000000000001,
+      "miniarm_joint4": -0.12,
+      "miniarm_joint5": 5.878304635907295e-17,
+      "miniarm_joint6": -0.18,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.3994518139018296,
+      "miniarm_joint2": -0.0998629534754574,
+      "miniarm_joint3": 0.08528976393813512,
+      "miniarm_joint4": -0.11983554417054887,
+      "miniarm_joint5": -0.01672455412282431,
+      "miniarm_joint6": -0.1797533162558233,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.3978087581473093,
+      "miniarm_joint2": -0.09945218953682733,
+      "miniarm_joint3": 0.08059243830591115,
+      "miniarm_joint4": -0.11934262744419279,
+      "miniarm_joint5": -0.03326587053084162,
+      "miniarm_joint6": -0.1790139411662892,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.39507533623805513,
+      "miniarm_joint2": -0.09876883405951378,
+      "miniarm_joint3": 0.07592089814637923,
+      "miniarm_joint4": -0.11852260087141653,
+      "miniarm_joint5": -0.04944271909999153,
+      "miniarm_joint6": -0.1777839013071248,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.39125904029352226,
+      "miniarm_joint2": -0.09781476007338057,
+      "miniarm_joint3": 0.07128794782640165,
+      "miniarm_joint4": -0.11737771208805667,
+      "miniarm_joint5": -0.06507786289212807,
+      "miniarm_joint6": -0.176066568132085,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.3863703305156274,
+      "miniarm_joint2": -0.09659258262890685,
+      "miniarm_joint3": 0.06670628594077317,
+      "miniarm_joint4": -0.11591109915468821,
+      "miniarm_joint5": -0.07999999999999986,
+      "miniarm_joint6": -0.1738666487320323,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.3804226065180615,
+      "miniarm_joint2": -0.09510565162951537,
+      "miniarm_joint3": 0.06218847050625475,
+      "miniarm_joint4": -0.11412678195541844,
+      "miniarm_joint5": -0.09404564036679565,
+      "miniarm_joint6": -0.17119017293312766,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.37343217059888073,
+      "miniarm_joint2": -0.09335804264972018,
+      "miniarm_joint3": 0.057746884540922964,
+      "miniarm_joint4": -0.11202965117966421,
+      "miniarm_joint5": -0.10706089701741733,
+      "miniarm_joint6": -0.1680444767694963,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.36541818305704044,
+      "miniarm_joint2": -0.09135454576426011,
+      "miniarm_joint3": 0.053393702123178025,
+      "miniarm_joint4": -0.10962545491711213,
+      "miniarm_joint5": -0.11890317207638297,
+      "miniarm_joint6": -0.16443818237566818,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.3564026096753472,
+      "miniarm_joint2": -0.0891006524188368,
+      "miniarm_joint3": 0.0491408550234408,
+      "miniarm_joint4": -0.10692078290260416,
+      "miniarm_joint5": -0.12944271909999155,
+      "miniarm_joint6": -0.16038117435390623,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.34641016151377546,
+      "miniarm_joint2": -0.08660254037844387,
+      "miniarm_joint3": 0.04499999999999999,
+      "miniarm_joint4": -0.10392304845413262,
+      "miniarm_joint5": -0.13856406460551018,
+      "miniarm_joint6": -0.15588457268119893,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.3354682271781697,
+      "miniarm_joint2": -0.08386705679454243,
+      "miniarm_joint3": 0.0409824868486476,
+      "miniarm_joint4": -0.10064046815345092,
+      "miniarm_joint5": -0.14616727322281609,
+      "miniarm_joint6": -0.15096070223017635,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.323606797749979,
+      "miniarm_joint2": -0.08090169943749476,
+      "miniarm_joint3": 0.03709932729367744,
+      "miniarm_joint4": -0.09708203932499371,
+      "miniarm_joint5": -0.15216904260722455,
+      "miniarm_joint6": -0.14562305898749056,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.3108583845827886,
+      "miniarm_joint2": -0.07771459614569715,
+      "miniarm_joint3": 0.03336116480551468,
+      "miniarm_joint4": -0.09325751537483656,
+      "miniarm_joint5": -0.15650361611740887,
+      "miniarm_joint6": -0.13988627306225485,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.29725793019095764,
+      "miniarm_joint2": -0.07431448254773941,
+      "miniarm_joint3": 0.029778245427702736,
+      "miniarm_joint4": -0.08917737905728727,
+      "miniarm_joint5": -0.15912350325892374,
+      "miniarm_joint6": -0.13376606858593093,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.28284271247461906,
+      "miniarm_joint2": -0.07071067811865477,
+      "miniarm_joint3": 0.026360389693210737,
+      "miniarm_joint4": -0.08485281374238572,
+      "miniarm_joint5": -0.16,
+      "miniarm_joint6": -0.12727922061357858,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.26765224254354353,
+      "miniarm_joint2": -0.06691306063588588,
+      "miniarm_joint3": 0.023116965707034566,
+      "miniarm_joint4": -0.08029567276306306,
+      "miniarm_joint5": -0.15912350325892377,
+      "miniarm_joint6": -0.12044350914459458,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.2517281564199349,
+      "miniarm_joint2": -0.06293203910498373,
+      "miniarm_joint3": 0.020056863468872598,
+      "miniarm_joint4": -0.07551844692598046,
+      "miniarm_joint5": -0.15650361611740887,
+      "miniarm_joint6": -0.11327767038897069,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.23511410091698937,
+      "miniarm_joint2": -0.05877852522924734,
+      "miniarm_joint3": 0.01718847050625474,
+      "miniarm_joint4": -0.0705342302750968,
+      "miniarm_joint5": -0.1521690426072246,
+      "miniarm_joint6": -0.1058013454126452,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.2178556140060108,
+      "miniarm_joint2": -0.0544639035015027,
+      "miniarm_joint3": 0.014519648884911834,
+      "miniarm_joint4": -0.06535668420180324,
+      "miniarm_joint5": -0.14616727322281614,
+      "miniarm_joint6": -0.09803502630270484,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.20000000000000018,
+      "miniarm_joint2": -0.050000000000000044,
+      "miniarm_joint3": 0.012057713659400546,
+      "miniarm_joint4": -0.06000000000000005,
+      "miniarm_joint5": -0.13856406460551027,
+      "miniarm_joint6": -0.09000000000000008,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.1815961998958188,
+      "miniarm_joint2": -0.0453990499739547,
+      "miniarm_joint3": 0.009809412823046898,
+      "miniarm_joint4": -0.05447885996874564,
+      "miniarm_joint5": -0.12944271909999164,
+      "miniarm_joint6": -0.08171828995311846,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.16269465723032006,
+      "miniarm_joint2": -0.040673664307580015,
+      "miniarm_joint3": 0.007780908812165911,
+      "miniarm_joint4": -0.04880839716909602,
+      "miniarm_joint5": -0.11890317207638307,
+      "miniarm_joint6": -0.07321259575364403,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.1433471798181203,
+      "miniarm_joint2": -0.03583679495453008,
+      "miniarm_joint3": 0.005977761615251863,
+      "miniarm_joint4": -0.043004153945436094,
+      "miniarm_joint5": -0.10706089701741744,
+      "miniarm_joint6": -0.06450623091815413,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.12360679774997907,
+      "miniarm_joint2": -0.030901699437494767,
+      "miniarm_joint3": 0.004404913533436182,
+      "miniarm_joint4": -0.03708203932499372,
+      "miniarm_joint5": -0.09404564036679576,
+      "miniarm_joint6": -0.05562305898749058,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.10352761804100828,
+      "miniarm_joint2": -0.02588190451025207,
+      "miniarm_joint3": 0.0030666756339838516,
+      "miniarm_joint4": -0.031058285412302482,
+      "miniarm_joint5": -0.07999999999999999,
+      "miniarm_joint6": -0.04658742811845372,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.08316467632710395,
+      "miniarm_joint2": -0.020791169081775987,
+      "miniarm_joint3": 0.001966715933957498,
+      "miniarm_joint4": -0.024949402898131183,
+      "miniarm_joint5": -0.06507786289212819,
+      "miniarm_joint6": -0.03742410434719678,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.06257378601609244,
+      "miniarm_joint2": -0.01564344650402311,
+      "miniarm_joint3": 0.0011080493464376106,
+      "miniarm_joint4": -0.01877213580482773,
+      "miniarm_joint5": -0.049442719099991664,
+      "miniarm_joint6": -0.028158203707241595,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.04181138530706172,
+      "miniarm_joint2": -0.01045284632676543,
+      "miniarm_joint3": 0.0004930294168554039,
+      "miniarm_joint4": -0.012543415592118516,
+      "miniarm_joint5": -0.033265870530841755,
+      "miniarm_joint6": -0.018815123388177774,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -0.020934382497177394,
+      "miniarm_joint2": -0.005233595624294349,
+      "miniarm_joint3": 0.00012334187208834502,
+      "miniarm_joint4": -0.006280314749153217,
+      "miniarm_joint5": -0.016724554122824444,
+      "miniarm_joint6": -0.009420472123729826,
+      "miniarm_gripper_joint": 0
+    },
+    {
+      "miniarm_joint1": -9.797174393178826e-17,
+      "miniarm_joint2": -2.4492935982947065e-17,
+      "miniarm_joint3": 0,
+      "miniarm_joint4": -2.9391523179536474e-17,
+      "miniarm_joint5": -7.83773951454306e-17,
+      "miniarm_joint6": -4.4087284769304716e-17,
+      "miniarm_gripper_joint": 0
+    }
+  ],
+  "validation": {
+    "limitsPassed": true,
+    "velocityPassed": true,
+    "maximumRadiansPerSecond": 0.5024251799322637,
+    "loopClosed": true,
+    "projectedBounds": [
+      0.27225953340530396,
+      0.1548311412334442,
+      0.8640086054801941,
+      0.8713335394859314
+    ],
+    "cameraLensMm": 52
+  },
+  "localSourceNote": "Repaired URDF and historical registered ROS meshes. Six-axis presentation motion with a fixed gripper; studio lighting and plinth. Kinematic CAD animation, not a hardware recording or dynamics/collision validation.",
+  "credits": [
+    "Jonathan Shulgach: Mini-Arm firmware, control and integration",
+    "Original arm and kinematics inspirations credited in the Mini-Arm README"
+  ],
+  "rendererPath": "scripts/render-miniarm-motion.py",
+  "trajectoryPath": "scripts/miniarm_motion.py",
+  "scenePath": "assets/demo-sources/miniarm-motion-scene.blend",
+  "urdfPath": "assets/demo-sources/miniarm-urdf/miniarm.urdf",
+  "helperPath": "assets/demo-sources/miniarm-urdf/urdf_model.py",
+  "videoSha256": "83a9437756a1c8677698e324b43aa9df7b19143cacdfeb5329f926537d46d469",
+  "webVideoSha256": "fc6f67676b36144ee05214854a0c9b4930aeb4a50a9d64c2651c5c7c6923dd18",
+  "posterSha256": "aae92f5698c859af895607033d9b3e4dacedda4f7ee4798592d8d5747acdd9d1"
+}

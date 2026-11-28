@@ -1,0 +1,33 @@
+---
+import HomeStudy from '../../layouts/HomeStudy.astro';
+import DemoVideo from '../../components/DemoVideo.astro';
+import {fellowship} from '../../data/news';
+import pypi from '../../data/pypi-stats.json';
+import stats from '../../data/github-stats.json';
+---
+<HomeStudy variant="gallery" title="Cinematic gallery homepage study">
+ <section class="gallery-opening">
+  <div class="gallery-film"><DemoVideo id="myohand-exo-replay" label="Offline MyoHand and fitted exoskeleton CAD replay" ambient/></div>
+  <div class="gallery-hero-copy"><p class="study-eyebrow">JONATHAN SHULGACH / RESEARCHER & MAKER</p><h1>I build things<br/>that <span>move.</span></h1><p>Human intent. Wearable sensing. Assistive robotics.</p><a class="study-link" href="/research/">Inside the research ↗</a></div>
+  <div class="gallery-film-label"><span>01 / MOTION STUDY</span><a href="/projects/nml-hand-exo/">MyoHand + exoskeleton · Offline CAD replay ↗</a></div>
+ </section>
+ <aside class="gallery-announcement"><span>IN THE WORLD</span><a href={fellowship.url}>CMU Innovation Commercialization Fellow <span>↗</span></a><a href="/news/">All news ↗</a></aside>
+ <section class="gallery-selection">
+  <header><div><p class="study-eyebrow">A FEW THINGS I’VE BEEN BUILDING</p><h2>Selected work.</h2></div><div class="gallery-arrows"><button type="button" data-gallery-direction="-1" aria-label="Previous selected work">←</button><button type="button" data-gallery-direction="1" aria-label="Next selected work">→</button></div></header>
+  <div class="gallery-track" tabindex="0" role="region" aria-label="Selected projects; scroll or use the arrow buttons">
+   <a class="gallery-frame" href="/projects/mini-arm/"><img src="/renders/mini-arm-cinematic.webp" alt="Cinematic Mini-Arm render from registered URDF geometry" width="1800" height="1260" loading="lazy"/><div><span>01 / ROBOTICS</span><h3>Mini-Arm <b>↗</b></h3><p>Six axes. One workbench. · CAD render</p></div></a>
+   <a class="gallery-frame" href="/projects/aruco-pose-estimation/"><img src="/demos/aruco-dodecahedron.jpg" alt="Synthetic dodecahedron marker-tracking demo poster" width="960" height="720" loading="lazy"/><div><span>02 / COMPUTER VISION</span><h3>Coordinates from paper. <b>↗</b></h3><p>Calibrated 3D pose · Synthetic demo</p></div></a>
+   <a class="gallery-frame" href="/creative/"><img src="/media/63cd875833f3.webp" alt="Finished Revan mask for a Star Wars fan film" width="900" height="1000" loading="lazy"/><div><span>03 / CREATIVE WORK</span><h3>Another world. <b>↗</b></h3><p>Film props, fabrication, and imagination.</p></div></a>
+  </div>
+  <a class="study-link gallery-all" href="/projects/">The full fieldbook ↗</a>
+ </section>
+ <section class="gallery-quiet"><p>Built to be shared.</p><div><span><strong>{new Intl.NumberFormat('en-US').format(pypi.totalDownloads||0)}</strong> PyPI downloads</span><span><strong>{stats.stars}</strong> GitHub stars</span><a href="/projects/">Personal + shared lab work ↗</a></div><small>Snapshot · November 16, 2026</small></section>
+</HomeStudy>
+<script>
+ const track=document.querySelector<HTMLElement>('.gallery-track');
+ document.querySelectorAll<HTMLButtonElement>('[data-gallery-direction]').forEach(button=>button.addEventListener('click',()=>{
+  if(!track)return;
+  const frame=track.querySelector<HTMLElement>('.gallery-frame');
+  track.scrollBy({left:Number(button.dataset.galleryDirection)*((frame?.getBoundingClientRect().width||track.clientWidth)+24),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+ }));
+</script>

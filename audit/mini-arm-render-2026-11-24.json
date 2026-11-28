@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-24",
+  "image": "public/renders/mini-arm-cinematic.webp",
+  "imageSha256": "3aaac846e6dbbccad7875329322b319be5de640a4f159c453ff65be60f679f24",
+  "manifest": "public/renders/mini-arm-cinematic.json",
+  "manifestSha256": "5cc132b109c722290a54604bdade538a70312e01ea33eaef908f445c9e6f58f8",
+  "rendererSha256": "9527b7b69f20cbdb9b7b88156de6dfd5d604ea65788e51f1ea7b27525cb45935",
+  "source": "assets/demo-sources/mini-arm-cinematic.png",
+  "sourceSha256": "3a0d02d054482fac845a349c9a7f385ee60e5ad9a41013eceb64d25b627b5572",
+  "assemblySources": [
+    {
+      "path": "assets/demo-sources/miniarm-urdf/miniarm.urdf",
+      "sha256": "10963b4c78d13922abd8d0de38f1b35bcd3bce9cc95cc281b477e83ab0502a29"
+    },
+    {
+      "path": "assets/demo-sources/miniarm-urdf/urdf_model.py",
+      "sha256": "17ac720794329d5d42a1293b9569c3d7f6af78b519ae7fff2328ac712ef2118e"
+    },
+    {
+      "path": "assets/demo-sources/miniarm-urdf/mesh-sources.json",
+      "sha256": "92419ae41232cd41207e8e5ff74889d8205b479b56875fa0ba6a8ba57578023d"
+    }
+  ]
+}

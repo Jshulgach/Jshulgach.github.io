@@ -1,0 +1,89 @@
+/* Actual project media takes the opening spread; artwork is an optional view. */
+.coordinate-feature{padding-block:32px 24px}
+.studio .demo-case-stage .demo-player-ambient .demo-toggle{top:18px;bottom:auto;right:18px;min-height:44px;font-size:.9rem;background:#05121cdd;border:1px solid #28768b;border-radius:28px}
+.studio .coordinate-feature h2{font-size:clamp(1.5rem,3vw,2.2rem);margin:0 0 12px}
+.coordinate-feature>p{color:#a2c0ce;font-size:.9rem;line-height:1.7}
+.coordinate-metrics{display:flex;gap:45px;padding-block:14px}
+.coordinate-metrics>div{display:flex;flex-direction:column;gap:8px}
+.coordinate-metrics strong{color:#86f5ff;font-size:1.8rem;font-weight:500;text-shadow:0 0 22px #00dcff40}
+.coordinate-metrics span{font-size:.72rem;color:#97b5c3}
+.coordinate-feature .coordinate-context{font-size:.72rem;max-width:850px}
+.coordinate-context a{color:#7ce7f4}
+@media(max-width:600px){.coordinate-metrics{gap:22px}.coordinate-metrics strong{font-size:1.45rem}.coordinate-metrics span{font-size:.66rem}.coordinate-feature>p{font-size:.82rem}}
+.studio .project-catalog-heading{padding-block:35px 24px}
+.studio .project-catalog-heading h1{font-size:clamp(2.4rem,5vw,4rem)}
+.demo-first-book{grid-template-columns:minmax(0,1.9fr) minmax(260px,1fr);min-height:480px;box-shadow:0 0 34px #00dcff26,inset 0 0 20px #00dcff09}
+.demo-first-book .book-visual{order:0;box-shadow:none;position:relative}
+.book-mobile-title{display:none}
+.demo-first-book .book-info{order:1;border-right:0;border-left:1px solid #277f93;padding:28px;justify-content:center}
+.demo-first-book .book-index{margin-bottom:28px;font-size:.6rem}
+.demo-first-book .book-mark{width:44px;height:44px;margin-bottom:20px}
+.studio .demo-first-book .book-info h2{font-size:clamp(1.8rem,2.7vw,2.7rem)}
+.demo-first-book .book-tagline{font-size:.95rem;margin:18px 0;line-height:1.65}
+.demo-first-book .book-context{margin-top:20px;padding-top:0;font-size:.75rem}
+.demo-first-book .book-media{order:0;min-height:380px;padding:15px;flex:1}
+.demo-first-book .book-media>img,.demo-first-book .book-media>video{height:400px;max-height:400px;object-fit:contain;aspect-ratio:auto}
+.demo-first-book .book-media-tabs{order:2;padding:0 20px 18px;gap:12px}
+.demo-first-book .book-media-tabs button{min-height:36px;padding:5px 10px;font-size:.68rem;border-color:#174958;background:transparent}
+.demo-first-book .book-media-caption{order:1;padding:8px 22px 12px;font-size:.65rem;color:#9bb9c6}
+.demo-first-book .turning-leaf{left:0;right:34.5%;transform-origin:left center}
+.demo-first-book .turning-leaf.turn-back{left:0;right:34.5%;transform-origin:right center}
+.demo-first-catalog .identity-card>a{display:block;background:#020509}
+.demo-first-catalog .identity-card>a>img{height:300px;object-fit:contain;padding:16px}
+.demo-first-catalog .identity-card>div{padding:20px 24px}
+.studio .demo-first-catalog .identity-card h2{margin:0;font-size:1.35rem}
+.demo-first-catalog .identity-card p{font-size:.72rem;line-height:1.7;margin-top:10px}
+.demo-case-heading{padding-block:30px 20px}
+.demo-case-heading>.text-link{font-size:.8rem}
+.demo-case-title{display:flex;align-items:center;justify-content:space-between;gap:22px;margin-top:24px}
+.demo-case-title>div{display:flex;align-items:center;gap:16px;min-width:0}
+.demo-case-title img{flex-shrink:0;filter:drop-shadow(0 0 12px #00dcff55)}
+.studio .demo-case-title h1{font-size:clamp(1.9rem,4vw,3.1rem);line-height:1.12;margin:0}
+.demo-case-title>a{font-size:.8rem;white-space:nowrap}
+.demo-case-stage{border:1px solid #39cde18c;border-radius:6px;background:#020509;overflow:hidden;box-shadow:0 0 40px #00dcff21,inset 0 0 24px #00dcff08}
+.demo-case-stage figure{margin:0}
+.demo-case-stage figure>img,.demo-case-stage video{width:100%;height:min(58vw,580px);object-fit:contain;padding:18px;background:#020509}
+.demo-case-stage :is(figcaption,.demo-case-caption){margin:0;padding:12px 22px 18px;color:#99bdc9;font-size:.72rem;line-height:1.7}
+.demo-case-stage .demo-credit{padding:0 22px;font-size:.72rem;color:#8eb7c8}
+.demo-case-stage .demo-credit summary{padding:10px 0;cursor:pointer}
+.demo-case-stage .demo-credit p{max-width:760px;font-size:.78rem;line-height:1.7}
+.demo-case-summary{display:flex;justify-content:space-between;align-items:center;gap:35px;padding-block:28px 35px}
+.demo-case-summary>p{font-size:1rem;line-height:1.75;max-width:710px;margin:0;color:#b4cdd9}
+.demo-case-summary>a{flex-shrink:0;font-size:.8rem}
+.demo-case-details{padding-bottom:40px}
+.demo-case-details>details{border-top:1px solid #216274}
+.demo-case-details>details:last-child{border-bottom:1px solid #216274}
+.demo-case-details>details>summary{padding:20px 2px;cursor:pointer;color:#8fefff;font-size:.9rem;min-height:48px}
+.demo-detail-content{max-width:850px;padding:0 0 25px;font-size:.85rem;color:#9cb8c8;line-height:1.8}
+.demo-detail-content p{font-size:.85rem}
+.demo-detail-content pre{overflow:auto;border:1px solid #246c7e;padding:18px;background:#030c12;color:#a2f8ed;font-size:.8rem}
+.demo-case-stage a,.demo-case-details a{color:#71e5f3}
+@media(max-width:850px){.demo-first-book{grid-template-columns:minmax(0,1.5fr) minmax(245px,1fr)}.demo-first-book .book-info{padding:22px}.demo-first-book .turning-leaf,.demo-first-book .turning-leaf.turn-back{right:40%}}
+@media(max-width:600px){
+ .studio .project-catalog-heading{padding-block:24px 20px}
+ .studio .project-catalog-heading h1{font-size:2.5rem}
+ .demo-first-book{display:flex;min-height:0}
+ .demo-first-book .book-visual{order:0}
+ .book-mobile-title{display:block;margin:0;padding:16px 16px 0;color:#e5faff;font-size:1.1rem;font-weight:600}
+ .demo-first-book .book-media{min-height:0;padding:10px}
+ .demo-first-book .book-media>img,.demo-first-book .book-media>video{height:270px;max-height:none}
+ .demo-first-book .book-media-caption{font-size:.61rem;padding:8px 16px 10px}
+ .demo-first-book .book-media-tabs{padding:0 15px 13px}
+ .demo-first-book .book-info{order:1;border-left:0;border-top:1px solid #277f93;padding:22px}
+ .demo-first-book .book-index{margin-bottom:14px;flex-direction:row}
+ .demo-first-book .book-mark{display:none}
+ .studio .demo-first-book .book-info h2{font-size:1.8rem;max-width:none;padding:0;margin:0}
+ .demo-first-book .book-tagline{margin:12px 0;font-size:.9rem;max-width:none}
+ .demo-first-book .book-links{margin:8px 0}
+ .demo-first-book .book-context{margin-top:12px}
+ .demo-first-book .turning-leaf,.demo-first-book .turning-leaf.turn-back{inset:0}
+ .demo-first-catalog .identity-card>a>img{height:260px}
+ .demo-case-heading{padding-block:25px 18px}
+ .demo-case-title{gap:12px;margin-top:20px}
+ .demo-case-title>div{gap:12px}.demo-case-title img{width:30px;height:30px}
+ .studio .demo-case-title h1{font-size:1.8rem}
+ .demo-case-stage figure>img,.demo-case-stage video{height:300px;padding:10px}
+ .demo-case-stage :is(figcaption,.demo-case-caption){padding:12px 15px;font-size:.66rem}
+ .demo-case-summary{align-items:start;flex-direction:column;gap:20px;padding-block:25px}
+ .demo-case-summary>p{font-size:.9rem}
+}

@@ -1,0 +1,434 @@
+{
+  "reviewedAt": "2026-11-16",
+  "method": "Public repository README, source tree, citation files, contributor listings, and selected Jshulgach-authored commits. Commit records establish documented changes, not exclusive authorship of all repository content or hardware.",
+  "projects": {
+    "mini-arm": {
+      "repository": "https://github.com/Jshulgach/Mini-Arm",
+      "head": "65550263842254c52f646b3df508dc6fb1d60781",
+      "role": "Firmware, control software & integration",
+      "contribution": "My commits include CircuitPython arm control and calibration, Python client changes, camera firmware, and ROS model/configuration repairs.",
+      "credits": [
+        {
+          "label": "Robot-arm and kinematics inspirations credited in the repository",
+          "url": "https://github.com/Jshulgach/Mini-Arm#acknowledgements"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Repository description and scope",
+          "url": "https://github.com/Jshulgach/Mini-Arm/blob/65550263842254c52f646b3df508dc6fb1d60781/README.md"
+        },
+        {
+          "label": "Documented contribution",
+          "url": "https://github.com/Jshulgach/Mini-Arm/commit/8d14b89d2b8c42d89eef4cd4f10e43bfef201b24"
+        },
+        {
+          "label": "Contributor history",
+          "url": "https://github.com/Jshulgach/Mini-Arm/graphs/contributors"
+        },
+        {
+          "label": "Cinematic render source parts and URDF assembly",
+          "url": "/renders/mini-arm-cinematic.json"
+        }
+      ],
+      "image": "/renders/mini-arm-cinematic.webp",
+      "limitations": "Hardware and kinematics build on the open-source robot-arm designs and references acknowledged in the repository. The README describes a low-cost design target; actual parts cost depends on sourcing."
+    },
+    "desktop-arm": {
+      "repository": "https://github.com/Jshulgach/Desktop-Arm",
+      "head": "5840549642192f43dbf97d670bc84fd783f7c8e4",
+      "role": "Robot-control software & integration",
+      "contribution": "My public history includes Python controller-client changes, degree-based motor commands, and installation/integration work for the Desktop Arm controller.",
+      "credits": [
+        {
+          "label": "BCN3D Moveo mechanical platform",
+          "url": "https://github.com/BCN3D/BCN3D-Moveo"
+        },
+        {
+          "label": "ROS2 and MoveIt2",
+          "url": "https://moveit.picknik.ai/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Repository description and scope",
+          "url": "https://github.com/Jshulgach/Desktop-Arm/blob/5840549642192f43dbf97d670bc84fd783f7c8e4/README.md"
+        },
+        {
+          "label": "Documented contribution",
+          "url": "https://github.com/Jshulgach/Desktop-Arm/commit/5840549642192f43dbf97d670bc84fd783f7c8e4"
+        },
+        {
+          "label": "Contributor history",
+          "url": "https://github.com/Jshulgach/Desktop-Arm/graphs/contributors"
+        }
+      ],
+      "image": "/media/verified-desktop-arm.webp",
+      "limitations": "Control and system-integration work on the upstream BCN3D Moveo mechanical platform."
+    },
+    "aruco-pose-estimation": {
+      "repository": "https://github.com/Jshulgach/ArUco_Pose_Estimation",
+      "head": "d917cacdf76dfc1bf3251cfe2fba94a94a532222",
+      "role": "Pose-estimation tooling & custom geometry",
+      "contribution": "My commits add custom dodecahedron models, marker/pose pipelines, calibration updates, and the organization of the tracking toolkit.",
+      "credits": [
+        {
+          "label": "OpenCV ArUco",
+          "url": "https://docs.opencv.org/4.x/d5/dae/tutorial_aruco_detection.html"
+        },
+        {
+          "label": "GSNCodes example acknowledged as initial inspiration",
+          "url": "https://github.com/GSNCodes/ArUCo-Markers-Pose-Estimation-Generation-Python"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Repository description and scope",
+          "url": "https://github.com/Jshulgach/ArUco_Pose_Estimation/blob/d917cacdf76dfc1bf3251cfe2fba94a94a532222/README.md"
+        },
+        {
+          "label": "Documented contribution",
+          "url": "https://github.com/Jshulgach/ArUco_Pose_Estimation/commit/900184df7de7675814244d754d1312db22ff2b45"
+        },
+        {
+          "label": "Contributor history",
+          "url": "https://github.com/Jshulgach/ArUco_Pose_Estimation/graphs/contributors"
+        }
+      ],
+      "image": "/demos/aruco-dodecahedron.jpg",
+      "limitations": "The demo is published in the repository as assets/aruco-track.gif. Tracking quality and speed depend on calibration, the camera, the scene, and the host hardware."
+    },
+    "grounded-sam-stream": {
+      "repository": "https://github.com/Jshulgach/Grounded-SAM-2-Stream",
+      "head": "f6ae4f3280c945b01c8f107a584fd2466d0552c2",
+      "role": "Application, service & workflow development",
+      "contribution": "My commits add the standalone multi-camera search service, browser workspace, CLI, bounded workers, and test coverage.",
+      "credits": [
+        {
+          "label": "Grounding DINO / IDEA Research",
+          "url": "https://github.com/IDEA-Research/GroundingDINO"
+        },
+        {
+          "label": "Hugging Face Transformers",
+          "url": "https://github.com/huggingface/transformers"
+        },
+        {
+          "label": "Grounded-SAM-2 project ideas and preserved licenses",
+          "url": "https://github.com/IDEA-Research/Grounded-SAM-2"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Repository description and scope",
+          "url": "https://github.com/Jshulgach/Grounded-SAM-2-Stream/blob/f6ae4f3280c945b01c8f107a584fd2466d0552c2/README.md"
+        },
+        {
+          "label": "Documented contribution",
+          "url": "https://github.com/Jshulgach/Grounded-SAM-2-Stream/commit/fce7cf4240d4be9427796eadab1da382a8c0c875"
+        },
+        {
+          "label": "Contributor history",
+          "url": "https://github.com/Jshulgach/Grounded-SAM-2-Stream/graphs/contributors"
+        }
+      ],
+      "image": "/demos/vision-language.jpg",
+      "limitations": "The repository retains the name Grounded-SAM-2-Stream, but its current implementation explicitly provides object detection, not SAM segmentation, identity recognition, or tracking. The displayed GIF is a historical experiment from that repository, not a recording of the current interface."
+    },
+    "hand-landmark-tracker": {
+      "repository": "https://github.com/Jshulgach/Hand-Landmark-Tracker",
+      "head": "3f6e394612a396607959f8933bf851d257527dfe",
+      "role": "Contributor · tracking and capture workflows",
+      "contribution": "My public commits document OptiTrack capture/synchronization support, coordinated MAVIS/Nexus recording, calibration safeguards, and related documentation and validation work.",
+      "credits": [
+        {
+          "label": "Other repository contributors, including lokichubs",
+          "url": "https://github.com/Jshulgach/Hand-Landmark-Tracker/graphs/contributors"
+        },
+        {
+          "label": "MediaPipe",
+          "url": "https://github.com/google-ai-edge/mediapipe"
+        },
+        {
+          "label": "Third-party notices and optional model/SDK integrations",
+          "url": "https://github.com/Jshulgach/Hand-Landmark-Tracker/blob/main/THIRD_PARTY_NOTICES.md"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Repository description and scope",
+          "url": "https://github.com/Jshulgach/Hand-Landmark-Tracker/blob/3f6e394612a396607959f8933bf851d257527dfe/README.md"
+        },
+        {
+          "label": "Documented contribution",
+          "url": "https://github.com/Jshulgach/Hand-Landmark-Tracker/commit/3f6e394612a396607959f8933bf851d257527dfe"
+        },
+        {
+          "label": "Contributor history",
+          "url": "https://github.com/Jshulgach/Hand-Landmark-Tracker/graphs/contributors"
+        }
+      ],
+      "image": "/media/verified-hand-landmark-tracker.webp",
+      "limitations": "Shared development using third-party vision models and device SDKs. Geometric finger-angle estimates are not validated clinical joint measurements."
+    },
+    "microllm": {
+      "repository": "https://github.com/Jshulgach/MicroLLM",
+      "head": "bb96332d4b8020a1bdd583859f9301f6ee0d734d",
+      "role": "Embedded API & audio experiments",
+      "contribution": "My commits include CircuitPython examples for Groq queries, I2S pin testing, and WAV playback on the Pico hardware.",
+      "credits": [
+        {
+          "label": "Adafruit CircuitPython and libraries",
+          "url": "https://circuitpython.org/"
+        },
+        {
+          "label": "Groq cloud inference",
+          "url": "https://groq.com/"
+        },
+        {
+          "label": "ElevenLabs text-to-speech",
+          "url": "https://elevenlabs.io/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Repository description and scope",
+          "url": "https://github.com/Jshulgach/MicroLLM/blob/bb96332d4b8020a1bdd583859f9301f6ee0d734d/README.md"
+        },
+        {
+          "label": "Documented contribution",
+          "url": "https://github.com/Jshulgach/MicroLLM/commit/f7c007c0f5d5c92284928e59d265b18b968f2813"
+        },
+        {
+          "label": "Contributor history",
+          "url": "https://github.com/Jshulgach/MicroLLM/graphs/contributors"
+        }
+      ],
+      "image": null,
+      "limitations": "The Pico hosts the client and audio/control code. Language-model inference and speech generation use external services."
+    },
+    "yumi-ros2": {
+      "repository": "https://github.com/Jshulgach/yumi_ros2",
+      "head": "811f87932a154828730ce102bfc2caba43f5b8af",
+      "role": "ROS2 / MoveIt configuration & integration",
+      "contribution": "I published the ROS2 Jazzy MoveIt configuration and launch setup, including planning groups, OMPL/KDL configuration, RViz settings, and fake-controller demonstrations.",
+      "credits": [
+        {
+          "label": "ABB YuMi robot platform",
+          "url": "https://new.abb.com/products/robotics/industrial-robots/yumi"
+        },
+        {
+          "label": "KTH upstream YuMi descriptions and ROS packages",
+          "url": "https://github.com/kth-ros-pkg/yumi"
+        },
+        {
+          "label": "MoveIt2",
+          "url": "https://moveit.picknik.ai/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Repository description and scope",
+          "url": "https://github.com/Jshulgach/yumi_ros2/blob/811f87932a154828730ce102bfc2caba43f5b8af/README.md"
+        },
+        {
+          "label": "Documented contribution",
+          "url": "https://github.com/Jshulgach/yumi_ros2/commit/7b7b75353c6d07a59d3089bcb1a400bc62b94ca4"
+        },
+        {
+          "label": "Contributor history",
+          "url": "https://github.com/Jshulgach/yumi_ros2/graphs/contributors"
+        }
+      ],
+      "image": "/media/verified-yumi-ros2.webp",
+      "limitations": "Configuration and integration using the ABB platform and KTH robot descriptions. The published demonstration uses fake controllers for simulation; physical hardware integration is a separate workflow."
+    },
+    "soundfx-painting": {
+      "repository": "https://github.com/Jshulgach/SoundFX-Painting",
+      "head": "fa14d3d592fd38d4920fa4da0aaf113bf4c4a827",
+      "role": "Electronics & sound-playback integration",
+      "contribution": "The repository documents my sound-trigger electronics, wiring, and frame integration for a family gift. The serial-control sketch is the Adafruit menucommands example.",
+      "credits": [
+        {
+          "label": "Painting by Gabriella Kostadinova",
+          "url": "https://www.gabrielakostadinova.com/"
+        },
+        {
+          "label": "Adafruit Audio FX sound board",
+          "url": "https://www.adafruit.com/product/2341"
+        },
+        {
+          "label": "Adafruit Soundboard library and menucommands example",
+          "url": "https://github.com/adafruit/Adafruit_Soundboard_library/tree/master/examples/menucommands"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Repository description and scope",
+          "url": "https://github.com/Jshulgach/SoundFX-Painting/blob/fa14d3d592fd38d4920fa4da0aaf113bf4c4a827/README.md"
+        },
+        {
+          "label": "Documented contribution",
+          "url": "https://github.com/Jshulgach/SoundFX-Painting/commit/c043a91c9cb4c8609f96ec9ff97be7f303717cb7"
+        },
+        {
+          "label": "Contributor history",
+          "url": "https://github.com/Jshulgach/SoundFX-Painting/graphs/contributors"
+        }
+      ],
+      "image": "/media/verified-soundfx-painting.webp",
+      "limitations": "The painting is Gabriella Kostadinova’s artwork. My role is the electronics and playback integration. The displayed image is sourced from the project repository."
+    },
+    "nml-hand-exo": {
+      "repository": "https://github.com/Neuro-Mechatronics-Interfaces/NML_Hand_Exo",
+      "head": "3a19658109ca95eed6d43a76919f93ecd80ff9c9",
+      "role": "Co-author · SDK, controls & integration",
+      "contribution": "My commits include EMG intent-decoding work and the integration of continuous finger-angle commands, UDP routing, firmware handling, and tests. One integration commit explicitly credits Max’s set_finger_angles feature.",
+      "credits": [
+        {
+          "label": "Software citation: Jonathan Shulgach and Kriti Kacker",
+          "url": "https://github.com/Neuro-Mechatronics-Interfaces/NML_Hand_Exo/blob/main/CITATION.cff"
+        },
+        {
+          "label": "Shared lab development and additional contributors",
+          "url": "https://github.com/Neuro-Mechatronics-Interfaces/NML_Hand_Exo/graphs/contributors"
+        },
+        {
+          "label": "MyoSuite / MyoHand anatomy (Apache-2.0)",
+          "url": "https://github.com/MyoHub/myosuite"
+        },
+        {
+          "label": "MyoSuite license",
+          "url": "/licenses/myosuite-APACHE-2.0.txt"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Repository description and scope",
+          "url": "https://github.com/Neuro-Mechatronics-Interfaces/NML_Hand_Exo/blob/3a19658109ca95eed6d43a76919f93ecd80ff9c9/README.md"
+        },
+        {
+          "label": "Documented contribution",
+          "url": "https://github.com/Neuro-Mechatronics-Interfaces/NML_Hand_Exo/commit/6e9c6b7ec13658188ab4e1b81d2ce877f3bc3907"
+        },
+        {
+          "label": "Contributor history",
+          "url": "https://github.com/Neuro-Mechatronics-Interfaces/NML_Hand_Exo/graphs/contributors"
+        },
+        {
+          "label": "Local simulation render provenance (not a published repository commit)",
+          "url": "/demos/myohand-exo-provenance.json"
+        }
+      ],
+      "image": "/media/verified-nml-hand-exo.webp",
+      "limitations": "Collaborative research software for supervised laboratory use, with shared SDK, application, and firmware contributions. Software authorship and physical hardware-design credit are distinct."
+    },
+    "python-intan": {
+      "repository": "https://github.com/Neuro-Mechatronics-Interfaces/python-intan",
+      "head": "5f39b82b8b9e93541cb811ebe3f626b4010146ac",
+      "role": "Co-author · Python research software",
+      "contribution": "My public commits include RHD/NPZ loading and viewer fixes, optional ML dependency handling, and tests for those workflows.",
+      "credits": [
+        {
+          "label": "Software citation: Jonathan Shulgach and Adrian Foy",
+          "url": "https://github.com/Neuro-Mechatronics-Interfaces/python-intan/blob/main/CITATION.cff"
+        },
+        {
+          "label": "Additional repository contributors",
+          "url": "https://github.com/Neuro-Mechatronics-Interfaces/python-intan/graphs/contributors"
+        },
+        {
+          "label": "Intan acquisition hardware and RHX software",
+          "url": "https://intantech.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Repository description and scope",
+          "url": "https://github.com/Neuro-Mechatronics-Interfaces/python-intan/blob/5f39b82b8b9e93541cb811ebe3f626b4010146ac/README.md"
+        },
+        {
+          "label": "Documented contribution",
+          "url": "https://github.com/Neuro-Mechatronics-Interfaces/python-intan/commit/5f39b82b8b9e93541cb811ebe3f626b4010146ac"
+        },
+        {
+          "label": "Contributor history",
+          "url": "https://github.com/Neuro-Mechatronics-Interfaces/python-intan/graphs/contributors"
+        }
+      ],
+      "image": "/media/fdb0795f0aa7.webp",
+      "limitations": "Shared research software for Intan hardware and RHX. GUI, ML, and hardware examples have separate dependencies and setup requirements."
+    },
+    "python-open-ephys": {
+      "repository": "https://github.com/Neuro-Mechatronics-Interfaces/python-open-ephys",
+      "head": "550df54c4386f64f1075d20dbefcf22babae3689",
+      "role": "Contributor · Python acquisition & analysis tools",
+      "contribution": "My commits include viewer fixes, standalone examples, documentation of optional training integrations, and removal of unsupported regression-UI controls.",
+      "credits": [
+        {
+          "label": "Other repository contributors",
+          "url": "https://github.com/Neuro-Mechatronics-Interfaces/python-open-ephys/graphs/contributors"
+        },
+        {
+          "label": "Open Ephys acquisition platform",
+          "url": "https://open-ephys.org/"
+        },
+        {
+          "label": "Lab Streaming Layer",
+          "url": "https://github.com/sccn/labstreaminglayer"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Repository description and scope",
+          "url": "https://github.com/Neuro-Mechatronics-Interfaces/python-open-ephys/blob/550df54c4386f64f1075d20dbefcf22babae3689/README.md"
+        },
+        {
+          "label": "Documented contribution",
+          "url": "https://github.com/Neuro-Mechatronics-Interfaces/python-open-ephys/commit/550df54c4386f64f1075d20dbefcf22babae3689"
+        },
+        {
+          "label": "Contributor history",
+          "url": "https://github.com/Neuro-Mechatronics-Interfaces/python-open-ephys/graphs/contributors"
+        }
+      ],
+      "image": "/media/verified-python-open-ephys.webp",
+      "limitations": "The documented Python namespace is pyoephys. GUI and ML tooling are optional integrations, with separate acquisition and analysis examples."
+    },
+    "tinynml": {
+      "repository": "https://github.com/Neuro-Mechatronics-Interfaces/TinyNML",
+      "head": "defdb0a4aeb2644ebc08677df974d46d3996bc98",
+      "role": "Developer · shared embedded research projects",
+      "contribution": "My commits include the MG24 BLE IMU streamer and its client/visualizer, Pico SpO2 dashboard work, and gesture/EMG-classifier examples.",
+      "credits": [
+        {
+          "label": "Other contributors to this shared lab repository",
+          "url": "https://github.com/Neuro-Mechatronics-Interfaces/TinyNML/graphs/contributors"
+        },
+        {
+          "label": "Raspberry Pi Pico SDK",
+          "url": "https://github.com/raspberrypi/pico-sdk"
+        },
+        {
+          "label": "Adafruit CircuitPython",
+          "url": "https://circuitpython.org/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Repository description and scope",
+          "url": "https://github.com/Neuro-Mechatronics-Interfaces/TinyNML/blob/defdb0a4aeb2644ebc08677df974d46d3996bc98/README.md"
+        },
+        {
+          "label": "Documented contribution",
+          "url": "https://github.com/Neuro-Mechatronics-Interfaces/TinyNML/commit/defdb0a4aeb2644ebc08677df974d46d3996bc98"
+        },
+        {
+          "label": "Contributor history",
+          "url": "https://github.com/Neuro-Mechatronics-Interfaces/TinyNML/graphs/contributors"
+        }
+      ],
+      "image": "/media/verified-tinynml.webp",
+      "limitations": "The collection combines my commits with other lab contributions and external embedded libraries. Repository examples show experimental workflows; they are not evidence of clinically validated devices or universally deployable models."
+    }
+  }
+}

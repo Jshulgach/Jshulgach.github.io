@@ -1,0 +1,703 @@
+{
+  "type": "cinematic-cad-render",
+  "renderer": "Blender 4.2.23 LTS",
+  "scriptSha256": "9527b7b69f20cbdb9b7b88156de6dfd5d604ea65788e51f1ea7b27525cb45935",
+  "sourceRepository": "Jshulgach/Mini-Arm",
+  "sources": [
+    {
+      "path": "ros2/miniarm_description/meshes/urdf/electronics_link.STL",
+      "sha256": "4443eac159d0eea4be5e29104b5e41f668437aae1df99abe0d43be3df92fcd44",
+      "gitBlob": "1e5ffab09ef87c10f3124b5c5162049b71525f33",
+      "tessellationSha256": "4443eac159d0eea4be5e29104b5e41f668437aae1df99abe0d43be3df92fcd44"
+    },
+    {
+      "path": "ros2/miniarm_description/meshes/urdf/base_link.STL",
+      "sha256": "16638a8085feb49f12f940bf8915b720d226e80de61e73b5034be13a7f75466c",
+      "gitBlob": "751bbc5003770078e7650f7e2f520b3d1b7b8136",
+      "tessellationSha256": "16638a8085feb49f12f940bf8915b720d226e80de61e73b5034be13a7f75466c"
+    },
+    {
+      "path": "ros2/miniarm_description/meshes/urdf/link_1.STL",
+      "sha256": "30d4fe4c0e80965923f840dee24a58e03ccd867b4075b8d0ddd2dbba692e60cf",
+      "gitBlob": "744aa860702cb891a6812b20a9fda30d254c0afc",
+      "tessellationSha256": "30d4fe4c0e80965923f840dee24a58e03ccd867b4075b8d0ddd2dbba692e60cf"
+    },
+    {
+      "path": "ros2/miniarm_description/meshes/urdf/link_2.STL",
+      "sha256": "e6ca0bc0f382065e7bf5c9abddcd7b39b83b6f48a803c24d4b764c6dd96edfce",
+      "gitBlob": "0b8f38bd6c5b519a8ebcf61033fbeaafcaad684e",
+      "tessellationSha256": "e6ca0bc0f382065e7bf5c9abddcd7b39b83b6f48a803c24d4b764c6dd96edfce"
+    },
+    {
+      "path": "ros2/miniarm_description/meshes/urdf/link_3.STL",
+      "sha256": "bfb7ed55f50687d3bd993b3eab77894837830abd3465b54d7fcb71c5d8b4ea5a",
+      "gitBlob": "f37a9c23a28141774df29bd6e313af65d55eeba5",
+      "tessellationSha256": "bfb7ed55f50687d3bd993b3eab77894837830abd3465b54d7fcb71c5d8b4ea5a"
+    },
+    {
+      "path": "ros2/miniarm_description/meshes/urdf/link_4.STL",
+      "sha256": "71028fbfadc1089e274c92c7f29369057a4cc243147c082115f83472f52529af",
+      "gitBlob": "e909e7e5b8d74f89aa9390df62602325854c70d0",
+      "tessellationSha256": "71028fbfadc1089e274c92c7f29369057a4cc243147c082115f83472f52529af"
+    },
+    {
+      "path": "ros2/miniarm_description/meshes/urdf/link_5.STL",
+      "sha256": "7e63ee1f6318284dc14ba1ae4c87bfa4b11aa5c3307f50e90aae9117c3f3ec4b",
+      "gitBlob": "1fa670b73cdae2879dcc108143f09cc6cf5c47d7",
+      "tessellationSha256": "7e63ee1f6318284dc14ba1ae4c87bfa4b11aa5c3307f50e90aae9117c3f3ec4b"
+    },
+    {
+      "path": "ros2/miniarm_description/meshes/urdf/gripper_link.STL",
+      "sha256": "cc61a2ff12edf7f61cbbe8a760da708cafc4540ac091d12e6be5ccbb2990f7d5",
+      "gitBlob": "d4b0be0c642188a200023981dbf346125a6ed227",
+      "tessellationSha256": "cc61a2ff12edf7f61cbbe8a760da708cafc4540ac091d12e6be5ccbb2990f7d5"
+    },
+    {
+      "path": "ros2/miniarm_description/meshes/urdf/knuckle_link.STL",
+      "sha256": "8129478789ffddd078b2b0db9d16a22dcda6afd89414ebd084e10aadc42c9a61",
+      "gitBlob": "ea4e752d04a9c43ddb94b79f26840d300d9f8a8d",
+      "tessellationSha256": "8129478789ffddd078b2b0db9d16a22dcda6afd89414ebd084e10aadc42c9a61"
+    },
+    {
+      "path": "ros2/miniarm_description/meshes/urdf/finger_link.STL",
+      "sha256": "1c3f2578d8f5aa1727408a36751513e7cb1d0d1db090804188bc5e6ef58653e9",
+      "gitBlob": "8a42a2f2d23bdf276cc6e8f9e54d9d8463284a6b",
+      "tessellationSha256": "1c3f2578d8f5aa1727408a36751513e7cb1d0d1db090804188bc5e6ef58653e9"
+    }
+  ],
+  "placements": [
+    {
+      "link": "miniarm_electronics",
+      "mesh": "ros2/miniarm_description/meshes/urdf/electronics_link.STL",
+      "matrix": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0.00800000037997961
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "link": "miniarm_base",
+      "mesh": "ros2/miniarm_description/meshes/urdf/base_link.STL",
+      "matrix": [
+        [
+          1,
+          0,
+          0,
+          0.014999999664723873
+        ],
+        [
+          0,
+          1,
+          0,
+          0.02500000037252903
+        ],
+        [
+          0,
+          0,
+          1,
+          0.09000000357627869
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "link": "miniarm_link1",
+      "mesh": "ros2/miniarm_description/meshes/urdf/link_1.STL",
+      "matrix": [
+        [
+          6.123234262925839e-17,
+          -6.123234262925839e-17,
+          1,
+          0
+        ],
+        [
+          1,
+          3.7493993930529855e-33,
+          -6.123234262925839e-17,
+          0.0010000000474974513
+        ],
+        [
+          0,
+          1,
+          6.123234262925839e-17,
+          0.09400000423192978
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "link": "miniarm_link2",
+      "mesh": "ros2/miniarm_description/meshes/urdf/link_2.STL",
+      "matrix": [
+        [
+          -1,
+          -6.123234262925839e-17,
+          -0.0000036732051285071066,
+          -0.014999999664723873
+        ],
+        [
+          -0.0000036732051285071066,
+          3.7493993930529855e-33,
+          1,
+          0.0010000000474974513
+        ],
+        [
+          -6.123234262925839e-17,
+          1,
+          -2.249189358240093e-22,
+          0.1354999989271164
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "link": "miniarm_link3",
+      "mesh": "ros2/miniarm_description/meshes/urdf/link_3.STL",
+      "matrix": [
+        [
+          -0.0000036732321859744843,
+          1,
+          0.000003673178071039729,
+          -0.014999999664723873
+        ],
+        [
+          0.0000073463966145936865,
+          0.0000036732051285071066,
+          -1,
+          0.0010000000474974513
+        ],
+        [
+          -1,
+          -0.0000036732051285071066,
+          -0.000007346410257014213,
+          0.2554999887943268
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "link": "miniarm_link4",
+      "mesh": "ros2/miniarm_description/meshes/urdf/link_4.STL",
+      "matrix": [
+        [
+          -0.0000036732321859744843,
+          1,
+          0.000003673178071039729,
+          0.07500007003545761
+        ],
+        [
+          0.0000073463966145936865,
+          0.0000036732051285071066,
+          -1,
+          -0.012499709613621235
+        ],
+        [
+          -1,
+          -0.0000036732051285071066,
+          -0.000007346410257014213,
+          0.26099956035614014
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "link": "miniarm_link5",
+      "mesh": "ros2/miniarm_description/meshes/urdf/link_5.STL",
+      "matrix": [
+        [
+          1,
+          -0.0000073464370871079154,
+          -0.000003673178071039729,
+          0.10300001502037048
+        ],
+        [
+          0.0000036732321859744843,
+          0.000007346383426920511,
+          1,
+          -0.0024995701387524605
+        ],
+        [
+          -0.000007346410257014213,
+          -1,
+          0.000007346410257014213,
+          0.25599953532218933
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "link": "miniarm_gripper_link",
+      "mesh": "ros2/miniarm_description/meshes/urdf/gripper_link.STL",
+      "matrix": [
+        [
+          -2.6984810219676802e-11,
+          -0.0000073464370871079154,
+          1,
+          0.14500001072883606
+        ],
+        [
+          -1,
+          0.000007346383426920511,
+          2.6984933385043597e-11,
+          -0.008499386720359325
+        ],
+        [
+          -0.000007346383426920511,
+          -1,
+          -0.0000073464370871079154,
+          0.251999169588089
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "link": "miniarm_left_knuckle_link",
+      "mesh": "ros2/miniarm_description/meshes/urdf/knuckle_link.STL",
+      "matrix": [
+        [
+          1,
+          -0.0000073464370871079154,
+          -0.000003673178071039729,
+          0.16499993205070496
+        ],
+        [
+          0.0000036732321859744843,
+          0.000007346383426920511,
+          1,
+          0.004500687122344971
+        ],
+        [
+          -0.000007346410257014213,
+          -1,
+          0.000007346410257014213,
+          0.24199913442134857
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "link": "miniarm_right_knuckle_link",
+      "mesh": "ros2/miniarm_description/meshes/urdf/knuckle_link.STL",
+      "matrix": [
+        [
+          1,
+          -0.0000073464370871079154,
+          -0.000003673178071039729,
+          0.16499993205070496
+        ],
+        [
+          0.0000036732321859744843,
+          0.000007346383426920511,
+          1,
+          -0.021499313414096832
+        ],
+        [
+          -0.000007346410257014213,
+          -1,
+          0.000007346410257014213,
+          0.24199894070625305
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "link": "miniarm_left_bottom_knuckle_link",
+      "mesh": "ros2/miniarm_description/meshes/urdf/knuckle_link.STL",
+      "matrix": [
+        [
+          1,
+          -0.0000073464370871079154,
+          -0.000003673178071039729,
+          0.1650000363588333
+        ],
+        [
+          0.0000036732321859744843,
+          0.000007346383426920511,
+          1,
+          0.004500584211200476
+        ],
+        [
+          -0.000007346410257014213,
+          -1,
+          0.000007346410257014213,
+          0.2559991180896759
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "link": "miniarm_right_bottom_knuckle_link",
+      "mesh": "ros2/miniarm_description/meshes/urdf/knuckle_link.STL",
+      "matrix": [
+        [
+          1,
+          -0.0000073464370871079154,
+          -0.000003673178071039729,
+          0.1650000363588333
+        ],
+        [
+          0.0000036732321859744843,
+          0.000007346383426920511,
+          1,
+          -0.02149941585958004
+        ],
+        [
+          -0.000007346410257014213,
+          -1,
+          0.000007346410257014213,
+          0.2559989392757416
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "link": "miniarm_left_inner_knuckle_link",
+      "mesh": "ros2/miniarm_description/meshes/urdf/knuckle_link.STL",
+      "matrix": [
+        [
+          1,
+          -0.0000073464370871079154,
+          -0.000003673178071039729,
+          0.18599992990493774
+        ],
+        [
+          0.0000036732321859744843,
+          0.000007346383426920511,
+          1,
+          -0.003499313024803996
+        ],
+        [
+          -0.000007346410257014213,
+          -1,
+          0.000007346410257014213,
+          0.24199892580509186
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "link": "miniarm_right_inner_knuckle_link",
+      "mesh": "ros2/miniarm_description/meshes/urdf/knuckle_link.STL",
+      "matrix": [
+        [
+          1,
+          -0.0000073464370871079154,
+          -0.000003673178071039729,
+          0.18599992990493774
+        ],
+        [
+          0.0000036732321859744843,
+          0.000007346383426920511,
+          1,
+          -0.013499313034117222
+        ],
+        [
+          -0.000007346410257014213,
+          -1,
+          0.000007346410257014213,
+          0.2419988512992859
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "link": "miniarm_left_inner_bottom_knuckle_link",
+      "mesh": "ros2/miniarm_description/meshes/urdf/knuckle_link.STL",
+      "matrix": [
+        [
+          1,
+          -0.0000073464370871079154,
+          -0.000003673178071039729,
+          0.1860000342130661
+        ],
+        [
+          0.0000036732321859744843,
+          0.000007346383426920511,
+          1,
+          -0.003499415935948491
+        ],
+        [
+          -0.000007346410257014213,
+          -1,
+          0.000007346410257014213,
+          0.2559989094734192
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "link": "miniarm_right_inner_bottom_knuckle_link",
+      "mesh": "ros2/miniarm_description/meshes/urdf/knuckle_link.STL",
+      "matrix": [
+        [
+          1,
+          -0.0000073464370871079154,
+          -0.000003673178071039729,
+          0.1860000342130661
+        ],
+        [
+          0.0000036732321859744843,
+          0.000007346383426920511,
+          1,
+          -0.013499416410923004
+        ],
+        [
+          -0.000007346410257014213,
+          -1,
+          0.000007346410257014213,
+          0.2559988498687744
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "link": "miniarm_left_finger_link",
+      "mesh": "ros2/miniarm_description/meshes/urdf/finger_link.STL",
+      "matrix": [
+        [
+          0.0000036732321859744843,
+          0.34201714396476746,
+          -0.9396936893463135,
+          0.19599993526935577
+        ],
+        [
+          -0.0000073463966145936865,
+          0.9396936893463135,
+          0.34201714396476746,
+          0.004500793293118477
+        ],
+        [
+          1,
+          0.000005647054422297515,
+          0.000005964306637906702,
+          0.2429989129304886
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "link": "miniarm_right_finger_link",
+      "mesh": "ros2/miniarm_description/meshes/urdf/finger_link.STL",
+      "matrix": [
+        [
+          -0.000011019642442988697,
+          0.3420591354370117,
+          -0.939678430557251,
+          0.19599999487400055
+        ],
+        [
+          0.000007346369784499984,
+          -0.939678430557251,
+          -0.3420591354370117,
+          -0.021499264985322952
+        ],
+        [
+          -1,
+          -0.000010672594726202078,
+          0.000007842027116566896,
+          0.25099870562553406
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "urdfSha256": "10963b4c78d13922abd8d0de38f1b35bcd3bce9cc95cc281b477e83ab0502a29",
+  "jointPositions": {
+    "miniarm_joint1": 0,
+    "miniarm_joint2": 0,
+    "miniarm_joint3": 0,
+    "miniarm_joint4": 0,
+    "miniarm_joint5": 0,
+    "miniarm_joint6": 0
+  },
+  "dimensions": [
+    1800,
+    1260
+  ],
+  "samples": 64,
+  "context": "Registered repository ROS meshes with forward kinematics from the repaired URDF. Studio materials, lighting and plinth are presentation choices, not additional robot hardware. Historical CAD assembly; no hardware execution or hardware calibration is represented.",
+  "credits": [
+    "Jonathan Shulgach: Mini-Arm firmware, control and integration",
+    "Robot-arm and kinematics inspirations acknowledged in the Mini-Arm README"
+  ],
+  "outputSha256": "3a0d02d054482fac845a349c9a7f385ee60e5ad9a41013eceb64d25b627b5572",
+  "webOutput": "/renders/mini-arm-cinematic.webp",
+  "webSha256": "3aaac846e6dbbccad7875329322b319be5de640a4f159c453ff65be60f679f24",
+  "registeredMeshes": {
+    "sourceCommit": "c95ab86f8a7969cfdd0986fc4d6d1371aa66465f",
+    "units": "meters",
+    "purpose": "Original joint-frame registered ROS meshes; raw printing STLs remain unchanged in the parent directory.",
+    "files": [
+      {
+        "file": "base_link.STL",
+        "sourcePath": "miniarm_ros/miniarm_description/meshes/base_link.STL",
+        "sha256": "16638a8085feb49f12f940bf8915b720d226e80de61e73b5034be13a7f75466c"
+      },
+      {
+        "file": "electronics_link.STL",
+        "sourcePath": "miniarm_ros/miniarm_description/meshes/electronics_link.STL",
+        "sha256": "4443eac159d0eea4be5e29104b5e41f668437aae1df99abe0d43be3df92fcd44"
+      },
+      {
+        "file": "link_1.STL",
+        "sourcePath": "miniarm_ros/miniarm_description/meshes/link_1.STL",
+        "sha256": "30d4fe4c0e80965923f840dee24a58e03ccd867b4075b8d0ddd2dbba692e60cf"
+      },
+      {
+        "file": "link_2.STL",
+        "sourcePath": "miniarm_ros/miniarm_description/meshes/link_2.STL",
+        "sha256": "e6ca0bc0f382065e7bf5c9abddcd7b39b83b6f48a803c24d4b764c6dd96edfce"
+      },
+      {
+        "file": "link_3.STL",
+        "sourcePath": "miniarm_ros/miniarm_description/meshes/link_3.STL",
+        "sha256": "bfb7ed55f50687d3bd993b3eab77894837830abd3465b54d7fcb71c5d8b4ea5a"
+      },
+      {
+        "file": "link_4.STL",
+        "sourcePath": "miniarm_ros/miniarm_description/meshes/link_4.STL",
+        "sha256": "71028fbfadc1089e274c92c7f29369057a4cc243147c082115f83472f52529af"
+      },
+      {
+        "file": "link_5.STL",
+        "sourcePath": "miniarm_ros/miniarm_description/meshes/link_5.STL",
+        "sha256": "7e63ee1f6318284dc14ba1ae4c87bfa4b11aa5c3307f50e90aae9117c3f3ec4b"
+      },
+      {
+        "file": "gripper_link.STL",
+        "sourcePath": "miniarm_ros/miniarm_description/meshes/gripper_link.STL",
+        "sha256": "cc61a2ff12edf7f61cbbe8a760da708cafc4540ac091d12e6be5ccbb2990f7d5"
+      },
+      {
+        "file": "knuckle_link.STL",
+        "sourcePath": "miniarm_ros/miniarm_description/meshes/knuckle_link.STL",
+        "sha256": "8129478789ffddd078b2b0db9d16a22dcda6afd89414ebd084e10aadc42c9a61"
+      },
+      {
+        "file": "finger_link.STL",
+        "sourcePath": "miniarm_ros/miniarm_description/meshes/finger_link.STL",
+        "sha256": "1c3f2578d8f5aa1727408a36751513e7cb1d0d1db090804188bc5e6ef58653e9"
+      }
+    ]
+  },
+  "assemblySources": [
+    {
+      "path": "assets/demo-sources/miniarm-urdf/miniarm.urdf",
+      "sha256": "10963b4c78d13922abd8d0de38f1b35bcd3bce9cc95cc281b477e83ab0502a29"
+    },
+    {
+      "path": "assets/demo-sources/miniarm-urdf/urdf_model.py",
+      "sha256": "17ac720794329d5d42a1293b9569c3d7f6af78b519ae7fff2328ac712ef2118e"
+    },
+    {
+      "path": "assets/demo-sources/miniarm-urdf/mesh-sources.json",
+      "sha256": "92419ae41232cd41207e8e5ff74889d8205b479b56875fa0ba6a8ba57578023d"
+    }
+  ]
+}

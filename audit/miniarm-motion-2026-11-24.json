@@ -1,0 +1,23 @@
+{
+  "checkedDate": "2026-11-24",
+  "manifest": "assets/demo-sources/miniarm-motion-manifest.json",
+  "decodedFrames": 120,
+  "distinctDecodedFrames": 120,
+  "durationSeconds": 5,
+  "webBytes": 239403,
+  "webSha256": "fc6f67676b36144ee05214854a0c9b4930aeb4a50a9d64c2651c5c7c6923dd18",
+  "validation": {
+    "limitsPassed": true,
+    "velocityPassed": true,
+    "maximumRadiansPerSecond": 0.5024251799322637,
+    "loopClosed": true,
+    "projectedBounds": [
+      0.27225953340530396,
+      0.1548311412334442,
+      0.8640086054801941,
+      0.8713335394859314
+    ],
+    "cameraLensMm": 52
+  },
+  "scope": "Offline kinematic presentation; no hardware, dynamics, or collision validation."
+}

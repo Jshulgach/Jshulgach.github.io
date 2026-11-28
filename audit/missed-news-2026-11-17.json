@@ -1,0 +1,87 @@
+{
+  "reviewedAt": "2026-11-17",
+  "added": [
+    {
+      "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/faculty-and-deep-tech-resources/phd-innovation-commercialization-fellows/2026-27-cohort-announcement.html",
+      "outlet": "CMU Swartz Center",
+      "verifiedDate": "2026-06-19",
+      "dateSourceUrl": "https://www.cmu.edu/swartz-center-for-entrepreneurship/community-and-news/news/news-archive-2026.html",
+      "title": "CMU announces its 2026–27 Innovation Commercialization Fellows"
+    },
+    {
+      "url": "https://news.pypgh.org/p/robot-assisted-exoskeletons-for-individuals",
+      "outlet": "PyData Pittsburgh",
+      "verifiedDate": "2026-06-03"
+    },
+    {
+      "url": "https://www.cmu.edu/news/stories/archives/2026/april/sports-tech-featured-in-high-stakes-draft-week-ai-showdown",
+      "outlet": "Carnegie Mellon University",
+      "verifiedDate": "2026-04-22"
+    },
+    {
+      "url": "https://pittsburghstartupnews.substack.com/p/hack-a-startup-2025-at-carnegie-mellon",
+      "outlet": "Pittsburgh Startup News",
+      "verifiedDate": "2025-11-25"
+    },
+    {
+      "url": "https://www.cmu.edu/mcs/news-events/2025/0303-three-minute-thesis",
+      "outlet": "CMU Mellon College of Science",
+      "verifiedDate": "2025-03-03",
+      "dateNote": "Visible publisher date is March 3, 2025; migrated structured metadata says June 27."
+    }
+  ],
+  "sourceChecks": [
+    {
+      "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/faculty-and-deep-tech-resources/phd-innovation-commercialization-fellows/2026-27-cohort-announcement.html",
+      "matchedName": true,
+      "parsedDate": "2026-06-19",
+      "title": "CMU announces its 2026–27 Innovation Commercialization Fellows"
+    },
+    {
+      "url": "https://news.pypgh.org/p/robot-assisted-exoskeletons-for-individuals",
+      "matchedName": true,
+      "parsedDate": "2026-06-03",
+      "title": "Robot-assisted Exoskeletons for Individuals with Spinal Cord Injury"
+    },
+    {
+      "url": "https://www.cmu.edu/news/stories/archives/2026/april/sports-tech-featured-in-high-stakes-draft-week-ai-showdown",
+      "matchedName": true,
+      "parsedDate": "2026-04-22",
+      "title": "Sports Tech Featured in High‑Stakes Draft Week AI Showdown"
+    },
+    {
+      "url": "https://pittsburghstartupnews.substack.com/p/hack-a-startup-2025-at-carnegie-mellon",
+      "matchedName": true,
+      "parsedDate": "2025-11-25",
+      "title": "Hack-A-Startup 2025 at Carnegie Mellon University"
+    },
+    {
+      "url": "https://www.cmu.edu/mcs/news-events/2025/0303-three-minute-thesis",
+      "matchedName": true,
+      "parsedDate": "2025-03-03",
+      "title": "Through 3MT, Doctoral Students Share Accessible Research"
+    }
+  ],
+  "limits": "Configured-source monitoring, not an exhaustive web index. July 15, 2026 remains the latest verified dated story in this collection. Syndicated copies not added again. FIRST newsletter and podcast remain leads for original-date/primary-source review.",
+  "totalCoverage": 10,
+  "automaticRefreshExtra": [
+    {
+      "date": "2026-06-25",
+      "outlet": "PyData Pittsburgh",
+      "title": "Tonight! Robot-assisted Exoskeletons for Individuals with Spinal Cord Injury",
+      "headline": "Tonight! Robot-assisted Exoskeletons for Individuals with Spinal Cord Injury",
+      "summary": "",
+      "url": "https://news.pypgh.org/p/tonight-robot-assisted-exoskeletons",
+      "kind": "News"
+    },
+    {
+      "date": "2026-05-29",
+      "outlet": "PyData Pittsburgh",
+      "title": "May Event Recap",
+      "headline": "May Event Recap",
+      "summary": "",
+      "url": "https://news.pypgh.org/p/may-event-recap",
+      "kind": "News"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "updatedAt": "2026-11-16T19:44:10.994Z",
+  "totalDownloads": 12065,
+  "lastMonthDownloads": 167,
+  "packages": [
+    {
+      "name": "python-intan",
+      "repository": "https://github.com/Neuro-Mechatronics-Interfaces/python-intan",
+      "totalDownloads": 5992,
+      "lastMonthDownloads": 46,
+      "pypi": "https://pypi.org/project/python-intan/",
+      "lifetimeSource": "https://api.pepy.tech/personalized-badge/python-intan?period=TOTAL&units=NONE&left_text=Downloads",
+      "monthlySource": "https://pypistats.org/api/packages/python-intan/recent",
+      "version": "0.2.3"
+    },
+    {
+      "name": "python-oephys",
+      "repository": "https://github.com/Neuro-Mechatronics-Interfaces/python-open-ephys",
+      "totalDownloads": 3184,
+      "lastMonthDownloads": 30,
+      "pypi": "https://pypi.org/project/python-oephys/",
+      "lifetimeSource": "https://api.pepy.tech/personalized-badge/python-oephys?period=TOTAL&units=NONE&left_text=Downloads",
+      "monthlySource": "https://pypistats.org/api/packages/python-oephys/recent",
+      "version": "0.1.3"
+    },
+    {
+      "name": "mini-arm",
+      "repository": "https://github.com/Jshulgach/Mini-Arm",
+      "totalDownloads": 1148,
+      "lastMonthDownloads": 20,
+      "pypi": "https://pypi.org/project/mini-arm/",
+      "lifetimeSource": "https://api.pepy.tech/personalized-badge/mini-arm?period=TOTAL&units=NONE&left_text=Downloads",
+      "monthlySource": "https://pypistats.org/api/packages/mini-arm/recent",
+      "version": "0.4.0"
+    },
+    {
+      "name": "nml-hand-exo",
+      "repository": "https://github.com/Neuro-Mechatronics-Interfaces/NML_Hand_Exo",
+      "totalDownloads": 625,
+      "lastMonthDownloads": 19,
+      "pypi": "https://pypi.org/project/nml-hand-exo/",
+      "lifetimeSource": "https://api.pepy.tech/personalized-badge/nml-hand-exo?period=TOTAL&units=NONE&left_text=Downloads",
+      "monthlySource": "https://pypistats.org/api/packages/nml-hand-exo/recent",
+      "version": "0.2.17.1"
+    },
+    {
+      "name": "python-mindrove-emg",
+      "repository": "https://github.com/Neuro-Mechatronics-Interfaces/python-mindrove-emg",
+      "totalDownloads": 606,
+      "lastMonthDownloads": 19,
+      "pypi": "https://pypi.org/project/python-mindrove-emg/",
+      "lifetimeSource": "https://api.pepy.tech/personalized-badge/python-mindrove-emg?period=TOTAL&units=NONE&left_text=Downloads",
+      "monthlySource": "https://pypistats.org/api/packages/python-mindrove-emg/recent",
+      "version": "0.1.0"
+    },
+    {
+      "name": "mavis-track",
+      "repository": "https://github.com/Jshulgach/Hand-Landmark-Tracker",
+      "totalDownloads": 510,
+      "lastMonthDownloads": 33,
+      "pypi": "https://pypi.org/project/mavis-track/",
+      "lifetimeSource": "https://api.pepy.tech/personalized-badge/mavis-track?period=TOTAL&units=NONE&left_text=Downloads",
+      "monthlySource": "https://pypistats.org/api/packages/mavis-track/recent",
+      "version": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+---
+import {coverage,formatNewsDate} from '../data/news';
+import snapshot from '../../lib/updates-snapshot.json';
+const latest=coverage[0];const paper=snapshot.publications[0];const more=coverage.filter(story=>story.outlet!==latest.outlet).slice(0,2);
+---
+<aside class="latest-news studio-wrap updates-strip" aria-label="Latest news and publication">
+  <div data-live-news><p class="latest-date">In the news · <time data-news-date datetime={latest.date}>{formatNewsDate(latest.date)}</time></p><h2><a data-news-title href={latest.url}>{latest.headline} ↗</a></h2><ul class="more-news-links" data-more-news>{more.map(story=><li><time datetime={story.date}>{formatNewsDate(story.date)}</time><a href={story.url}>{story.headline} ↗</a></li>)}</ul><a class="studio-link" href="/news/">All news ↗</a></div>
+  {paper && <div data-latest-paper><p class="latest-date">Latest paper · <span data-paper-year>{paper.year}</span></p><h2><a data-paper-title href={paper.url}>{paper.title} ↗</a></h2><a class="studio-link" href="/publications/">Publications ↗</a></div>}
+</aside>
+

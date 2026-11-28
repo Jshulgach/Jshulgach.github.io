@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+import DemoVideo from '../components/DemoVideo.astro';
+import PublicationList from '../components/PublicationList.astro';
+export async function getStaticPaths() { return (await getCollection('pages')).map(page => ({ params: { id: page.id }, props: { page } })); }
+const { page } = Astro.props;
+const { Content } = await render(page);
+---
+<Base title={`${page.data.title} — Jonathan Shulgach`} description={page.data.description}>
+  <section class="page-heading shell"><h1>{page.data.title}</h1><p>{page.data.description}</p></section>
+  {page.id === 'creative' && <section class="shell section section-tight"><div class="section-heading"><div><h2>ArduinoGPT.</h2></div><a class="text-link" href="https://github.com/Jshulgach/ArduinoGPT">Explore ArduinoGPT ↗</a></div><DemoVideo id="embedded-voice" label="ArduinoGPT voice-command LED demonstration" /></section>}
+  {page.id === 'publications' && <PublicationList />}
+  <article class:list={['prose', 'shell', 'section', 'section-tight', { 'creative-prose': page.id === 'creative' }]}><Content /></article>
+</Base>

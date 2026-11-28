@@ -1,0 +1,54 @@
+---
+import provenance from '../data/demo-provenance.json';
+interface Props { id: string; label: string; ambient?: boolean; showContext?: boolean; }
+const { id, label, ambient = false, showContext = false } = Astro.props;
+const source = provenance.find(item => item.id === id);
+if (!source) throw new Error(`Unreviewed demo: ${id}`);
+---
+<div class:list={['demo-player', { 'demo-player-ambient': ambient }]} data-demo-player data-ambient={ambient ? 'true' : undefined}>
+  <video controls muted playsinline loop preload="none" poster={`/demos/${id}.jpg`} aria-label={label}>
+    <source src={`/demos/${id}.mp4`} type="video/mp4" />
+    Your browser does not support this video. <a href={`/demos/${id}.mp4`}>Download the demo.</a>
+  </video>
+  {ambient && <button class="demo-toggle" type="button" hidden aria-label={`Play ${label}`}><span aria-hidden="true">▶</span> <span data-toggle-label>Play demo</span></button>}
+  {(!ambient || showContext) && <details class="demo-credit"><summary>Demo source & context</summary><a href={source.evidenceUrl}>{source.kind === 'local-render' ? 'Render provenance ↗' : source.kind === 'local-recording' ? 'Recording provenance ↗' : 'Repository demo ↗'}</a><p>{source.context}</p></details>}
+</div>
+<script>
+  // Pause manually started clips when they leave the screen; never restart them automatically.
+  const clips = document.querySelectorAll<HTMLVideoElement>('[data-demo-player]:not([data-ambient="true"]) video');
+  const visibility = new IntersectionObserver(entries => entries.forEach(entry => {
+    if (!entry.isIntersecting) (entry.target as HTMLVideoElement).pause();
+  }), {threshold:0.05});
+  clips.forEach(video => visibility.observe(video));
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) clips.forEach(video => video.pause());
+  });
+  document.querySelectorAll<HTMLElement>('[data-demo-player][data-ambient="true"]').forEach(player => {
+    const video = player.querySelector('video')!;
+    const button = player.querySelector<HTMLButtonElement>('.demo-toggle')!;
+    const label = button.querySelector('[data-toggle-label]')!;
+    const icon = button.querySelector('[aria-hidden]')!;
+    const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const connection = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
+    let wantsPlayback = !motion.matches && !connection?.saveData;
+    let visible = false;
+    video.controls = false;
+    button.hidden = false;
+    const updateButton = () => {
+      const playing = !video.paused;
+      label.textContent = playing ? 'Pause demo' : 'Play demo';
+      icon.textContent = playing ? 'Ⅱ' : '▶';
+      button.setAttribute('aria-label', `${playing ? 'Pause' : 'Play'} ${video.getAttribute('aria-label')}`);
+    };
+    const sync = () => {
+      if (wantsPlayback && visible && !document.hidden) video.play().catch(() => { wantsPlayback = false; updateButton(); });
+      else video.pause();
+    };
+    button.addEventListener('click', () => { wantsPlayback = video.paused; sync(); });
+    video.addEventListener('play', updateButton);
+    video.addEventListener('pause', updateButton);
+    document.addEventListener('visibilitychange', sync);
+    motion.addEventListener('change', () => { if (motion.matches) wantsPlayback = false; sync(); });
+    new IntersectionObserver(entries => { visible = entries[0].isIntersecting; sync(); }, { threshold: 0.15 }).observe(player);
+  });
+</script>

@@ -1,0 +1,15 @@
+{
+  "accounts": [
+    { "login": "Jshulgach", "type": "user" },
+    { "login": "Neuro-Mechatronics-Interfaces", "type": "org" }
+  ],
+  "packages": [
+    { "name": "python-intan", "repository": "https://github.com/Neuro-Mechatronics-Interfaces/python-intan" },
+    { "name": "python-oephys", "repository": "https://github.com/Neuro-Mechatronics-Interfaces/python-open-ephys" },
+    { "name": "nml-hand-exo", "repository": "https://github.com/Neuro-Mechatronics-Interfaces/NML_Hand_Exo" },
+    { "name": "mavis-track", "repository": "https://github.com/Jshulgach/Hand-Landmark-Tracker" },
+    { "name": "python-mindrove-emg", "repository": "https://github.com/Neuro-Mechatronics-Interfaces/python-mindrove-emg" },
+    { "name": "mini-arm", "repository": "https://github.com/Jshulgach/Mini-Arm" }
+  ],
+  "scope": "Public, non-fork repositories owned by Jshulgach and the Neuro-Mechatronics-Interfaces organization. Organization totals include collaborative work."
+}

@@ -1,0 +1,11 @@
+* text=auto
+
+# These source bytes are pinned by the media provenance manifests.
+assets/demo-sources/** -text
+public/demos/*provenance.json -text
+public/renders/*.json -text
+public/mavis-tracking-provenance.json -text
+src/data/aruco-replay-validation.json -text
+scripts/render-miniarm-cinematic.py -text
+scripts/render-miniarm-motion.py -text
+scripts/miniarm_motion.py -text

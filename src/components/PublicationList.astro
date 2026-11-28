@@ -1,0 +1,5 @@
+---
+import snapshot from '../../lib/updates-snapshot.json';
+---
+<section class="shell publication-section" aria-label="Indexed publications"><div data-publication-list>{snapshot.publications.map(paper=><article class="publication-item"><div><span>{paper.year}</span></div><div><h2><a href={paper.url}>{paper.title} ↗</a></h2><p>{paper.journal} · {paper.type}</p><details><summary>Authors & citation</summary><p>{paper.authors.join(', ')}</p><a href={paper.doi ? `https://doi.org/${paper.doi}` : paper.url}>DOI / publication record ↗</a></details></div></article>)}</div><p class="updates-note">PubMed author records update automatically. <span data-updates-status>Saved snapshot.</span></p></section>
+

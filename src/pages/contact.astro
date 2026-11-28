@@ -1,0 +1,5 @@
+---
+import Base from '../layouts/Base.astro';
+import { profile } from '../data/profile';
+---
+<Base title="Contact — Jonathan Shulgach"><section class="page-heading shell"><p class="eyebrow">Get in touch</p><h1>Let’s compare notes.</h1><p>I’m happy to hear from researchers, collaborators, students, and fellow makers working on wearable sensing, assistive robotics, or something interesting at the edges.</p><a class="button" href={`mailto:${profile.email}`}>{profile.email} ↗</a></section><section class="section shell section-tight"><div class="research-links"><a href={profile.linkedin}>LinkedIn ↗</a><a href={profile.github}>GitHub ↗</a><a href={profile.scholar}>Google Scholar ↗</a><a href={profile.cv}>CV ↓</a></div></section></Base>
