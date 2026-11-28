@@ -5,6 +5,8 @@ Updated November 28, 2026. Website presentation work is implemented; this list t
 ## Completed in this pass
 
 - [x] Carry the selected homepage layout through Research and About, increase reading sizes, simplify repeated copy, and keep older timeline entries available in a disclosure.
+- [x] Publish the Astro website source and maintenance README to GitHub. Linux Astro checks and the retained legacy Pages build pass; the refreshed site is hosted on Vercel.
+- [x] Publish MAVIS's verified annotated-output GIF and original MP4 with a reproducible demo guide. Add Grounded Stream's current demo guide and clearly labeled historical footage without presenting it as the current interface.
 
 - [x] Add a five-second, six-axis Mini-Arm URDF CAD animation to the homepage, flipbook, and project page. Record joint limits, velocity checks, loop closure, framing, and source hashes. This is a kinematic presentation, not hardware footage.
 - [x] Promote the selected Apple-style design to the main homepage, with shared preview content, automatic latest news, spacious demo chapters, and the PyPI total near the bottom.
@@ -37,7 +39,7 @@ Current link checks also found canonical repository-name redirects: Hand-Landmar
 - **MAVIS:** capture 15–25 seconds of the Studio tracking the included hand video. Keep MediaPipe / Hands and detection status visible. Optional second clip: recorded-landmark replay. The CLI record/export path was exercised separately; the Studio itself is not presented as an export interface.
 - **Grounded Stream:** open `http://127.0.0.1:8765` in a dedicated browser window, search for `deer` in **Deer sample**, and retain the real result and timing details. Allow 60–90 seconds for CPU capture. One checked inference took about 20 seconds; a short edited preview must disclose any shortened wait.
 - **After receiving the recordings:** preserve originals and capture metadata, select a distinct poster per app, create short README GIFs and website MP4s, register provenance, replace the old Grounded lead demo, add MAVIS's Demo tab, and check playback on mobile before updating the public preview.
-- **Evidence:** [current-demo-verification-2026-11-17.json](audit/current-demo-verification-2026-11-17.json) records application commits, input hashes, the MAVIS session/export manifest, and actual Grounded search output. This is a local smoke check, not clean-install or cross-platform certification. README changes are local and have not been pushed to GitHub.
+- **Evidence:** [current-demo-verification-2026-11-17.json](audit/current-demo-verification-2026-11-17.json) records application commits, input hashes, the MAVIS session/export manifest, and actual Grounded search output. This is a local smoke check, not clean-install or cross-platform certification. Demo guides and README updates were published November 28; current app-window captures remain pending.
 
 ## Project-specific next steps
 
@@ -45,7 +47,7 @@ Current link checks also found canonical repository-name redirects: Hand-Landmar
 | --- | --- | --- |
 | NML Hand Exo | Separate physical bench demo and simulation loop | Document the local simulation export when it becomes part of the published repo; retain shared hardware credits. |
 | Python Intan | One file-loading workflow and one streaming workflow | Make base versus GUI/ML extras obvious; include a small example recording. |
-| Mini-Arm | Flagship physical demo: teleoperation, gripper action, and assembly detail | No committed GIF/video or video links found across 17 main-history README versions. Keep the labeled CAD render; request an actual hardware photo/clip rather than manufacture a browser simulation. Review firmware/client versions together. |
+| Mini-Arm | Flagship physical demo: teleoperation, gripper action, and assembly detail | The repaired-URDF animation is published on the website and GitHub README. Keep its CAD context; add actual hardware footage and review firmware/client versions together. |
 | TinyNML | One named board/experiment per clip | Give each experiment its own wiring, requirements, and expected output. |
 | MAVIS | Current desktop capture, replay, and export | Replace the reference diagram as lead media; document coordinate/measurement limitations next to examples. |
 | ArUco Pose | Current camera-free starter workflow | Make print → calibrate → track → CSV the first clear path; retain reproducible starter videos. |
