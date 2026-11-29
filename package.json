@@ -23,6 +23,7 @@
   "dependencies": {
     "@astrojs/check": "^0.9.12",
     "@astrojs/react": "^7.1.9",
+    "@astrojs/vercel": "^11.0.22",
     "astro": "^7.4.12",
     "fast-xml-parser": "^5.12.1",
     "gray-matter": "^4.0.3",
