@@ -3,7 +3,7 @@ import react from '@astrojs/react';
 
 export default defineConfig({
   integrations: [react()],
-  site: process.env.SITE_URL || 'https://jshulgach.github.io',
+  site: process.env.SITE_URL || 'https://jonathan.shulgach.com',
   output: 'static',
   trailingSlash: 'always',
 });
